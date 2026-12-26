@@ -21,6 +21,20 @@ def test_the_ready_made_companies_are_sound():
                 assert not any(other.matches(n) for n in c.names), (c.name, other.name)
 
 
+def test_clearer_clues_fit_the_published_deck(tmp_path, monkeypatch, capsys):
+    import dig
+    source = settings.DECK
+    if not source.exists():
+        return
+    (tmp_path / "deck.json").write_text(source.read_text())
+    monkeypatch.setattr(settings, "DECK", tmp_path / "deck.json")
+    monkeypatch.setattr(sys, "argv", ["dig.py", "--improve", str(FILE.with_name("easier_clues.json"))])
+    dig.main(); dig.main()  # running it twice changes nothing more
+    for c in Deck.load(tmp_path / "deck.json").companies():
+        assert c.kind and len(c.kind) <= 28 and len(set(c.clues)) == 6 and max(map(len, c.clues)) < 125, c.name
+    assert "Improved 44 of 44" in capsys.readouterr().out
+
+
 def test_add_twice_adds_once(tmp_path, monkeypatch, capsys):
     import dig
     monkeypatch.setattr(settings, "DECK", tmp_path / "deck.json")

@@ -44,7 +44,9 @@ export default function ({ data, parentElement: root, setTriggerValue }) {
   }).join("");
   game.dataset.letters = JSON.stringify(letters);
   game.dataset.grave = String(v.clues[0]);
-  $("years").textContent = over ? `${v.answer.started} to ${v.answer.closed}` : "";
+  $("years").textContent = playing || over ? v.years : "";
+  $("kind").textContent = playing && v.kind ? `${v.kind}, ${v.years}` : "";
+  $("kind").hidden = !(playing && v.kind);
   $("candles").innerHTML = [0, 1, 2, 3, 4, 5].map((i) => {
     const x = 478 + i * 46, lit = i < 6 - wrong;
     return `<path d="M${x} 594v-36h16v36z" fill="#fff1e3"/><path d="M${x + 11} 594v-36h5v36z" fill="#dcb9a8"/>` + (lit

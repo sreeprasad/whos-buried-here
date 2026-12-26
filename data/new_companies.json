@@ -10,9 +10,9 @@
   "started": 2025,
   "closed": 2026,
   "clues": [
+   "I was a web browser with a chatbot built in.",
    "I lived for 292 days.",
    "I launched on Mac computers.",
-   "I was a web browser with a chatbot built in.",
    "My agent mode could carry out tasks on websites for you.",
    "The company that made me also killed its Sora app the same year.",
    "I share my name with the Titan who held up the sky, and with a book of maps."
@@ -25,7 +25,8 @@
    "https://tooldirectory.ai/ai-graveyard/cause/shutdown",
    "https://www.zeniteq.com/sam-altman-reveals-why-openai-killed-sora-and-atlas-867di0"
   ],
-  "approved_by": "Claude's research"
+  "approved_by": "Claude's research",
+  "kind": "Web browser"
  },
  {
   "id": "r-openaioperator",
@@ -37,10 +38,10 @@
   "started": 2025,
   "closed": 2025,
   "clues": [
+   "I could click, type and fill in forms on websites for you.",
    "I lasted about seven months, all of them in 2025.",
    "At first, only ChatGPT Pro subscribers in the United States could use me.",
    "I was a research preview, not a finished product.",
-   "I could click, type and fill in forms on websites for you.",
    "My skills were folded into a newer tool inside ChatGPT.",
    "My name is also the person who once connected your phone calls."
   ],
@@ -52,7 +53,8 @@
    "https://vandatateam.com/blog/what-happened-to-openai-operator",
    "https://theaitill.com/answers/what-happened-to-openai-operator"
   ],
-  "approved_by": "Claude's research"
+  "approved_by": "Claude's research",
+  "kind": "AI assistant"
  },
  {
   "id": "r-highguard",
@@ -62,10 +64,10 @@
   "started": 2026,
   "closed": 2026,
   "clues": [
+   "I was a free online shooter where small teams raided each other's bases.",
    "I lasted 45 days.",
    "About two million people tried me.",
    "I was revealed at The Game Awards in December 2025.",
-   "I was a free online shooter where small teams raided each other's bases.",
    "Some of my makers had worked on Apex Legends.",
    "My name joins the opposite of low with a word for someone who protects."
   ],
@@ -77,7 +79,8 @@
    "https://www.gamespot.com/gallery/live-service-graveyard-all-the-games-shut-down-far-too-soon/2900-5747/",
    "https://www.svg.com/2169857/video-games-died-2026/"
   ],
-  "approved_by": "Claude's research"
+  "approved_by": "Claude's research",
+  "kind": "Online shooter game"
  },
  {
   "id": "r-galaxyztrifold",
@@ -93,11 +96,11 @@
   "started": 2025,
   "closed": 2026,
   "clues": [
+   "I was a phone with two hinges and three display panels.",
    "I was on sale for less than five months.",
    "I'm a product, not a company.",
    "I went on sale in South Korea first, in December 2025.",
    "I cost about $2,900.",
-   "I was a phone with two hinges and three display panels.",
    "Samsung made me, and my name says I bend in three."
   ],
   "cause": "Too expensive to make",
@@ -108,7 +111,8 @@
    "https://www.heise.de/en/news/After-only-three-months-Samsung-stops-Galaxy-Z-TriFold-sales-11214434.html",
    "https://abit.ee/en/smartphones/samsung-galaxy-z-trifold-foldable-smartphone-discontinued-samsung-2026-en"
   ],
-  "approved_by": "Claude's research"
+  "approved_by": "Claude's research",
+  "kind": "Phone"
  },
  {
   "id": "r-rainbowsixmobile",
@@ -122,9 +126,9 @@
   "started": 2025,
   "closed": 2027,
   "clues": [
+   "I passed ten million downloads on Google Play.",
    "My servers close on January 15, 2027.",
    "I reached Latin America in 2025, months before the rest of the world.",
-   "I passed ten million downloads on Google Play.",
    "I had a crossover with the heist game PAYDAY.",
    "Ubisoft made me as the phone version of a famous tactical shooter.",
    "My name has an arc of colors and the number after five."
@@ -137,7 +141,8 @@
    "https://www.pockettactics.com/rainbow-six-mobile/shutdown",
    "https://gagadget.com/en/729371-ubisoft-is-shutting-down-rainbow-six-mobile-on-january-15-2027/"
   ],
-  "approved_by": "Claude's research"
+  "approved_by": "Claude's research",
+  "kind": "Phone game"
  },
  {
   "id": "r-pubgblindspot",
@@ -150,10 +155,10 @@
   "started": 2026,
   "closed": 2026,
   "clues": [
+   "I was a tactical shooter seen from above.",
    "I lasted 53 days.",
    "I was first shown under the name Project ARC.",
    "I never got past early access.",
-   "I was a tactical shooter seen from above.",
    "I'm a spin-off of one of the best-known battle royale games.",
    "My name is the area your car mirrors can't show you."
   ],
@@ -165,7 +170,8 @@
    "https://games.gg/news/pubg-blindspot-shuts-down-early-access/",
    "https://wccftech.com/krafton-shuts-down-pubg-blindspot-two-months-after-early-access/"
   ],
-  "approved_by": "Claude's research"
+  "approved_by": "Claude's research",
+  "kind": "Online shooter game"
  },
  {
   "id": "r-marvelmysticmayhem",
@@ -177,11 +183,11 @@
   "started": 2025,
   "closed": 2026,
   "clues": [
+   "My story was about heroes fighting a villain called Nightmare inside dreams.",
    "My end was announced on Christmas Eve.",
    "I launched in June 2025 and was gone by the end of the next April.",
    "I was a free role-playing game for phones.",
    "NetEase made me.",
-   "My story was about heroes fighting a villain called Nightmare inside dreams.",
    "All three words in my name start with M, and the first is the home of Spider-Man."
   ],
   "cause": "Shut by its publisher",
@@ -192,7 +198,8 @@
    "https://www.enduins.com/news/marvel-mystic-mayhem-to-shut-down-in-april-2026",
    "https://tvtropes.org/pmwiki/pmwiki.php/VideoGame/MarvelMysticMayhem"
   ],
-  "approved_by": "Claude's research"
+  "approved_by": "Claude's research",
+  "kind": "Phone game"
  },
  {
   "id": "r-notionmail",
@@ -202,10 +209,10 @@
   "started": 2025,
   "closed": 2026,
   "clues": [
+   "I worked on top of Gmail.",
    "I lasted about 17 months.",
    "My maker built me after buying a private messaging startup called Skiff.",
    "More than half of my users never opened me.",
-   "I worked on top of Gmail.",
    "AI agents took over my job of sorting and answering messages.",
    "My maker is known for its notes and workspace app, and I handled your letters."
   ],
@@ -217,7 +224,8 @@
    "https://finance.biggo.com/news/202606252021_Notion_Mail_Shutdown_September_2026",
    "https://tooldirectory.ai/tools/notion-mail"
   ],
-  "approved_by": "Claude's research"
+  "approved_by": "Claude's research",
+  "kind": "Email app"
  },
  {
   "id": "r-instantcheckout",
@@ -230,11 +238,11 @@
   "started": 2025,
   "closed": 2026,
   "clues": [
+   "I let people buy things without leaving ChatGPT.",
    "I lasted about six months.",
    "Stripe helped build me.",
    "I could only sell you one item at a time.",
    "I started with Etsy sellers in the United States.",
-   "I let people buy things without leaving ChatGPT.",
    "My first word describes noodles made in minutes. My second is where you pay in a store."
   ],
   "cause": "Too few stores joined",
@@ -245,7 +253,8 @@
    "https://agenticcommerceprotocol.info/instant-checkout",
    "https://www.brandefyn.com/blog/chatgpt-instant-checkout-retired"
   ],
-  "approved_by": "Claude's research"
+  "approved_by": "Claude's research",
+  "kind": "Shopping feature"
  },
  {
   "id": "r-githubspark",
@@ -257,10 +266,10 @@
   "started": 2025,
   "closed": 2026,
   "clues": [
+   "You described an app in plain words, and I built it.",
    "I opened to the public in July 2025 and was retired in August 2026.",
    "I never left preview.",
    "At first, only people paying for Copilot Pro+ could use me.",
-   "You described an app in plain words, and I built it.",
    "My old page now sends visitors to Copilot.",
    "My maker is where millions of developers keep their code. My other word can start a fire."
   ],
@@ -272,7 +281,8 @@
    "https://www.therundown.ai/tools/github-spark",
    "https://tooldirectory.ai/tools/git-hub-spark"
   ],
-  "approved_by": "Claude's research"
+  "approved_by": "Claude's research",
+  "kind": "AI app builder"
  },
  {
   "id": "r-chatgptagent",
@@ -285,9 +295,9 @@
   "started": 2025,
   "closed": 2026,
   "clues": [
+   "I was made by joining two older tools: one that browsed and one that did research.",
    "I arrived in July 2025 and was gone by early August 2026.",
    "I was removed without advance notice.",
-   "I was made by joining two older tools: one that browsed and one that did research.",
    "I replaced OpenAI's Operator.",
    "My maker now sends people to a product called ChatGPT Work.",
    "My first word is the world's best-known chatbot. My second is James Bond's job."
@@ -300,7 +310,8 @@
    "https://aireviewslab.com/openai-operator-absorbed-into-chatgpt/",
    "https://theaitill.com/answers/what-happened-to-openai-operator"
   ],
-  "approved_by": "Claude's research"
+  "approved_by": "Claude's research",
+  "kind": "AI assistant"
  },
  {
   "id": "r-chatgptpulse",
@@ -312,10 +323,10 @@
   "started": 2025,
   "closed": 2026,
   "clues": [
+   "Each morning I gave you a set of cards about your day.",
    "I lasted about nine months.",
    "Only people on the Pro plan could use me.",
    "I did my work overnight, while you slept.",
-   "Each morning I gave you a set of cards about your day.",
    "Scheduled tasks in ChatGPT replaced me.",
    "A nurse can check my name at your wrist."
   ],
@@ -327,7 +338,8 @@
    "https://prowlo.com/blog/chatgpt-pulse-shut-down",
    "https://www.whatischatgpt.co.uk/post/what-was-chatgpt-pulse-and-what-replaced-it-2026"
   ],
-  "approved_by": "Claude's research"
+  "approved_by": "Claude's research",
+  "kind": "Daily AI briefing"
  },
  {
   "id": "r-googleopal",
@@ -339,9 +351,9 @@
   "started": 2025,
   "closed": 2026,
   "clues": [
+   "I let people build small AI apps without writing code.",
    "I lasted a year and three months.",
    "I was a Labs experiment.",
-   "I let people build small AI apps without writing code.",
    "My users' files stayed in their Google Drive after I died.",
    "My ideas live on as skills in Gemini.",
    "My name is a gemstone that flashes many colors."
@@ -354,7 +366,8 @@
    "https://killedbyai.net/dead/google-opal/",
    "https://www.techrepublic.com/article/news-google-opal-shutdown-ai-workflows/"
   ],
-  "approved_by": "Claude's research"
+  "approved_by": "Claude's research",
+  "kind": "AI app builder"
  },
  {
   "id": "r-googlejules",
@@ -366,9 +379,9 @@
   "started": 2025,
   "closed": 2026,
   "clues": [
+   "I wrote code in the background while you did something else.",
    "My last day is December 31, 2026.",
    "I stopped taking new work on November 11, 2026.",
-   "I wrote code in the background while you did something else.",
    "I worked on projects stored in GitHub.",
    "My users are being moved to a product called Antigravity.",
    "I share my first name with Mr. Verne, who wrote about going around the world in 80 days."
@@ -381,7 +394,8 @@
    "https://posixai.com/blog/google-jules-shutdown-december-31-how-to-export-data",
    "https://better-design.com/blog/google-jules"
   ],
-  "approved_by": "Claude's research"
+  "approved_by": "Claude's research",
+  "kind": "AI coding helper"
  },
  {
   "id": "r-kingofmeat",
@@ -391,11 +405,11 @@
   "started": 2025,
   "closed": 2026,
   "clues": [
+   "I was an Amazon game where up to four players ran through dungeons.",
    "I lasted about six months.",
    "Everyone who bought me got a refund.",
    "I cost $30.",
    "MrBeast made a video to promote me.",
-   "I was an Amazon game where up to four players ran through dungeons.",
    "My name crowns the ruler of everything a butcher sells."
   ],
   "cause": "It never found an audience",
@@ -406,7 +420,8 @@
    "https://kotaku.com/yet-another-live-service-game-is-shutting-down-and-refunding-players-2000672900",
    "https://www.gamebabauniverse.com/amazons-king-of-meat-is-shutting-down/"
   ],
-  "approved_by": "Claude's research"
+  "approved_by": "Claude's research",
+  "kind": "Party game"
  },
  {
   "id": "r-doppl",
@@ -418,11 +433,11 @@
   "started": 2025,
   "closed": 2026,
   "clues": [
+   "I showed you what clothes would look like on you.",
    "I lasted ten months.",
    "Only adults in the United States could use me.",
    "I came from Google Labs.",
    "You gave me one full-body photo of yourself.",
-   "I showed you what clothes would look like on you.",
    "My name is short for a word that means your exact lookalike."
   ],
   "cause": "Folded into a bigger product",
@@ -433,7 +448,8 @@
    "https://aiclotheschanger.co/blog/google-doppl-shut-down-virtual-try-on-alternative",
    "https://www.photta.app/pricing-and-reviews/doppl"
   ],
-  "approved_by": "Claude's research"
+  "approved_by": "Claude's research",
+  "kind": "Fashion app"
  },
  {
   "id": "r-openaiagentbuilder",
@@ -445,10 +461,10 @@
   "started": 2025,
   "closed": 2026,
   "clues": [
+   "I was a canvas where you dragged and connected boxes.",
    "My end was announced on June 3, 2026, almost six months ahead.",
    "I was introduced on stage at a developer event in October 2025.",
    "I was part of a set of tools called AgentKit.",
-   "I was a canvas where you dragged and connected boxes.",
    "OpenAI closed me on the same day as its Evals platform.",
    "My name says what I made, then the word for someone who puts up houses."
   ],
@@ -460,7 +476,8 @@
    "https://www.agentumai.tech/blog/openai-agent-builder/",
    "https://multiplierai.ai/resources/openai-agent-builder-alternatives"
   ],
-  "approved_by": "Claude's research"
+  "approved_by": "Claude's research",
+  "kind": "Tool for making AI agents"
  },
  {
   "id": "r-huxe",
@@ -470,10 +487,10 @@
   "started": 2025,
   "closed": 2026,
   "clues": [
+   "I turned your inbox and calendar into something you could listen to.",
    "I raised $4.6 million.",
    "I opened to everyone in September 2025 and went silent the next May.",
    "People who had worked on Google's NotebookLM made me.",
-   "I turned your inbox and calendar into something you could listen to.",
    "Spotify was moving into the same idea the month I closed.",
    "My name has four letters: it starts with H, ends with E, and has an X in it."
   ],
@@ -485,7 +502,8 @@
    "https://newsletter.failory.com/p/turned-into-a-feature",
    "https://theclarity.today/story/apple-gets-hiring-rights-at-shut-down-ai-audio-app-huxe-39f56ba7"
   ],
-  "approved_by": "Claude's research"
+  "approved_by": "Claude's research",
+  "kind": "Audio app"
  },
  {
   "id": "r-llamaapi",
@@ -497,10 +515,10 @@
   "started": 2025,
   "closed": 2026,
   "clues": [
+   "I let developers use an AI model without running it on their own computers.",
    "I lasted about 14 months.",
    "I never left public preview.",
    "I was launched at my maker's first conference for developers using its AI models.",
-   "I let developers use an AI model without running it on their own computers.",
    "Meta made me.",
    "My first word is a woolly South American animal that spits."
   ],
@@ -512,7 +530,8 @@
    "https://killedbyai.net/dead/meta-llama-api/",
    "https://www.spheron.network/blog/meta-shut-down-the-llama-api-self-hosting-llama-is-now-offic/"
   ],
-  "approved_by": "Claude's research"
+  "approved_by": "Claude's research",
+  "kind": "Service for developers"
  },
  {
   "id": "r-bluejay",
@@ -525,10 +544,10 @@
   "started": 2025,
   "closed": 2026,
   "clues": [
+   "I had several arms and could handle about 75% of the items my owner stored.",
    "I was shown to the world in October 2025 and stopped within six months.",
    "I'm a machine, not a company.",
    "I was tested in South Carolina.",
-   "I had several arms and could handle about 75% of the items my owner stored.",
    "I was built for Amazon's same-day delivery warehouses.",
    "I share my name with a noisy bird and a member of Toronto's baseball team."
   ],
@@ -540,7 +559,8 @@
    "https://www.therobotreport.com/amazons-blue-jay-project-fails-take-flight/",
    "https://www.aboutamazon.com/news/operations/new-robots-amazon-fulfillment-agentic-ai"
   ],
-  "approved_by": "Claude's research"
+  "approved_by": "Claude's research",
+  "kind": "Warehouse robot"
  },
  {
   "id": "r-mixboard",
@@ -552,11 +572,11 @@
   "started": 2025,
   "closed": 2026,
   "clues": [
+   "I filled a canvas with pictures, a bit like Pinterest.",
    "I lived for a year and five days.",
    "I started in the United States, then opened in more than 180 countries.",
    "I came from Google Labs.",
    "I used the image maker nicknamed Nano Banana.",
-   "I filled a canvas with pictures, a bit like Pinterest.",
    "My name joins what a DJ makes with what a surfer rides."
   ],
   "cause": "An experiment that ended",
@@ -567,7 +587,8 @@
    "https://kompozy.io/reviews/google-mixboard",
    "https://jetstream.blog/en/google-labs-mixboard-shutting-down-september-28-2026/"
   ],
-  "approved_by": "Claude's research"
+  "approved_by": "Claude's research",
+  "kind": "AI mood board"
  },
  {
   "id": "r-yupp",
@@ -580,10 +601,10 @@
   "started": 2025,
   "closed": 2026,
   "clues": [
+   "I showed you answers from different chatbots side by side.",
    "I launched with $33 million and closed nine months later.",
    "I had 1.3 million users when I died.",
    "A crypto fund led my investors.",
-   "I showed you answers from different chatbots side by side.",
    "I paid people for saying which answer was better.",
    "My name is a casual way to say yes, with one P too many."
   ],
@@ -595,7 +616,8 @@
    "https://tooldirectory.ai/tools/yupp-ai",
    "https://killedbyai.net/dead/yupp-ai/"
   ],
-  "approved_by": "Claude's research"
+  "approved_by": "Claude's research",
+  "kind": "Chatbot comparison site"
  },
  {
   "id": "r-steelhunters",
@@ -605,10 +627,10 @@
   "started": 2025,
   "closed": 2025,
   "clues": [
+   "I was a free shooter about giant fighting robots.",
    "I lasted about six months, all in 2025.",
    "I never got out of early access.",
    "Fewer than 4,500 people ever played me at the same time.",
-   "I was a free shooter about giant fighting robots.",
    "The company behind World of Tanks made me.",
    "My name is a strong metal, then people who track down animals."
   ],
@@ -620,7 +642,8 @@
    "https://wccftech.com/wargaming-announces-steel-hunters-is-shutting-down-three-months-after-early-access-launch/",
    "https://www.pcgamesn.com/steel-hunters/shut-down"
   ],
-  "approved_by": "Claude's research"
+  "approved_by": "Claude's research",
+  "kind": "Online shooter game"
  },
  {
   "id": "r-spellcasterschronicles",
@@ -632,10 +655,10 @@
   "started": 2026,
   "closed": 2026,
   "clues": [
+   "Two teams of three fought each other with magic.",
    "I lasted about four months in 2026.",
    "My record was 888 people playing at once on Steam.",
    "I was my studio's first multiplayer game.",
-   "Two teams of three fought each other with magic.",
    "My studio also made Detroit: Become Human.",
    "My first word means people who do magic. My second is what the Narnia books are called."
   ],
@@ -647,7 +670,8 @@
    "https://www.digitalcitizen.life/quantic-dream-shuts-down-spellcasters-chronicles-less-than-three-months-after-early-access-launch/",
    "https://gamedev.net/news/3490-quantic-dream-cutting-jobs-after-scrapping-spellcasters-chronicles/"
   ],
-  "approved_by": "Claude's research"
+  "approved_by": "Claude's research",
+  "kind": "Online battle game"
  },
  {
   "id": "r-thecubesaveus",
@@ -660,11 +684,11 @@
   "started": 2026,
   "closed": 2026,
   "clues": [
+   "Players searched a giant alien structure on a ruined Earth.",
    "My end was announced three weeks after I launched.",
    "I lived for less than two months in the spring of 2026.",
    "My record was 5,177 people playing at once on Steam.",
    "A South Korean studio called XLGames made me.",
-   "Players searched a giant alien structure on a ruined Earth.",
    "My name is a six-sided shape, followed by a cry for help."
   ],
   "cause": "The players left",
@@ -675,7 +699,8 @@
    "https://www.gamemeca.com/en/view.php?gid=1773850",
    "https://news.instant-gaming.com/en/articles/18942-the-cube-save-us-will-shut-down-its-servers-on-may-8-less-than-two-months-after-its-release"
   ],
-  "approved_by": "Claude's research"
+  "approved_by": "Claude's research",
+  "kind": "Online shooter game"
  },
  {
   "id": "r-snacc",
@@ -687,10 +712,10 @@
   "started": 2025,
   "closed": 2026,
   "clues": [
+   "I promised food in about 15 minutes.",
    "I launched in January 2025 and lasted about 13 months.",
    "I went from an idea to a live app in less than 16 days.",
    "I worked in two Indian cities, Bengaluru and Gurugram.",
-   "I promised food in about 15 minutes.",
    "The delivery giant Swiggy owned me.",
    "My name is a small bite between meals, spelled with two Cs."
   ],
@@ -702,7 +727,8 @@
    "https://www.newsbytesapp.com/news/business/swiggy-shuts-down-10-minute-food-delivery-app-snacc/story",
    "https://www.medianama.com/2026/02/223-swiggy-snacc-shutdown-15-minute-delivery/"
   ],
-  "approved_by": "Claude's research"
+  "approved_by": "Claude's research",
+  "kind": "Food delivery app"
  },
  {
   "id": "r-kruti",
@@ -714,10 +740,10 @@
   "started": 2025,
   "closed": 2026,
   "clues": [
+   "I could book a cab, order food and pay bills.",
    "I vanished in April 2026, and my maker never published a goodbye.",
    "My website said I was only under maintenance.",
    "I understood 13 Indian languages.",
-   "I could book a cab, order food and pay bills.",
    "I came from the family of companies behind the ride app Ola.",
    "My name has five letters and is a shorter form of my maker's name, Krutrim."
   ],
@@ -729,7 +755,8 @@
    "https://swadeshiapps.com/productivity/krutrim-assistant",
    "https://en.wikipedia.org/wiki/Kruti"
   ],
-  "approved_by": "Claude's research"
+  "approved_by": "Claude's research",
+  "kind": "AI assistant"
  },
  {
   "id": "r-ollie",
@@ -741,11 +768,11 @@
   "started": 2026,
   "closed": 2026,
   "clues": [
+   "I kept families organized, from calendars to meals and bills.",
    "I launched and died in 2026.",
    "I closed about two months after announcing a $7.5 million investment.",
    "I had no app to download. You just texted me.",
    "I was an AI assistant that promised to respect your privacy.",
-   "I kept families organized, from calendars to meals and bills.",
    "My name is a jump that skateboarders learn first."
   ],
   "cause": "It ran out of room to grow",
@@ -756,7 +783,8 @@
    "https://get-alfred.ai/blog/ollie-shutdown",
    "https://killedbyai.net/"
   ],
-  "approved_by": "Claude's research"
+  "approved_by": "Claude's research",
+  "kind": "Family assistant"
  },
  {
   "id": "r-qclaw",
@@ -768,9 +796,9 @@
   "started": 2026,
   "closed": 2026,
   "clues": [
+   "You could control your computer from far away by messaging me on WeChat.",
    "I died on Christmas Eve, 2026.",
    "I lived for about nine months.",
-   "You could control your computer from far away by messaging me on WeChat.",
    "My users were moved to a product called WorkBuddy.",
    "Tencent made me.",
    "My name is one letter, then the part a lobster pinches with."
@@ -783,7 +811,8 @@
    "https://longbridge.com/en/news/309698726",
    "https://aiidelist.com/blog/qclaw-shutdown-tencent-workbuddy-migration"
   ],
-  "approved_by": "Claude's research"
+  "approved_by": "Claude's research",
+  "kind": "AI assistant"
  },
  {
   "id": "r-vellumpersonalassistant",
@@ -796,11 +825,11 @@
   "started": 2026,
   "closed": 2026,
   "clues": [
+   "I remembered things about you and did tasks for you.",
    "I launched in 2026 and was switched off that November.",
    "My maker blamed fierce competition.",
    "My code is still free for anyone to run.",
    "I had my own identity, with my own email address and Slack handle.",
-   "I remembered things about you and did tasks for you.",
    "My first word is a fine writing material once made from calfskin."
   ],
   "cause": "Too much competition",
@@ -811,6 +840,7 @@
    "https://mausbot.com/alternatives/vellum",
    "https://aitoolgraveyard.com/tools/vellum-personal-assistant/"
   ],
-  "approved_by": "Claude's research"
+  "approved_by": "Claude's research",
+  "kind": "AI assistant"
  }
 ]

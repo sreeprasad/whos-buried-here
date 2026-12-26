@@ -19,6 +19,7 @@ class Company(BaseModel):
     id: str
     name: str
     aliases: list[str] = []
+    kind: str = ""  # what it was, such as "Photo app". Shown from the start
     level: int = Field(ge=1, le=3)
     started: int = Field(ge=2021)
     closed: int = Field(le=2027)  # 2027 is for closings that are already announced
@@ -33,7 +34,7 @@ class Company(BaseModel):
     def _sane(self):
         if self.closed < self.started:
             raise ValueError(f"{self.name} closed before it started")
-        for clue in self.clues:
+        for clue in [*self.clues, self.kind]:
             if self.leaks(clue):
                 raise ValueError(f"A saved clue gives away {self.name}: {clue}")
         return self

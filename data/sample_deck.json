@@ -1,11 +1,65 @@
 [
- {"id":"s1","name":"Gas","aliases":["Gas app"],"level":1,"started":2022,"closed":2023,
-  "clues":["I was the number one app in America, and gone about 15 months after I launched.","My biggest fans were teenagers.","I let people send their friends anonymous compliments.","I knocked TikTok off the top of the App Store.","Discord bought me when I was five months old.","My name has three letters, and most cars need it."],
-  "cause":"The crowd moved on","story":"It launched in August 2022 and Discord bought it in January 2023. People stopped using it, and it closed that November."},
- {"id":"s2","name":"Artifact","aliases":["Artifact News"],"level":2,"started":2023,"closed":2024,
-  "clues":["My makers gave up on me less than a year after launch.","I used AI to pick what you read.","People called me TikTok for text.","Google Play gave me an app of the year award.","Yahoo bought my technology in 2024.","The two founders of Instagram made me."],
-  "cause":"The market was too small","story":"It was a news app that learned what you like. A year after launch, its founders said the market wasn't big enough to keep going."},
- {"id":"s3","name":"Post News","aliases":["Post"],"level":3,"started":2022,"closed":2024,
-  "clues":["I was born in November 2022, just as many people wanted to leave another app.","Andreessen Horowitz backed me.","You could pay for one article at a time on me.","Around 430,000 people signed up for me.","The man who used to run Waze made me.","I wanted to be a kinder Twitter, and I'm named after what you do there."],
-  "cause":"It grew too slowly","story":"It was a Twitter alternative without the shouting. In April 2024 its founder said it wasn't growing fast enough to become a real business."}
+ {
+  "id": "s1",
+  "name": "Gas",
+  "aliases": [
+   "Gas app"
+  ],
+  "level": 1,
+  "started": 2022,
+  "closed": 2023,
+  "clues": [
+   "I was the number one app in America, and gone about 15 months after I launched.",
+   "My biggest fans were teenagers.",
+   "I let people send their friends anonymous compliments.",
+   "I knocked TikTok off the top of the App Store.",
+   "Discord bought me when I was five months old.",
+   "My name has three letters, and most cars need it."
+  ],
+  "cause": "The crowd moved on",
+  "story": "It launched in August 2022 and Discord bought it in January 2023. People stopped using it, and it closed that November.",
+  "kind": "Social app for teens"
+ },
+ {
+  "id": "s2",
+  "name": "Artifact",
+  "aliases": [
+   "Artifact News"
+  ],
+  "level": 2,
+  "started": 2023,
+  "closed": 2024,
+  "clues": [
+   "My makers gave up on me less than a year after launch.",
+   "I used AI to pick what you read.",
+   "People called me TikTok for text.",
+   "Google Play gave me an app of the year award.",
+   "Yahoo bought my technology in 2024.",
+   "The two founders of Instagram made me."
+  ],
+  "cause": "The market was too small",
+  "story": "It was a news app that learned what you like. A year after launch, its founders said the market wasn't big enough to keep going.",
+  "kind": "News app"
+ },
+ {
+  "id": "s3",
+  "name": "Post News",
+  "aliases": [
+   "Post"
+  ],
+  "level": 3,
+  "started": 2022,
+  "closed": 2024,
+  "clues": [
+   "I was born in November 2022, just as many people wanted to leave another app.",
+   "Andreessen Horowitz backed me.",
+   "You could pay for one article at a time on me.",
+   "Around 430,000 people signed up for me.",
+   "The man who used to run Waze made me.",
+   "I wanted to be a kinder Twitter, and I'm named after what you do there."
+  ],
+  "cause": "It grew too slowly",
+  "story": "It was a Twitter alternative without the shouting. In April 2024 its founder said it wasn't growing fast enough to become a real business.",
+  "kind": "Social network"
+ }
 ]

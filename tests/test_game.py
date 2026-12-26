@@ -83,11 +83,12 @@ def test_answer_never_reaches_the_screen_early():
         v = g.guess(f"wrong {n}")
 
 
-def test_letters_uncover_every_two_wrong():
+def test_each_wrong_guess_uncovers_a_letter():
     g = new(); g.start(); shown = []
     for n in range(5):
         shown.append(sum(ch is not None for ch in g.view()["letters"])); g.guess(f"wrong {n}")
-    assert shown == [0, 0, 1, 1, 2]
+    assert shown[:3] == [0, 1, 2] and shown == sorted(shown)
+    assert g.view()["letters"][0] is not None
 
 
 def test_clue_is_instant_and_the_comment_comes_later():

@@ -59,3 +59,4 @@ header{display:block}
 .fall{animation:fall .7s ease-in forwards}
 @keyframes fall{to{opacity:0;transform:translateY(46px) rotate(24deg)}}
 .busy #digger{animation:d .3s ease-in-out infinite alternate}
+.say b{display:inline-block;background:#ff8f6b;color:var(--dark);border-radius:8px;padding:1px 10px;font-size:15px;font-weight:800;margin-bottom:4px}

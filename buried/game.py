@@ -162,6 +162,7 @@ class Game:
             return out
         company = self._deck.get(s["company_id"])
         over = s["status"] != "guessing"
+        out |= {"kind": company.kind, "years": f"{company.started} to {company.closed}"}
         out["letters"] = _letters(company.name, len(out["guesses"]), over)
         if over:
             out["answer"] = company.model_dump(include={"name", "started", "closed", "cause", "story"})
@@ -169,9 +170,9 @@ class Game:
 
 
 def _letters(name: str, wrong: int, over: bool) -> list[str | None]:
-    """The name with hidden letters as None. Two wrong guesses uncover one letter."""
-    spots = [i for i, ch in enumerate(name) if ch != " "]
-    order = random.Random(name).sample(spots, len(spots))
+    """The name with hidden letters as None. Each wrong guess uncovers one, starting with the first."""
+    spots = [i for i, ch in enumerate(name) if ch.isalnum()]
+    order = [spots[0], *random.Random(name).sample(spots[1:], len(spots) - 1)]
     # never uncover more than half of a short name
-    shown = set(order[: min(wrong // 2, len(spots) // 2)])
-    return [ch if over or ch == " " or i in shown else None for i, ch in enumerate(name)]
+    shown = set(order[: min(wrong, len(spots) // 2)])
+    return [ch if over or i not in spots or i in shown else None for i, ch in enumerate(name)]

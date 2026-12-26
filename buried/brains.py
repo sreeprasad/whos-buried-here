@@ -45,6 +45,7 @@ class Names(BaseModel):
 
 
 class Draft(BaseModel):
+    kind: str = Field("", description="What it was in 1 to 4 plain words, such as 'Photo app'")
     aliases: list[str] = Field(description="Other names a player might type")
     clues: list[str] = Field(description="Exactly six clues, from vague to obvious")
     cause: str = Field(description="Cause of death in 2 to 6 words")
@@ -167,8 +168,10 @@ class Brains:
         return self._ask(self.careful, Draft, (
             f"Write a guessing puzzle about '{company}', which ran from {started} to {closed}.\n"
             f"Use ONLY these facts:\n{_facts(facts)}\n\n"
-            f"Write exactly {MAX_GUESSES} clues, spoken by the company as 'I'. Clue 1 is vague and clue 6 is nearly "
-            "obvious. Each is one plain sentence under 20 words. Never write the company's name or any part of it."
+            f"Write exactly {MAX_GUESSES} clues, spoken by the company as 'I'. Clue 1 says what "
+            "people did with it, and clue 6 is nearly obvious, such as a hint about the meaning or sound of the name. "
+            "Use things an ordinary player would remember, not founders or investors, unless they are famous. "
+            "Each is one plain sentence under 20 words. Never write the company's name or any part of it."
             + (f"\n\nYour last try was rejected: {complaint}" if complaint else "")))[0]
 
     def react(self, company: Company, guess: str) -> str:

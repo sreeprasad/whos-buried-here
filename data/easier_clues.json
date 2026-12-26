@@ -1,0 +1,493 @@
+{
+ "gas": {
+  "kind": "Social app for teens",
+  "clues": [
+   "High schoolers used me to send each other compliments.",
+   "I was anonymous: you got a nice message, but not the name of who sent it.",
+   "I passed TikTok to reach number one on the App Store.",
+   "I sold a paid extra called God Mode, which gave hints about who picked you.",
+   "Discord bought me in January 2023, then closed me that November.",
+   "My name is what you put in a car to make it go."
+  ]
+ },
+ "poparazzi": {
+  "kind": "Photo app",
+  "clues": [
+   "I didn't let you post photos of yourself. Your friends had to take them.",
+   "I banned selfies.",
+   "I reached number one on the App Store.",
+   "I hid follower and like counts, and nobody could leave a comment.",
+   "After I closed, Meta hired people from my team.",
+   "My name sounds like the photographers who chase celebrities, but starts like popcorn."
+  ]
+ },
+ "universe": {
+  "kind": "K-pop fan app",
+  "clues": [
+   "I connected K-pop stars with their fans.",
+   "The South Korean game company NCSoft made me.",
+   "I was downloaded more than 20 million times.",
+   "I used AI to copy the voices of K-pop stars for private calls.",
+   "I handed my service over to the company behind the fan app Bubble.",
+   "My name means everything there is: all the stars, planets and space."
+  ]
+ },
+ "artifact": {
+  "kind": "News app",
+  "clues": [
+   "I used AI to pick news stories for you.",
+   "The two people who started Instagram made me.",
+   "Only eight people worked on me.",
+   "My founders decided not enough people wanted what I made.",
+   "My name mixes the words articles, artificial intelligence and fact.",
+   "My name is also an old object you would see in a history museum."
+  ]
+ },
+ "mayd": {
+  "kind": "Medicine delivery app",
+  "clues": [
+   "I brought medicine and pharmacy products to your door within minutes.",
+   "I worked in about 70 cities in Germany.",
+   "I lost 33 million euros in a single year.",
+   "Germany's switch to digital prescriptions came too late to save me.",
+   "I filed for insolvency in June 2024.",
+   "My name sounds like someone who cleans houses, but it's spelled with a Y."
+  ]
+ },
+ "entropy": {
+  "kind": "Crypto startup",
+  "clues": [
+   "I began as a safer way for people to hold their own crypto.",
+   "I later became a tool for automating crypto tasks, a bit like Zapier.",
+   "The big investor Andreessen Horowitz led a $25 million round for me.",
+   "I gave my leftover money back to my investors.",
+   "I closed because I couldn't grow big enough to satisfy investors.",
+   "My name is the science word for disorder, which always increases."
+  ]
+ },
+ "yupp": {
+  "kind": "Chatbot comparison site",
+  "clues": [
+   "I showed you answers from different chatbots side by side.",
+   "I launched with $33 million and closed nine months later.",
+   "I had 1.3 million users when I died.",
+   "A crypto fund led my investors.",
+   "I paid people for saying which answer was better.",
+   "My name is a casual way to say yes, with one P too many."
+  ]
+ },
+ "phind": {
+  "kind": "AI search engine",
+  "clues": [
+   "I was a search engine for programmers.",
+   "I answered coding questions with code and links to my sources.",
+   "My first name was a common greeting.",
+   "I trained my own AI model with 70 billion parameters.",
+   "I stopped searching on January 16, 2026 and gave paying users some money back.",
+   "My name sounds like what you do after you search, but it starts with PH."
+  ]
+ },
+ "relay-app": {
+  "kind": "Automation tool",
+  "clues": [
+   "I connected your work apps so tasks could run by themselves.",
+   "I competed with Zapier.",
+   "I could pause and wait for a person to approve a step.",
+   "All my users' workflows were deleted when I closed in 2026.",
+   "My founder and others from my team went to work on Google Chrome.",
+   "My name is a race where runners pass a baton."
+  ]
+ },
+ "humane-ai-pin": {
+  "kind": "AI gadget you wear",
+  "clues": [
+   "You clipped me to your shirt, and I was meant to replace your phone.",
+   "People who used to work at Apple made me.",
+   "I cost $699, plus $24 every month.",
+   "Owners were told to stop using my charging case because it could catch fire.",
+   "HP bought what was left of my company for $116 million.",
+   "My first word means kind and caring. My last is a small thing you fasten to clothes."
+  ],
+  "name": "Humane AI Pin"
+ },
+ "sora": {
+  "kind": "AI video app",
+  "clues": [
+   "You typed what you wanted to see, and I made a video of it.",
+   "You could scan your face and star in videos made by AI.",
+   "People worried about the fake videos of real people made with me.",
+   "A $1 billion deal with Disney fell apart.",
+   "The company behind ChatGPT made me.",
+   "My name has four letters and means sky in Japanese."
+  ]
+ },
+ "arc-browser": {
+  "kind": "Web browser",
+  "clues": [
+   "I put your tabs down the side instead of along the top.",
+   "You could sort your tabs into groups called Spaces.",
+   "More than a million people used me.",
+   "I closed on December 22, 2026.",
+   "My makers left me to work on a newer AI browser called Dia.",
+   "My first word is a curved line, like part of a circle."
+  ]
+ },
+ "car-thing": {
+  "kind": "Music gadget",
+  "clues": [
+   "I sat on your dashboard and played your music.",
+   "I had a touchscreen and one big dial.",
+   "I cost about $90, and you needed a phone to use me.",
+   "In December 2024, every one of us stopped working for good.",
+   "Spotify made me.",
+   "My name is very plain: a vehicle, then a word for any object."
+  ],
+  "closed": 2024
+ },
+ "wazirx-nft-marketplace": {
+  "kind": "Site for buying digital art",
+  "clues": [
+   "I was a place in India to buy and sell NFTs.",
+   "I said I was the first of my kind in India.",
+   "In my last 30 days, only about $112 changed hands on me.",
+   "The crypto exchange I belonged to argued with Binance over who owned it.",
+   "I belonged to one of India's best-known crypto exchanges.",
+   "My name starts with a word for a royal minister, then an X."
+  ]
+ },
+ "nifty": {
+  "kind": "NFT site",
+  "clues": [
+   "I sold digital collectibles from famous movies and TV shows.",
+   "I worked with Warner Bros.",
+   "I sold NFTs for The Matrix and Game of Thrones.",
+   "Mark Cuban was one of my investors.",
+   "I was based in Miami and ran out of money in 2023.",
+   "My name is a cheerful old word for clever or handy, and it sounds like NFT."
+  ],
+  "name": "Nifty's",
+  "aliases": [
+   "Nifty",
+   "Niftys"
+  ]
+ },
+ "r-chatgptatlas": {
+  "kind": "Web browser",
+  "clues": [
+   "I was a web browser with a chatbot built in.",
+   "I lived for 292 days.",
+   "I launched on Mac computers.",
+   "My agent mode could carry out tasks on websites for you.",
+   "The company that made me also killed its Sora app the same year.",
+   "I share my name with the Titan who held up the sky, and with a book of maps."
+  ]
+ },
+ "r-openaioperator": {
+  "kind": "AI assistant",
+  "clues": [
+   "I could click, type and fill in forms on websites for you.",
+   "I lasted about seven months, all of them in 2025.",
+   "At first, only ChatGPT Pro subscribers in the United States could use me.",
+   "I was a research preview, not a finished product.",
+   "My skills were folded into a newer tool inside ChatGPT.",
+   "My name is also the person who once connected your phone calls."
+  ]
+ },
+ "r-highguard": {
+  "kind": "Online shooter game",
+  "clues": [
+   "I was a free online shooter where small teams raided each other's bases.",
+   "I lasted 45 days.",
+   "About two million people tried me.",
+   "I was revealed at The Game Awards in December 2025.",
+   "Some of my makers had worked on Apex Legends.",
+   "My name joins the opposite of low with a word for someone who protects."
+  ]
+ },
+ "r-galaxyztrifold": {
+  "kind": "Phone",
+  "clues": [
+   "I was a phone with two hinges and three display panels.",
+   "I was on sale for less than five months.",
+   "I'm a product, not a company.",
+   "I went on sale in South Korea first, in December 2025.",
+   "I cost about $2,900.",
+   "Samsung made me, and my name says I bend in three."
+  ]
+ },
+ "r-rainbowsixmobile": {
+  "kind": "Phone game",
+  "clues": [
+   "I passed ten million downloads on Google Play.",
+   "My servers close on January 15, 2027.",
+   "I reached Latin America in 2025, months before the rest of the world.",
+   "I had a crossover with the heist game PAYDAY.",
+   "Ubisoft made me as the phone version of a famous tactical shooter.",
+   "My name has an arc of colors and the number after five."
+  ]
+ },
+ "r-pubgblindspot": {
+  "kind": "Online shooter game",
+  "clues": [
+   "I was a tactical shooter seen from above.",
+   "I lasted 53 days.",
+   "I was first shown under the name Project ARC.",
+   "I never got past early access.",
+   "I'm a spin-off of one of the best-known battle royale games.",
+   "My name is the area your car mirrors can't show you."
+  ]
+ },
+ "r-marvelmysticmayhem": {
+  "kind": "Phone game",
+  "clues": [
+   "My story was about heroes fighting a villain called Nightmare inside dreams.",
+   "My end was announced on Christmas Eve.",
+   "I launched in June 2025 and was gone by the end of the next April.",
+   "I was a free role-playing game for phones.",
+   "NetEase made me.",
+   "All three words in my name start with M, and the first is the home of Spider-Man."
+  ]
+ },
+ "r-notionmail": {
+  "kind": "Email app",
+  "clues": [
+   "I worked on top of Gmail.",
+   "I lasted about 17 months.",
+   "My maker built me after buying a private messaging startup called Skiff.",
+   "More than half of my users never opened me.",
+   "AI agents took over my job of sorting and answering messages.",
+   "My maker is known for its notes and workspace app, and I handled your letters."
+  ]
+ },
+ "r-instantcheckout": {
+  "kind": "Shopping feature",
+  "clues": [
+   "I let people buy things without leaving ChatGPT.",
+   "I lasted about six months.",
+   "Stripe helped build me.",
+   "I could only sell you one item at a time.",
+   "I started with Etsy sellers in the United States.",
+   "My first word describes noodles made in minutes. My second is where you pay in a store."
+  ]
+ },
+ "r-githubspark": {
+  "kind": "AI app builder",
+  "clues": [
+   "You described an app in plain words, and I built it.",
+   "I opened to the public in July 2025 and was retired in August 2026.",
+   "I never left preview.",
+   "At first, only people paying for Copilot Pro+ could use me.",
+   "My old page now sends visitors to Copilot.",
+   "My maker is where millions of developers keep their code. My other word can start a fire."
+  ]
+ },
+ "r-chatgptagent": {
+  "kind": "AI assistant",
+  "clues": [
+   "I was made by joining two older tools: one that browsed and one that did research.",
+   "I arrived in July 2025 and was gone by early August 2026.",
+   "I was removed without advance notice.",
+   "I replaced OpenAI's Operator.",
+   "My maker now sends people to a product called ChatGPT Work.",
+   "My first word is the world's best-known chatbot. My second is James Bond's job."
+  ]
+ },
+ "r-chatgptpulse": {
+  "kind": "Daily AI briefing",
+  "clues": [
+   "Each morning I gave you a set of cards about your day.",
+   "I lasted about nine months.",
+   "Only people on the Pro plan could use me.",
+   "I did my work overnight, while you slept.",
+   "Scheduled tasks in ChatGPT replaced me.",
+   "A nurse can check my name at your wrist."
+  ]
+ },
+ "r-googleopal": {
+  "kind": "AI app builder",
+  "clues": [
+   "I let people build small AI apps without writing code.",
+   "I lasted a year and three months.",
+   "I was a Labs experiment.",
+   "My users' files stayed in their Google Drive after I died.",
+   "My ideas live on as skills in Gemini.",
+   "My name is a gemstone that flashes many colors."
+  ]
+ },
+ "r-googlejules": {
+  "kind": "AI coding helper",
+  "clues": [
+   "I wrote code in the background while you did something else.",
+   "My last day is December 31, 2026.",
+   "I stopped taking new work on November 11, 2026.",
+   "I worked on projects stored in GitHub.",
+   "My users are being moved to a product called Antigravity.",
+   "I share my first name with Mr. Verne, who wrote about going around the world in 80 days."
+  ]
+ },
+ "r-kingofmeat": {
+  "kind": "Party game",
+  "clues": [
+   "I was an Amazon game where up to four players ran through dungeons.",
+   "I lasted about six months.",
+   "Everyone who bought me got a refund.",
+   "I cost $30.",
+   "MrBeast made a video to promote me.",
+   "My name crowns the ruler of everything a butcher sells."
+  ]
+ },
+ "r-doppl": {
+  "kind": "Fashion app",
+  "clues": [
+   "I showed you what clothes would look like on you.",
+   "I lasted ten months.",
+   "Only adults in the United States could use me.",
+   "I came from Google Labs.",
+   "You gave me one full-body photo of yourself.",
+   "My name is short for a word that means your exact lookalike."
+  ]
+ },
+ "r-openaiagentbuilder": {
+  "kind": "Tool for making AI agents",
+  "clues": [
+   "I was a canvas where you dragged and connected boxes.",
+   "My end was announced on June 3, 2026, almost six months ahead.",
+   "I was introduced on stage at a developer event in October 2025.",
+   "I was part of a set of tools called AgentKit.",
+   "OpenAI closed me on the same day as its Evals platform.",
+   "My name says what I made, then the word for someone who puts up houses."
+  ]
+ },
+ "r-huxe": {
+  "kind": "Audio app",
+  "clues": [
+   "I turned your inbox and calendar into something you could listen to.",
+   "I raised $4.6 million.",
+   "I opened to everyone in September 2025 and went silent the next May.",
+   "People who had worked on Google's NotebookLM made me.",
+   "Spotify was moving into the same idea the month I closed.",
+   "My name has four letters: it starts with H, ends with E, and has an X in it."
+  ]
+ },
+ "r-llamaapi": {
+  "kind": "Service for developers",
+  "clues": [
+   "I let developers use an AI model without running it on their own computers.",
+   "I lasted about 14 months.",
+   "I never left public preview.",
+   "I was launched at my maker's first conference for developers using its AI models.",
+   "Meta made me.",
+   "My first word is a woolly South American animal that spits."
+  ]
+ },
+ "r-bluejay": {
+  "kind": "Warehouse robot",
+  "clues": [
+   "I had several arms and could handle about 75% of the items my owner stored.",
+   "I was shown to the world in October 2025 and stopped within six months.",
+   "I'm a machine, not a company.",
+   "I was tested in South Carolina.",
+   "I was built for Amazon's same-day delivery warehouses.",
+   "I share my name with a noisy bird and a member of Toronto's baseball team."
+  ]
+ },
+ "r-mixboard": {
+  "kind": "AI mood board",
+  "clues": [
+   "I filled a canvas with pictures, a bit like Pinterest.",
+   "I lived for a year and five days.",
+   "I started in the United States, then opened in more than 180 countries.",
+   "I came from Google Labs.",
+   "I used the image maker nicknamed Nano Banana.",
+   "My name joins what a DJ makes with what a surfer rides."
+  ]
+ },
+ "r-steelhunters": {
+  "kind": "Online shooter game",
+  "clues": [
+   "I was a free shooter about giant fighting robots.",
+   "I lasted about six months, all in 2025.",
+   "I never got out of early access.",
+   "Fewer than 4,500 people ever played me at the same time.",
+   "The company behind World of Tanks made me.",
+   "My name is a strong metal, then people who track down animals."
+  ]
+ },
+ "r-spellcasterschronicles": {
+  "kind": "Online battle game",
+  "clues": [
+   "Two teams of three fought each other with magic.",
+   "I lasted about four months in 2026.",
+   "My record was 888 people playing at once on Steam.",
+   "I was my studio's first multiplayer game.",
+   "My studio also made Detroit: Become Human.",
+   "My first word means people who do magic. My second is what the Narnia books are called."
+  ]
+ },
+ "r-thecubesaveus": {
+  "kind": "Online shooter game",
+  "clues": [
+   "Players searched a giant alien structure on a ruined Earth.",
+   "My end was announced three weeks after I launched.",
+   "I lived for less than two months in the spring of 2026.",
+   "My record was 5,177 people playing at once on Steam.",
+   "A South Korean studio called XLGames made me.",
+   "My name is a six-sided shape, followed by a cry for help."
+  ]
+ },
+ "r-snacc": {
+  "kind": "Food delivery app",
+  "clues": [
+   "I promised food in about 15 minutes.",
+   "I launched in January 2025 and lasted about 13 months.",
+   "I went from an idea to a live app in less than 16 days.",
+   "I worked in two Indian cities, Bengaluru and Gurugram.",
+   "The delivery giant Swiggy owned me.",
+   "My name is a small bite between meals, spelled with two Cs."
+  ]
+ },
+ "r-kruti": {
+  "kind": "AI assistant",
+  "clues": [
+   "I could book a cab, order food and pay bills.",
+   "I vanished in April 2026, and my maker never published a goodbye.",
+   "My website said I was only under maintenance.",
+   "I understood 13 Indian languages.",
+   "I came from the family of companies behind the ride app Ola.",
+   "My name has five letters and is a shorter form of my maker's name, Krutrim."
+  ]
+ },
+ "r-ollie": {
+  "kind": "Family assistant",
+  "clues": [
+   "I kept families organized, from calendars to meals and bills.",
+   "I launched and died in 2026.",
+   "I closed about two months after announcing a $7.5 million investment.",
+   "I had no app to download. You just texted me.",
+   "I was an AI assistant that promised to respect your privacy.",
+   "My name is a jump that skateboarders learn first."
+  ]
+ },
+ "r-qclaw": {
+  "kind": "AI assistant",
+  "clues": [
+   "You could control your computer from far away by messaging me on WeChat.",
+   "I died on Christmas Eve, 2026.",
+   "I lived for about nine months.",
+   "My users were moved to a product called WorkBuddy.",
+   "Tencent made me.",
+   "My name is one letter, then the part a lobster pinches with."
+  ]
+ },
+ "r-vellumpersonalassistant": {
+  "kind": "AI assistant",
+  "clues": [
+   "I remembered things about you and did tasks for you.",
+   "I launched in 2026 and was switched off that November.",
+   "My maker blamed fierce competition.",
+   "My code is still free for anyone to run.",
+   "I had my own identity, with my own email address and Slack handle.",
+   "My first word is a fine writing material once made from calfskin."
+  ]
+ }
+}

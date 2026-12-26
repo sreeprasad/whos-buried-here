@@ -193,7 +193,7 @@ def build_finder(brains, tools: list[tuple[str, Search]], deck_path: str | Path,
                 if len(set(map(norm, clues))) != 6 or not all(clues):
                     raise ValueError("Write exactly six different clues")
                 company = Company(id=re.sub(r"[^a-z0-9]+", "-", name.lower()).strip("-"), name=name,
-                                  aliases=[a for a in draft.aliases if len(norm(a)) > 1], level=1, started=checked.started, closed=checked.closed,
+                                  aliases=[a for a in draft.aliases if len(norm(a)) > 1], level=1, kind=draft.kind.strip()[:40], started=checked.started, closed=checked.closed,
                                   clues=clues, cause=draft.cause, story=draft.story,
                                   facts=[f.text for f in checked.facts],
                                   sources=sorted({u for f in checked.facts for u in f.sources} | set(checked.year_sources)))

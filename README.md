@@ -18,6 +18,7 @@ Put your keys in `.env`, then check them:
     uv run streamlit run app.py      # play in the browser
     uv run dig.py                    # the agent finds a company and waits for your approval
     uv run dig.py --try "CNN+"       # try a company you name first
+    uv run dig.py --improve data/easier_clues.json   # clearer clues for the saved companies
     uv run failure_tests.py --ten    # break things on purpose, then sort ten real companies
     uv run dig.py --add data/new_companies.json   # add 30 ready-made companies
     uv run dig.py --god-mode         # fill the deck to 100 companies without asking you

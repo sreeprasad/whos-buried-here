@@ -6,16 +6,17 @@
    "Gas App",
    "Crush or Melt"
   ],
+  "kind": "Social app for teens",
   "level": 1,
   "started": 2022,
   "closed": 2023,
   "clues": [
-   "I surpassed giants like TikTok to claim the number one spot on the Apple App Store.",
-   "Viral and entirely false online rumors once accused my platform of being linked to human sex trafficking.",
-   "I offered a paid subscription tier called God Mode that gave users hints about secret voters.",
-   "Serial entrepreneur Nikita Bier modeled me after an earlier social polling app he sold to Facebook.",
-   "Gaming chat giant Discord acquired me in January 2023 after my rapid rise in popularity.",
-   "I was an anonymous compliments-based polling app created specifically for high schoolers."
+   "High schoolers used me to send each other compliments.",
+   "I was anonymous: you got a nice message, but not the name of who sent it.",
+   "I passed TikTok to reach number one on the App Store.",
+   "I sold a paid extra called God Mode, which gave hints about who picked you.",
+   "Discord bought me in January 2023, then closed me that November.",
+   "My name is what you put in a car to make it go."
   ],
   "cause": "Steep decline in user activity",
   "story": "Gas was an anonymous compliments-based social polling app for high schoolers that was acquired by Discord. It was permanently shut down after suffering a steep decline in downloads and user engagement.",
@@ -48,16 +49,17 @@
    "Poparazzi by TTYL",
    "TTYL"
   ],
+  "kind": "Photo app",
   "level": 1,
   "started": 2021,
   "closed": 2023,
   "clues": [
-   "I generated viral buzz and preorders on TikTok before raising seed funding led by Floodgate.",
-   "A funding round led by Benchmark pushed my creator's valuation to around 135 million dollars.",
-   "I hid follower and like counts and did not allow users to comment on posts.",
-   "I caused privacy concerns by automatically following all contacts from a user's phonebook upon sign-up.",
-   "I climbed the charts to become the number one app on the App Store.",
-   "I was an app that prevented users from uploading selfies or posting photos of themselves."
+   "I didn't let you post photos of yourself. Your friends had to take them.",
+   "I banned selfies.",
+   "I reached number one on the App Store.",
+   "I hid follower and like counts, and nobody could leave a comment.",
+   "After I closed, Meta hired people from my team.",
+   "My name sounds like the photographers who chase celebrities, but starts like popcorn."
   ],
   "cause": "Shutdown with team joining Meta",
   "story": "Poparazzi was a viral photo app that climbed to number one while banning users from posting photos of themselves. Following its shutdown, Meta hired core members of the development team, including the CEO.",
@@ -94,16 +96,17 @@
    "NCSoft UNIVERSE",
    "UNIVERSE App"
   ],
+  "kind": "K-pop fan app",
   "level": 2,
   "started": 2021,
   "closed": 2023,
   "clues": [
-   "I was created and developed by the South Korean game developer NCSoft.",
-   "I reached more than twenty million global downloads during my run.",
-   "I released original collaborative tracks and music videos through my specialized music initiative.",
-   "I offered a controversial feature that used artificial intelligence to simulate idol voices.",
-   "I was built as an entertainment platform designed for communication between K-pop artists and their fans.",
-   "I ultimately transferred my service and artist intellectual property rights to Dear U."
+   "I connected K-pop stars with their fans.",
+   "The South Korean game company NCSoft made me.",
+   "I was downloaded more than 20 million times.",
+   "I used AI to copy the voices of K-pop stars for private calls.",
+   "I handed my service over to the company behind the fan app Bubble.",
+   "My name means everything there is: all the stars, planets and space."
   ],
   "cause": "Service transferred to Dear U",
   "story": "UNIVERSE was an entertainment platform developed by NCSoft to connect K-pop artists with their fans. It ended its operations after transferring its service and artist intellectual property to Dear U.",
@@ -133,16 +136,17 @@
    "Artifact News",
    "Artifact App"
   ],
+  "kind": "News app",
   "level": 2,
   "started": 2023,
   "closed": 2024,
   "clues": [
-   "I was operated by a small team of eight people.",
-   "I recorded an estimated total of approximately 444,000 downloads between my public debut and December.",
-   "During my wind-down, I disabled posting and commenting while keeping core news reading open through February.",
-   "My founders concluded that the market opportunity was not large enough to justify continued investment.",
-   "My name was formed as a portmanteau of the words articles, artificial intelligence, and fact.",
-   "I was launched by Instagram co-founders Kevin Systrom and Mike Krieger."
+   "I used AI to pick news stories for you.",
+   "The two people who started Instagram made me.",
+   "Only eight people worked on me.",
+   "My founders decided not enough people wanted what I made.",
+   "My name mixes the words articles, artificial intelligence and fact.",
+   "My name is also an old object you would see in a history museum."
   ],
   "cause": "Market opportunity not large enough",
   "story": "Created by Instagram co-founders Kevin Systrom and Mike Krieger, the app used artificial intelligence to deliver news articles. It was shut down after founders decided the market opportunity was not large enough to justify continued investment.",
@@ -173,16 +177,17 @@
    "MAYD",
    "Mayd Delivery"
   ],
+  "kind": "Medicine delivery app",
   "level": 3,
   "started": 2021,
   "closed": 2024,
   "clues": [
-   "I was backed by investors like Lightspeed Venture Partners, Earlybird, 468 Capital, and Target Global.",
-   "My founders, Hanno Heintzenberg and Lukas Pieczonka, previously established the real estate platform McMakler.",
-   "After losing 33 million euros in 2022, I cut couriers and increasingly relied on Uber for deliveries.",
-   "I expanded across around 70 German cities before appointing Florian Linkert as my preliminary insolvency administrator.",
-   "Delays in the official rollout of the digital prescription, or E-Rezept, contributed directly to my downfall.",
-   "I was an on-demand delivery service that brought pharmacy and healthcare products to customers within minutes."
+   "I brought medicine and pharmacy products to your door within minutes.",
+   "I worked in about 70 cities in Germany.",
+   "I lost 33 million euros in a single year.",
+   "Germany's switch to digital prescriptions came too late to save me.",
+   "I filed for insolvency in June 2024.",
+   "My name sounds like someone who cleans houses, but it's spelled with a Y."
   ],
   "cause": "Digital prescription rollout delays",
   "story": "I was an on-demand delivery service bringing pharmacy and healthcare products to customers within minutes across German cities. Hurt by delays in the digital prescription rollout and heavy financial losses, I filed for insolvency in June 2024.",
@@ -216,16 +221,17 @@
    "Entropy Crypto",
    "Entropy Tech"
   ],
+  "kind": "Crypto startup",
   "level": 3,
   "started": 2021,
   "closed": 2026,
   "clues": [
-   "I ultimately shut down because my business model was not venture scale.",
-   "I conducted two rounds of layoffs before deciding to return remaining capital to my investors.",
-   "I secured a 1.95 million dollar pre-seed round in January 2022.",
-   "I pivoted from decentralized crypto self-custody to an automation platform described as a Zapier for crypto.",
-   "Andreessen Horowitz led my 25 million dollar seed funding round.",
-   "My founder and CEO Tux Pacific led me before deciding to pursue research in pharmaceuticals."
+   "I began as a safer way for people to hold their own crypto.",
+   "I later became a tool for automating crypto tasks, a bit like Zapier.",
+   "The big investor Andreessen Horowitz led a $25 million round for me.",
+   "I gave my leftover money back to my investors.",
+   "I closed because I couldn't grow big enough to satisfy investors.",
+   "My name is the science word for disorder, which always increases."
   ],
   "cause": "Model was not venture scale",
   "story": "Entropy was a crypto startup that pivoted from decentralized self-custody to building an automation platform. It shut down after finding its model was not venture scale, returning its remaining capital to investors.",
@@ -258,16 +264,17 @@
   "aliases": [
    "Yupp AI"
   ],
+  "kind": "Chatbot comparison site",
   "level": 3,
   "started": 2025,
   "closed": 2026,
   "clues": [
-   "I returned my remaining funds to my investors when I decided to shut down.",
-   "Investors like Jeff Dean, Biz Stone, Evan Sharp, and Aravind Srinivas backed my venture.",
-   "I raised thirty-three million dollars in seed funding led by Chris Dixon of a16z crypto.",
-   "Over 1.3 million registered users joined my platform to earn credits, rewards, or points.",
-   "Pankaj Gupta and Gilad Mishne founded me as a marketplace for crowdsourced AI model evaluation.",
-   "Users earned rewards by rating and giving feedback on AI responses on my platform."
+   "I showed you answers from different chatbots side by side.",
+   "I launched with $33 million and closed nine months later.",
+   "I had 1.3 million users when I died.",
+   "A crypto fund led my investors.",
+   "I paid people for saying which answer was better.",
+   "My name is a casual way to say yes, with one P too many."
   ],
   "cause": "Lack of strong product-market fit",
   "story": "Yupp was a marketplace and platform for crowdsourced AI model evaluation. It shut down due to a lack of product-market fit and the rapid shift toward agentic systems.",
@@ -300,16 +307,17 @@
    "Phind AI",
    "Hello Search"
   ],
+  "kind": "AI search engine",
   "level": 2,
   "started": 2022,
   "closed": 2026,
   "clues": [
-   "I was a San Francisco startup born in the Y Combinator Summer 2022 batch.",
-   "I was originally known by a common greeting before raising over ten million dollars in funding.",
-   "Michael Royzen and Justin Wei founded me to build specialized systems, including a seventy-billion-parameter language model.",
-   "In December 2025, my third version launched to generate interactive mini-apps and custom widgets.",
-   "On January 16, 2026, I halted operations and issued prorated refunds to my paid subscribers.",
-   "I was an AI search engine designed for developers to answer programming queries with code and citations."
+   "I was a search engine for programmers.",
+   "I answered coding questions with code and links to my sources.",
+   "My first name was a common greeting.",
+   "I trained my own AI model with 70 billion parameters.",
+   "I stopped searching on January 16, 2026 and gave paying users some money back.",
+   "My name sounds like what you do after you search, but it starts with PH."
   ],
   "cause": "Shutdown of search operations",
   "story": "Originating in San Francisco, it was an AI search engine built to answer developer programming questions with code and cited sources. It officially shut down search operations on January 16, 2026, issuing prorated refunds before permanently deleting user data.",
@@ -344,16 +352,17 @@
    "Relay",
    "Relay app"
   ],
+  "kind": "Automation tool",
   "level": 3,
   "started": 2021,
   "closed": 2026,
   "clues": [
-   "I was a San Francisco tech startup backed by eight point one million dollars in total funding.",
-   "Khosla Ventures was an early investor in my software business.",
-   "My founder previously co-founded Timeful, which was acquired by Google.",
-   "I integrated human-in-the-loop approval steps directly into automations.",
-   "I operated as an AI workflow automation platform designed to compete directly against Zapier.",
-   "Founded by Jacob Bank, my staff joined Google's Chrome team after closing down in 2026."
+   "I connected your work apps so tasks could run by themselves.",
+   "I competed with Zapier.",
+   "I could pause and wait for a person to approve a step.",
+   "All my users' workflows were deleted when I closed in 2026.",
+   "My founder and others from my team went to work on Google Chrome.",
+   "My name is a race where runners pass a baton."
   ],
   "cause": "Shutdown with team joining Google",
   "story": "Relay.app was an AI workflow automation platform designed to compete with Zapier. It permanently deleted all user workflows and shut down in 2026 as its staff joined Google's Chrome team.",
@@ -382,7 +391,7 @@
  },
  {
   "id": "humane-ai-pin",
-  "name": "Humane Ai Pin",
+  "name": "Humane AI Pin",
   "aliases": [
    "Humane",
    "Humane AI",
@@ -390,16 +399,17 @@
    "Humane Pin",
    "The AI Pin"
   ],
+  "kind": "AI gadget you wear",
   "level": 1,
   "started": 2024,
   "closed": 2025,
   "clues": [
-   "I raised over $230 million in funding from investors.",
-   "Former Apple employees Imran Chaudhri and Bethany Bongiorno founded me.",
-   "I ran an operating system called CosmOS to serve as a wearable smartphone replacement.",
-   "I warned customers to stop using my charging case due to battery fire concerns.",
-   "I cost $699 with a $24 monthly subscription, but poor reviews caused returns to outpace sales.",
-   "HP acquired my assets for $116 million, and my devices were scheduled to shut down in 2025."
+   "You clipped me to your shirt, and I was meant to replace your phone.",
+   "People who used to work at Apple made me.",
+   "I cost $699, plus $24 every month.",
+   "Owners were told to stop using my charging case because it could catch fire.",
+   "HP bought what was left of my company for $116 million.",
+   "My first word means kind and caring. My last is a small thing you fasten to clothes."
   ],
   "cause": "Returns outpacing sales",
   "story": "The AI Pin was a wearable virtual assistant designed to replace smartphones using an operating system called CosmOS. Following poor reviews and returns outpacing sales, HP acquired its assets for $116 million and scheduled devices to stop functioning.",
@@ -436,16 +446,17 @@
    "Sora AI",
    "Sora App"
   ],
+  "kind": "AI video app",
   "level": 1,
   "started": 2024,
   "closed": 2026,
   "clues": [
-   "I shifted focus toward enterprise productivity and robotics after stepping back from standalone video generation.",
-   "I watched my vertical feed platform experience rapid initial downloads followed by a sharp drop in users.",
-   "I faced widespread criticism over non-consensual imagery and deepfakes of real individuals on my platform.",
-   "I saw a pledged one billion dollar investment and licensing deal with Disney collapse before money changed hands.",
-   "I let users scan their faces to insert lifelike AI versions of themselves into short-form videos.",
-   "I scheduled my AI video generation web and app experiences to officially shut down on April 26, 2026."
+   "You typed what you wanted to see, and I made a video of it.",
+   "You could scan your face and star in videos made by AI.",
+   "People worried about the fake videos of real people made with me.",
+   "A $1 billion deal with Disney fell apart.",
+   "The company behind ChatGPT made me.",
+   "My name has four letters and means sky in Japanese."
   ],
   "cause": "High computing costs and weak retention",
   "story": "Sora was an AI video generation product and social network where users created and shared short-form videos. OpenAI shut it down due to unsustainable computing costs, weak retention, and low financial returns.",
@@ -484,16 +495,17 @@
    "Arc",
    "The Arc Browser"
   ],
+  "kind": "Web browser",
   "level": 1,
   "started": 2022,
   "closed": 2026,
   "clues": [
-   "I was co-founded by Josh Miller and Hursh Agrawal.",
-   "I was acquired by Atlassian in 2025.",
-   "I built my software on Chromium with a user interface written in Swift.",
-   "I reached over one million active users who grouped their tabs into Spaces.",
-   "I replaced traditional top tabs with a vertical sidebar.",
-   "I shut down my flagship browser on December 22, 2026 to pivot to Dia."
+   "I put your tabs down the side instead of along the top.",
+   "You could sort your tabs into groups called Spaces.",
+   "More than a million people used me.",
+   "I closed on December 22, 2026.",
+   "My makers left me to work on a newer AI browser called Dia.",
+   "My first word is a curved line, like part of a circle."
   ],
   "cause": "Rising security and maintenance costs",
   "story": "Arc was a Chromium-based browser featuring a vertical sidebar and tab Spaces. It was shut down on December 22, 2026 due to rising security costs to pivot to Dia.",
@@ -530,16 +542,17 @@
    "Spotify Car Thing",
    "The Car Thing"
   ],
+  "kind": "Music gadget",
   "level": 1,
   "started": 2022,
-  "closed": 2022,
+  "closed": 2024,
   "clues": [
-   "I lost over $31 million on a hardware venture that was discontinued in its debut year.",
-   "I ended production of this roughly $90 gadget due to low consumer demand and supply chain difficulties.",
-   "I gave owners until January 14, 2025, to contact customer service for a refund.",
-   "I told customers to factory reset their units and throw them away as electronic waste.",
-   "I built this dashboard gadget with a touchscreen, a navigation dial, preset buttons, and voice commands.",
-   "I required a smartphone and my paid premium music subscription to use this in-car audio device."
+   "I sat on your dashboard and played your music.",
+   "I had a touchscreen and one big dial.",
+   "I cost about $90, and you needed a phone to use me.",
+   "In December 2024, every one of us stopped working for good.",
+   "Spotify made me.",
+   "My name is very plain: a vehicle, then a word for any object."
   ],
   "cause": "Low demand and supply chain difficulties",
   "story": "Car Thing was an in-car audio streaming hardware device designed for vehicles lacking modern infotainment systems. Spotify canceled production due to low demand and supply chain challenges, ultimately disabling all remaining units in December 2024.",
@@ -575,16 +588,17 @@
    "WazirX NFT Marketplace",
    "WazirX Marketplace"
   ],
+  "kind": "Site for buying digital art",
   "level": 2,
   "started": 2021,
   "closed": 2023,
   "clues": [
-   "I was a decentralized platform where users kept full control of their own assets.",
-   "Tokens bought and sold on my platform were minted on Binance's blockchain.",
-   "In my final thirty days of operation, I recorded only about 112 dollars in total volume.",
-   "Vishakha Singh served as my co-founder and vice president.",
-   "My associated cryptocurrency exchange had a public ownership dispute with Binance.",
-   "I claimed to be India's first NFT marketplace before low traction forced my shutdown."
+   "I was a place in India to buy and sell NFTs.",
+   "I said I was the first of my kind in India.",
+   "In my last 30 days, only about $112 changed hands on me.",
+   "The crypto exchange I belonged to argued with Binance over who owned it.",
+   "I belonged to one of India's best-known crypto exchanges.",
+   "My name starts with a word for a royal minister, then an X."
   ],
   "cause": "Low traction and low trading volume",
   "story": "Launched by an Indian cryptocurrency exchange, the platform claimed to be India's first decentralized NFT marketplace. It shut down after failing to gain traction and experiencing severely low trading volume.",
@@ -616,21 +630,22 @@
  },
  {
   "id": "nifty",
-  "name": "Nifty",
+  "name": "Nifty's",
   "aliases": [
-   "Nifty's",
+   "Nifty",
    "Niftys"
   ],
+  "kind": "NFT site",
   "level": 2,
   "started": 2021,
   "closed": 2023,
   "clues": [
-   "I was founded and based in Miami, United States, after raising ten million dollars in funding.",
-   "Billionaire investor Mark Cuban and Joe Lubin were among the prominent backers supporting my venture.",
-   "Led by co-founder and CEO Jeff Marsilio, I later pivoted toward developing a platform for Web3 creators.",
-   "In May, I shut down my original website in anticipation of launching a decentralized storage platform.",
-   "I guided Warner Bros. digital collectible owners on how to export their private keys before I ceased operations.",
-   "I was known for partnering with Warner Bros. to launch NFTs for The Matrix and Game of Thrones."
+   "I sold digital collectibles from famous movies and TV shows.",
+   "I worked with Warner Bros.",
+   "I sold NFTs for The Matrix and Game of Thrones.",
+   "Mark Cuban was one of my investors.",
+   "I was based in Miami and ran out of money in 2023.",
+   "My name is a cheerful old word for clever or handy, and it sounds like NFT."
   ],
   "cause": "Failed to secure additional investment",
   "story": "Based in Miami, it was an NFT platform that partnered with Warner Bros. to launch collectibles for The Matrix and Game of Thrones. It shut down after failing to secure additional investment and running out of runway.",
@@ -665,13 +680,14 @@
    "Atlas",
    "OpenAI Atlas"
   ],
+  "kind": "Web browser",
   "level": 1,
   "started": 2025,
   "closed": 2026,
   "clues": [
+   "I was a web browser with a chatbot built in.",
    "I lived for 292 days.",
    "I launched on Mac computers.",
-   "I was a web browser with a chatbot built in.",
    "My agent mode could carry out tasks on websites for you.",
    "The company that made me also killed its Sora app the same year.",
    "I share my name with the Titan who held up the sky, and with a book of maps."
@@ -692,14 +708,15 @@
   "aliases": [
    "Operator"
   ],
+  "kind": "AI assistant",
   "level": 1,
   "started": 2025,
   "closed": 2025,
   "clues": [
+   "I could click, type and fill in forms on websites for you.",
    "I lasted about seven months, all of them in 2025.",
    "At first, only ChatGPT Pro subscribers in the United States could use me.",
    "I was a research preview, not a finished product.",
-   "I could click, type and fill in forms on websites for you.",
    "My skills were folded into a newer tool inside ChatGPT.",
    "My name is also the person who once connected your phone calls."
   ],
@@ -717,14 +734,15 @@
   "id": "r-highguard",
   "name": "Highguard",
   "aliases": [],
+  "kind": "Online shooter game",
   "level": 1,
   "started": 2026,
   "closed": 2026,
   "clues": [
+   "I was a free online shooter where small teams raided each other's bases.",
    "I lasted 45 days.",
    "About two million people tried me.",
    "I was revealed at The Game Awards in December 2025.",
-   "I was a free online shooter where small teams raided each other's bases.",
    "Some of my makers had worked on Apex Legends.",
    "My name joins the opposite of low with a word for someone who protects."
   ],
@@ -748,15 +766,16 @@
    "Galaxy TriFold",
    "Samsung Galaxy Z TriFold"
   ],
+  "kind": "Phone",
   "level": 1,
   "started": 2025,
   "closed": 2026,
   "clues": [
+   "I was a phone with two hinges and three display panels.",
    "I was on sale for less than five months.",
    "I'm a product, not a company.",
    "I went on sale in South Korea first, in December 2025.",
    "I cost about $2,900.",
-   "I was a phone with two hinges and three display panels.",
    "Samsung made me, and my name says I bend in three."
   ],
   "cause": "Too expensive to make",
@@ -777,13 +796,14 @@
    "R6 Mobile",
    "Tom Clancy's Rainbow Six Mobile"
   ],
+  "kind": "Phone game",
   "level": 1,
   "started": 2025,
   "closed": 2027,
   "clues": [
+   "I passed ten million downloads on Google Play.",
    "My servers close on January 15, 2027.",
    "I reached Latin America in 2025, months before the rest of the world.",
-   "I passed ten million downloads on Google Play.",
    "I had a crossover with the heist game PAYDAY.",
    "Ubisoft made me as the phone version of a famous tactical shooter.",
    "My name has an arc of colors and the number after five."
@@ -805,14 +825,15 @@
    "Blindspot",
    "PUBG Blindspot"
   ],
+  "kind": "Online shooter game",
   "level": 1,
   "started": 2026,
   "closed": 2026,
   "clues": [
+   "I was a tactical shooter seen from above.",
    "I lasted 53 days.",
    "I was first shown under the name Project ARC.",
    "I never got past early access.",
-   "I was a tactical shooter seen from above.",
    "I'm a spin-off of one of the best-known battle royale games.",
    "My name is the area your car mirrors can't show you."
   ],
@@ -832,15 +853,16 @@
   "aliases": [
    "Mystic Mayhem"
   ],
+  "kind": "Phone game",
   "level": 1,
   "started": 2025,
   "closed": 2026,
   "clues": [
+   "My story was about heroes fighting a villain called Nightmare inside dreams.",
    "My end was announced on Christmas Eve.",
    "I launched in June 2025 and was gone by the end of the next April.",
    "I was a free role-playing game for phones.",
    "NetEase made me.",
-   "My story was about heroes fighting a villain called Nightmare inside dreams.",
    "All three words in my name start with M, and the first is the home of Spider-Man."
   ],
   "cause": "Shut by its publisher",
@@ -857,14 +879,15 @@
   "id": "r-notionmail",
   "name": "Notion Mail",
   "aliases": [],
+  "kind": "Email app",
   "level": 1,
   "started": 2025,
   "closed": 2026,
   "clues": [
+   "I worked on top of Gmail.",
    "I lasted about 17 months.",
    "My maker built me after buying a private messaging startup called Skiff.",
    "More than half of my users never opened me.",
-   "I worked on top of Gmail.",
    "AI agents took over my job of sorting and answering messages.",
    "My maker is known for its notes and workspace app, and I handled your letters."
   ],
@@ -885,15 +908,16 @@
    "ChatGPT Instant Checkout",
    "OpenAI Instant Checkout"
   ],
+  "kind": "Shopping feature",
   "level": 1,
   "started": 2025,
   "closed": 2026,
   "clues": [
+   "I let people buy things without leaving ChatGPT.",
    "I lasted about six months.",
    "Stripe helped build me.",
    "I could only sell you one item at a time.",
    "I started with Etsy sellers in the United States.",
-   "I let people buy things without leaving ChatGPT.",
    "My first word describes noodles made in minutes. My second is where you pay in a store."
   ],
   "cause": "Too few stores joined",
@@ -912,14 +936,15 @@
   "aliases": [
    "Spark"
   ],
+  "kind": "AI app builder",
   "level": 1,
   "started": 2025,
   "closed": 2026,
   "clues": [
+   "You described an app in plain words, and I built it.",
    "I opened to the public in July 2025 and was retired in August 2026.",
    "I never left preview.",
    "At first, only people paying for Copilot Pro+ could use me.",
-   "You described an app in plain words, and I built it.",
    "My old page now sends visitors to Copilot.",
    "My maker is where millions of developers keep their code. My other word can start a fire."
   ],
@@ -940,13 +965,14 @@
    "ChatGPT agent mode",
    "agent mode"
   ],
+  "kind": "AI assistant",
   "level": 2,
   "started": 2025,
   "closed": 2026,
   "clues": [
+   "I was made by joining two older tools: one that browsed and one that did research.",
    "I arrived in July 2025 and was gone by early August 2026.",
    "I was removed without advance notice.",
-   "I was made by joining two older tools: one that browsed and one that did research.",
    "I replaced OpenAI's Operator.",
    "My maker now sends people to a product called ChatGPT Work.",
    "My first word is the world's best-known chatbot. My second is James Bond's job."
@@ -967,14 +993,15 @@
   "aliases": [
    "Pulse"
   ],
+  "kind": "Daily AI briefing",
   "level": 2,
   "started": 2025,
   "closed": 2026,
   "clues": [
+   "Each morning I gave you a set of cards about your day.",
    "I lasted about nine months.",
    "Only people on the Pro plan could use me.",
    "I did my work overnight, while you slept.",
-   "Each morning I gave you a set of cards about your day.",
    "Scheduled tasks in ChatGPT replaced me.",
    "A nurse can check my name at your wrist."
   ],
@@ -994,13 +1021,14 @@
   "aliases": [
    "Opal"
   ],
+  "kind": "AI app builder",
   "level": 2,
   "started": 2025,
   "closed": 2026,
   "clues": [
+   "I let people build small AI apps without writing code.",
    "I lasted a year and three months.",
    "I was a Labs experiment.",
-   "I let people build small AI apps without writing code.",
    "My users' files stayed in their Google Drive after I died.",
    "My ideas live on as skills in Gemini.",
    "My name is a gemstone that flashes many colors."
@@ -1021,13 +1049,14 @@
   "aliases": [
    "Jules"
   ],
+  "kind": "AI coding helper",
   "level": 2,
   "started": 2025,
   "closed": 2026,
   "clues": [
+   "I wrote code in the background while you did something else.",
    "My last day is December 31, 2026.",
    "I stopped taking new work on November 11, 2026.",
-   "I wrote code in the background while you did something else.",
    "I worked on projects stored in GitHub.",
    "My users are being moved to a product called Antigravity.",
    "I share my first name with Mr. Verne, who wrote about going around the world in 80 days."
@@ -1046,15 +1075,16 @@
   "id": "r-kingofmeat",
   "name": "King of Meat",
   "aliases": [],
+  "kind": "Party game",
   "level": 2,
   "started": 2025,
   "closed": 2026,
   "clues": [
+   "I was an Amazon game where up to four players ran through dungeons.",
    "I lasted about six months.",
    "Everyone who bought me got a refund.",
    "I cost $30.",
    "MrBeast made a video to promote me.",
-   "I was an Amazon game where up to four players ran through dungeons.",
    "My name crowns the ruler of everything a butcher sells."
   ],
   "cause": "It never found an audience",
@@ -1073,15 +1103,16 @@
   "aliases": [
    "Google Doppl"
   ],
+  "kind": "Fashion app",
   "level": 2,
   "started": 2025,
   "closed": 2026,
   "clues": [
+   "I showed you what clothes would look like on you.",
    "I lasted ten months.",
    "Only adults in the United States could use me.",
    "I came from Google Labs.",
    "You gave me one full-body photo of yourself.",
-   "I showed you what clothes would look like on you.",
    "My name is short for a word that means your exact lookalike."
   ],
   "cause": "Folded into a bigger product",
@@ -1100,14 +1131,15 @@
   "aliases": [
    "Agent Builder"
   ],
+  "kind": "Tool for making AI agents",
   "level": 2,
   "started": 2025,
   "closed": 2026,
   "clues": [
+   "I was a canvas where you dragged and connected boxes.",
    "My end was announced on June 3, 2026, almost six months ahead.",
    "I was introduced on stage at a developer event in October 2025.",
    "I was part of a set of tools called AgentKit.",
-   "I was a canvas where you dragged and connected boxes.",
    "OpenAI closed me on the same day as its Evals platform.",
    "My name says what I made, then the word for someone who puts up houses."
   ],
@@ -1125,14 +1157,15 @@
   "id": "r-huxe",
   "name": "Huxe",
   "aliases": [],
+  "kind": "Audio app",
   "level": 2,
   "started": 2025,
   "closed": 2026,
   "clues": [
+   "I turned your inbox and calendar into something you could listen to.",
    "I raised $4.6 million.",
    "I opened to everyone in September 2025 and went silent the next May.",
    "People who had worked on Google's NotebookLM made me.",
-   "I turned your inbox and calendar into something you could listen to.",
    "Spotify was moving into the same idea the month I closed.",
    "My name has four letters: it starts with H, ends with E, and has an X in it."
   ],
@@ -1152,14 +1185,15 @@
   "aliases": [
    "Meta Llama API"
   ],
+  "kind": "Service for developers",
   "level": 2,
   "started": 2025,
   "closed": 2026,
   "clues": [
+   "I let developers use an AI model without running it on their own computers.",
    "I lasted about 14 months.",
    "I never left public preview.",
    "I was launched at my maker's first conference for developers using its AI models.",
-   "I let developers use an AI model without running it on their own computers.",
    "Meta made me.",
    "My first word is a woolly South American animal that spits."
   ],
@@ -1180,14 +1214,15 @@
    "Amazon Blue Jay",
    "Bluejay"
   ],
+  "kind": "Warehouse robot",
   "level": 2,
   "started": 2025,
   "closed": 2026,
   "clues": [
+   "I had several arms and could handle about 75% of the items my owner stored.",
    "I was shown to the world in October 2025 and stopped within six months.",
    "I'm a machine, not a company.",
    "I was tested in South Carolina.",
-   "I had several arms and could handle about 75% of the items my owner stored.",
    "I was built for Amazon's same-day delivery warehouses.",
    "I share my name with a noisy bird and a member of Toronto's baseball team."
   ],
@@ -1207,15 +1242,16 @@
   "aliases": [
    "Google Mixboard"
   ],
+  "kind": "AI mood board",
   "level": 3,
   "started": 2025,
   "closed": 2026,
   "clues": [
+   "I filled a canvas with pictures, a bit like Pinterest.",
    "I lived for a year and five days.",
    "I started in the United States, then opened in more than 180 countries.",
    "I came from Google Labs.",
    "I used the image maker nicknamed Nano Banana.",
-   "I filled a canvas with pictures, a bit like Pinterest.",
    "My name joins what a DJ makes with what a surfer rides."
   ],
   "cause": "An experiment that ended",
@@ -1232,14 +1268,15 @@
   "id": "r-steelhunters",
   "name": "Steel Hunters",
   "aliases": [],
+  "kind": "Online shooter game",
   "level": 3,
   "started": 2025,
   "closed": 2025,
   "clues": [
+   "I was a free shooter about giant fighting robots.",
    "I lasted about six months, all in 2025.",
    "I never got out of early access.",
    "Fewer than 4,500 people ever played me at the same time.",
-   "I was a free shooter about giant fighting robots.",
    "The company behind World of Tanks made me.",
    "My name is a strong metal, then people who track down animals."
   ],
@@ -1259,14 +1296,15 @@
   "aliases": [
    "Spellcasters"
   ],
+  "kind": "Online battle game",
   "level": 3,
   "started": 2026,
   "closed": 2026,
   "clues": [
+   "Two teams of three fought each other with magic.",
    "I lasted about four months in 2026.",
    "My record was 888 people playing at once on Steam.",
    "I was my studio's first multiplayer game.",
-   "Two teams of three fought each other with magic.",
    "My studio also made Detroit: Become Human.",
    "My first word means people who do magic. My second is what the Narnia books are called."
   ],
@@ -1287,15 +1325,16 @@
    "The Cube",
    "Cube Save Us"
   ],
+  "kind": "Online shooter game",
   "level": 3,
   "started": 2026,
   "closed": 2026,
   "clues": [
+   "Players searched a giant alien structure on a ruined Earth.",
    "My end was announced three weeks after I launched.",
    "I lived for less than two months in the spring of 2026.",
    "My record was 5,177 people playing at once on Steam.",
    "A South Korean studio called XLGames made me.",
-   "Players searched a giant alien structure on a ruined Earth.",
    "My name is a six-sided shape, followed by a cry for help."
   ],
   "cause": "The players left",
@@ -1314,14 +1353,15 @@
   "aliases": [
    "Swiggy Snacc"
   ],
+  "kind": "Food delivery app",
   "level": 3,
   "started": 2025,
   "closed": 2026,
   "clues": [
+   "I promised food in about 15 minutes.",
    "I launched in January 2025 and lasted about 13 months.",
    "I went from an idea to a live app in less than 16 days.",
    "I worked in two Indian cities, Bengaluru and Gurugram.",
-   "I promised food in about 15 minutes.",
    "The delivery giant Swiggy owned me.",
    "My name is a small bite between meals, spelled with two Cs."
   ],
@@ -1341,14 +1381,15 @@
   "aliases": [
    "Kruti AI"
   ],
+  "kind": "AI assistant",
   "level": 3,
   "started": 2025,
   "closed": 2026,
   "clues": [
+   "I could book a cab, order food and pay bills.",
    "I vanished in April 2026, and my maker never published a goodbye.",
    "My website said I was only under maintenance.",
    "I understood 13 Indian languages.",
-   "I could book a cab, order food and pay bills.",
    "I came from the family of companies behind the ride app Ola.",
    "My name has five letters and is a shorter form of my maker's name, Krutrim."
   ],
@@ -1368,15 +1409,16 @@
   "aliases": [
    "Ollie AI"
   ],
+  "kind": "Family assistant",
   "level": 3,
   "started": 2026,
   "closed": 2026,
   "clues": [
+   "I kept families organized, from calendars to meals and bills.",
    "I launched and died in 2026.",
    "I closed about two months after announcing a $7.5 million investment.",
    "I had no app to download. You just texted me.",
    "I was an AI assistant that promised to respect your privacy.",
-   "I kept families organized, from calendars to meals and bills.",
    "My name is a jump that skateboarders learn first."
   ],
   "cause": "It ran out of room to grow",
@@ -1395,13 +1437,14 @@
   "aliases": [
    "Tencent QClaw"
   ],
+  "kind": "AI assistant",
   "level": 3,
   "started": 2026,
   "closed": 2026,
   "clues": [
+   "You could control your computer from far away by messaging me on WeChat.",
    "I died on Christmas Eve, 2026.",
    "I lived for about nine months.",
-   "You could control your computer from far away by messaging me on WeChat.",
    "My users were moved to a product called WorkBuddy.",
    "Tencent made me.",
    "My name is one letter, then the part a lobster pinches with."
@@ -1423,15 +1466,16 @@
    "Vellum",
    "Vellum Assistant"
   ],
+  "kind": "AI assistant",
   "level": 3,
   "started": 2026,
   "closed": 2026,
   "clues": [
+   "I remembered things about you and did tasks for you.",
    "I launched in 2026 and was switched off that November.",
    "My maker blamed fierce competition.",
    "My code is still free for anyone to run.",
    "I had my own identity, with my own email address and Slack handle.",
-   "I remembered things about you and did tasks for you.",
    "My first word is a fine writing material once made from calfskin."
   ],
   "cause": "Too much competition",

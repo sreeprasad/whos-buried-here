@@ -14,6 +14,7 @@ while view["status"] not in ("finished", "empty"):
         print(f"\nLevel {view['level']} ({view['level_name']})   {name}   {view['guesses_left']} guesses left")
         if view["notice"]:
             print(view["notice"])
+        print(f"{view['kind']}, {view['years']}")
         print(f'  "{view["clues"][-1]}"')
         text = input("Your guess: ")
         view = game.give_up() if text.strip().lower() == "give up" else game.guess(text)

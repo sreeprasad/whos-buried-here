@@ -1,9 +1,11 @@
 """Run the finder. It digs up one company, then waits for you to approve it."""
 import argparse
+import json
 import logging
 import sqlite3
 import sys
 import uuid
+from pathlib import Path
 
 from langgraph.checkpoint.sqlite import SqliteSaver
 from langgraph.types import Command
@@ -15,7 +17,7 @@ from buried import god_mode  # noqa: E402
 from buried.brains import Brains, OutOfCalls  # noqa: E402
 from buried.deck import Deck  # noqa: E402
 from buried.finder import build_finder  # noqa: E402
-from buried.models import LEVELS  # noqa: E402
+from buried.models import LEVELS, Company  # noqa: E402
 from buried.search import ready_tools  # noqa: E402
 
 logging.basicConfig(level=logging.WARNING, format="   ! %(message).140s")
@@ -41,6 +43,7 @@ def main() -> None:
     options.add_argument("--try", dest="names", nargs="+", default=[], metavar="NAME", help="companies to try first")
     options.add_argument("--move", nargs=2, metavar=("NAME", "LEVEL"), help="change the level of a saved company")
     options.add_argument("--add", metavar="FILE", help="add ready-made companies from a JSON file")
+    options.add_argument("--improve", metavar="FILE", help="change saved companies, for example with clearer clues")
     options.add_argument("--god-mode", action="store_true", help="fill the deck without asking you anything")
     options.add_argument("--count", type=int, default=100, help="how many companies the deck should reach in god mode")
     asked = options.parse_args()
@@ -61,6 +64,14 @@ def main() -> None:
         deck.save(settings.DECK)
         print(f"Added {len(new) - len(skipped)}. Already there: {', '.join(skipped) or 'none'}.\n")
         show_levels(deck)
+        return
+    if asked.improve:
+        deck, changes = Deck.load(settings.DECK), json.loads(Path(asked.improve).read_text(encoding="utf-8"))
+        done = [c for c in deck.companies() if c.id in changes]
+        for c in done:
+            deck.add(Company(**{**c.model_dump(), **changes[c.id]}))
+        deck.save(settings.DECK)
+        print(f"Improved {len(done)} of {len(deck.companies())} companies.")
         return
     if asked.god_mode:
         print(f"God mode: no approval, until the deck has {asked.count} companies. Press Ctrl+C to stop; nothing is lost.\n")
