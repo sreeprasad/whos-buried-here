@@ -1,0 +1,15 @@
+# Only these files are uploaded to Google Cloud
+*
+!Dockerfile
+!pyproject.toml
+!uv.lock
+!app.py
+!.streamlit/
+!.streamlit/config.toml
+!buried/
+!buried/*.py
+!screen/
+!screen/*
+!data/
+!data/deck.json
+!data/sample_deck.json
