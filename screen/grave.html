@@ -1,0 +1,41 @@
+<div class="game">
+<header><h1>Who's buried here?</h1><p class="rule">Started after 2020. Gone by 2026.</p></header>
+<section class="scene" aria-label="Graveyard">
+<svg viewBox="0 0 1200 620" preserveAspectRatio="xMidYMax slice" role="img" aria-label="A tombstone covered in dirt, six candles and a gravedigger">
+<defs><linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#6b2f63"/><stop offset=".75" stop-color="#ff9c78"/></linearGradient>
+<linearGradient id="st" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#e9e1ec"/><stop offset="1" stop-color="#a99cb6"/></linearGradient></defs>
+<rect width="1200" height="620" fill="url(#sky)"/>
+<circle cx="395" cy="250" r="78" fill="#ffe9cf"/><circle cx="372" cy="232" r="13" fill="#f6d3b6"/><circle cx="420" cy="272" r="19" fill="#f6d3b6"/>
+<path d="M0 420Q160 310 340 390T700 350T1200 400V620H0Z" fill="#8d4570"/>
+<g fill="#6a2f5e"><path d="M930 420v-92l34-46 34 46v92zM960 282v-34h8v34zM950 258h28v7h-28z"/><path d="M0 470Q260 390 520 450T1200 430V620H0Z"/></g>
+<g fill="none" stroke="#3d1a40" stroke-linecap="round"><path d="M205 520C215 430 190 380 215 300" stroke-width="24"/><path d="M210 400C170 370 150 340 118 330M212 370C250 335 268 310 300 296M214 320C205 280 180 262 172 232M216 310C240 270 236 246 262 216M150 348C132 322 130 306 112 290" stroke-width="10"/></g>
+<path d="M0 520Q300 470 600 500T1200 495V620H0Z" fill="#4a5a3a"/><path d="M0 560Q320 520 640 545T1200 540V620H0Z" fill="#37472f"/>
+<g fill="#8b7f99"><path d="M330 520v-62q0-30 30-30t30 30v62z"/><path d="M1010 522v-70h22v-24h20v24h22v20h-22v50h-20v-50h-22z"/><path d="M40 540v-60q0-36 38-36t38 36v60z"/></g>
+<path d="M330 520v-62q0-30 30-30-14 8-14 30v62zM40 540v-60q0-36 38-36-22 8-22 36v60z" fill="#b5a9c0"/>
+<path d="M470 555L760 555 838 548 740 520z" fill="#26331f"/>
+<path d="M452 556V318Q452 206 600 206T748 318V556Z" fill="url(#st)"/><path d="M748 556V318Q748 206 600 206 722 216 722 326V556Z" fill="#86789a"/>
+<path d="M474 540V322Q474 230 600 230T704 322V540" fill="none" stroke="#9a8da8" stroke-width="4"/>
+<text x="590" y="286" text-anchor="middle" font-family="Grenze Gotisch,Georgia,serif" font-size="38" font-weight="700" fill="#5b4a6b">Here lies</text>
+<g id="name"></g>
+<text id="years" x="590" y="430" text-anchor="middle" font-family="Grenze Gotisch,Georgia,serif" font-size="34" font-weight="600" fill="#5b4a6b"></text>
+<path d="M430 562q30-34 74-26 40-22 92-6 50-18 92 4 48-6 82 28z" fill="#6b4432"/><path d="M430 562q30-34 74-26-24 8-30 26zM596 530q50-18 92 4-52-2-70 28z" fill="#8a5a42"/>
+<g id="candles"></g>
+<g id="digger"><ellipse cx="822" cy="560" rx="62" ry="9" fill="#26331f"/>
+<path d="M796 556v-62h22v62zM826 556v-62h22v62z" fill="#3a3558"/><path d="M790 562q0-14 28-12v12zM824 562q0-14 34-12v12z" fill="#1f1a30"/>
+<path d="M784 502q-6-88 38-92 44 4 40 92z" fill="#c9574a"/><path d="M838 412q28 12 24 90h-16q6-60-8-90z" fill="#9c3d3d"/>
+<circle cx="822" cy="384" r="31" fill="#f3bd97"/><path d="M836 357q22 12 14 42-8 12-20 15 14-22 6-57z" fill="#d99a78"/>
+<path d="M793 392q2 40 30 42 28-4 30-40-14 14-30 10-18 4-30-12z" fill="#efe5ea"/><circle cx="811" cy="381" r="3.6" fill="#2a1230"/><circle cx="831" cy="381" r="3.6" fill="#2a1230"/><path d="M816 388q5 7 11 0" fill="#d98a6c"/>
+<path d="M782 364q40-14 82 0l-3 8q-38-12-77 0zM798 362q0-38 26-38t26 38q-26-8-52 0z" fill="#4b3a5e"/>
+<path d="M768 326l12-3 14 214-10 1z" fill="#a8744d"/><path d="M768 534l32-3q6 26-14 38-20-10-18-35z" fill="#d6cfe0"/><path d="M752 322h42v10h-42z" fill="#8a5a3a"/>
+<path d="M792 432q-24 18-14 42l12-2q0-14 14-22z" fill="#c9574a"/><circle cx="784" cy="476" r="9" fill="#f3bd97"/></g>
+</svg>
+<div class="say" aria-live="polite"><small id="react"></small><span id="clue"></span></div>
+</section>
+<section class="under">
+<div><ol class="levels" id="levels" aria-label="Levels"></ol>
+<form id="form" autocomplete="off"><input id="guess" maxlength="60" aria-label="Company name" placeholder="Company name"><button class="go" id="send">Guess</button></form>
+<div class="row" id="row"><span id="left"></span><button id="give" type="button">Give up</button></div>
+<div class="end" id="end" hidden><h2 id="endT"></h2><p id="endP"></p><button class="go" id="next" type="button"></button></div></div>
+<div id="logbox"><h2>Clues so far</h2><ol id="log"></ol></div>
+</section>
+</div>

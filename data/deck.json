@@ -1,0 +1,1447 @@
+[
+ {
+  "id": "gas",
+  "name": "Gas",
+  "aliases": [
+   "Gas App",
+   "Crush or Melt"
+  ],
+  "level": 1,
+  "started": 2022,
+  "closed": 2023,
+  "clues": [
+   "I surpassed giants like TikTok to claim the number one spot on the Apple App Store.",
+   "Viral and entirely false online rumors once accused my platform of being linked to human sex trafficking.",
+   "I offered a paid subscription tier called God Mode that gave users hints about secret voters.",
+   "Serial entrepreneur Nikita Bier modeled me after an earlier social polling app he sold to Facebook.",
+   "Gaming chat giant Discord acquired me in January 2023 after my rapid rise in popularity.",
+   "I was an anonymous compliments-based polling app created specifically for high schoolers."
+  ],
+  "cause": "Steep decline in user activity",
+  "story": "Gas was an anonymous compliments-based social polling app for high schoolers that was acquired by Discord. It was permanently shut down after suffering a steep decline in downloads and user engagement.",
+  "facts": [
+   "Gas was an anonymous compliments-based social polling app targeted at high schoolers.",
+   "Gas was co-founded by entrepreneur Nikita Bier.",
+   "Gas was acquired by Discord in January 2023.",
+   "Gas reached the No. 1 spot on the Apple App Store, surpassing apps like TikTok.",
+   "Gas was originally launched under the name Crush or Melt.",
+   "Gas offered a paid subscription feature called 'God Mode' that provided hints about who voted for the user.",
+   "The app was targeted by viral, false rumors alleging it was involved in human sex trafficking.",
+   "Gas was modeled after Nikita Bier's earlier app called tbh, which was sold to Facebook.",
+   "Gas was permanently shut down in November 2023 following a steep decline in user activity and downloads."
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Gas_(app)",
+   "https://howitspread.com/cases/gas-app",
+   "https://iol.co.za/business-report/companies/2022-11-12-how-a-viral-teen-app-became-the-center-of-a-sex-trafficking-conspiracy/",
+   "https://rip.so/gas-app.html",
+   "https://techcrunch.com/2023/10/19/discord-kills-gas-anonymous-compliments-app-bought-nine-months-ago/",
+   "https://www.cbinsights.com/company/gas-2"
+  ],
+  "approved_by": "you"
+ },
+ {
+  "id": "poparazzi",
+  "name": "Poparazzi",
+  "aliases": [
+   "Poparazzi App",
+   "Poparazzi by TTYL",
+   "TTYL"
+  ],
+  "level": 1,
+  "started": 2021,
+  "closed": 2023,
+  "clues": [
+   "I generated viral buzz and preorders on TikTok before raising seed funding led by Floodgate.",
+   "A funding round led by Benchmark pushed my creator's valuation to around 135 million dollars.",
+   "I hid follower and like counts and did not allow users to comment on posts.",
+   "I caused privacy concerns by automatically following all contacts from a user's phonebook upon sign-up.",
+   "I climbed the charts to become the number one app on the App Store.",
+   "I was an app that prevented users from uploading selfies or posting photos of themselves."
+  ],
+  "cause": "Shutdown with team joining Meta",
+  "story": "Poparazzi was a viral photo app that climbed to number one while banning users from posting photos of themselves. Following its shutdown, Meta hired core members of the development team, including the CEO.",
+  "facts": [
+   "Poparazzi prevented users from uploading selfies or posting photos of themselves.",
+   "Poparazzi climbed the charts to become the No. 1 app on the App Store.",
+   "Poparazzi was developed by TTYL Inc.",
+   "Poparazzi was co-founded by brothers Alex Ma and Austen Ma.",
+   "Benchmark led a Series A funding round for the company behind Poparazzi.",
+   "Poparazzi caused privacy concerns by automatically following all contacts from a user's phonebook upon sign-up.",
+   "The app hid follower and like counts and did not allow users to comment on posts.",
+   "TTYL achieved a valuation of around $135 million following its funding.",
+   "Poparazzi built pre-launch viral buzz and preorders using TikTok.",
+   "The company raised $2 million in seed funding led by Floodgate.",
+   "Following Poparazzi's shutdown, Meta hired core members of the team including CEO Alex Ma.",
+   "Poparazzi's creators developed another social app named Made with Friends."
+  ],
+  "sources": [
+   "https://dealroom.co/companies/poparazzi/",
+   "https://en.wikipedia.org/wiki/Poparazzi",
+   "https://labusinessjournal.com/technology/social-app-poparazzi-slowdown-after-fast-start/",
+   "https://medium.com/poparazzi/peace-out-poparazzi-34bd37e0e519",
+   "https://techcrunch.com/2021/05/26/poparazzi-hypes-itself-to-the-top-of-the-app-store/",
+   "https://techcrunch.com/2023/05/01/once-hot-photo-sharing-social-app-poparazzi-is-shutting-down/",
+   "https://www.businessinsider.com/how-poparazzi-founder-alex-ma-failed-his-way-to-success-2022-7",
+   "https://www.businessinsider.com/meta-instagram-hires-core-team-buzzy-social-media-app-poparazzi-2023-7"
+  ],
+  "approved_by": "you"
+ },
+ {
+  "id": "universe",
+  "name": "UNIVERSE",
+  "aliases": [
+   "NCSoft UNIVERSE",
+   "UNIVERSE App"
+  ],
+  "level": 2,
+  "started": 2021,
+  "closed": 2023,
+  "clues": [
+   "I was created and developed by the South Korean game developer NCSoft.",
+   "I reached more than twenty million global downloads during my run.",
+   "I released original collaborative tracks and music videos through my specialized music initiative.",
+   "I offered a controversial feature that used artificial intelligence to simulate idol voices.",
+   "I was built as an entertainment platform designed for communication between K-pop artists and their fans.",
+   "I ultimately transferred my service and artist intellectual property rights to Dear U."
+  ],
+  "cause": "Service transferred to Dear U",
+  "story": "UNIVERSE was an entertainment platform developed by NCSoft to connect K-pop artists with their fans. It ended its operations after transferring its service and artist intellectual property to Dear U.",
+  "facts": [
+   "UNIVERSE was created and developed by South Korean game developer NCSoft.",
+   "UNIVERSE was an entertainment platform designed for communication between K-pop artists and their fans.",
+   "UNIVERSE transferred its service and artist intellectual property rights to SM Entertainment affiliate Dear U (Dear U Bubble).",
+   "UNIVERSE reached more than 20 million global downloads.",
+   "The platform offered a controversial 'Private Call' feature that used artificial intelligence to simulate idol voices.",
+   "UNIVERSE released original collaborative tracks and music videos through its 'Universe Music' initiative."
+  ],
+  "sources": [
+   "https://en.m.wikipedia.org/wiki/Universe_(platform)",
+   "https://ko.wikipedia.org/wiki/%EC%9C%A0%EB%8B%88%EB%B2%84%EC%8A%A4_(%ED%94%8C%EB%9E%AB%ED%8F%BC)",
+   "https://thebiaslist.com/2023/01/12/r-i-p-k-pops-universe-app-2021-2023/",
+   "https://www.allkpop.com/article/2023/01/all-service-for-fan-communication-platform-universe-will-come-to-an-end-next-month",
+   "https://www.fnnews.com/news/202301111715299549",
+   "https://www.koreajoongangdaily.com/entertainment/kpop-fan-service-universe-to-shut-down-transfer-to-dear-u-bubble/10747335",
+   "https://www.topstarnews.net/news/articleView.html?idxno=15123953"
+  ],
+  "approved_by": "you"
+ },
+ {
+  "id": "artifact",
+  "name": "Artifact",
+  "aliases": [
+   "Artifact News",
+   "Artifact App"
+  ],
+  "level": 2,
+  "started": 2023,
+  "closed": 2024,
+  "clues": [
+   "I was operated by a small team of eight people.",
+   "I recorded an estimated total of approximately 444,000 downloads between my public debut and December.",
+   "During my wind-down, I disabled posting and commenting while keeping core news reading open through February.",
+   "My founders concluded that the market opportunity was not large enough to justify continued investment.",
+   "My name was formed as a portmanteau of the words articles, artificial intelligence, and fact.",
+   "I was launched by Instagram co-founders Kevin Systrom and Mike Krieger."
+  ],
+  "cause": "Market opportunity not large enough",
+  "story": "Created by Instagram co-founders Kevin Systrom and Mike Krieger, the app used artificial intelligence to deliver news articles. It was shut down after founders decided the market opportunity was not large enough to justify continued investment.",
+  "facts": [
+   "Artifact was created by Instagram co-founders Kevin Systrom and Mike Krieger.",
+   "The app's name is a portmanteau of the words 'articles', 'artificial intelligence', and 'fact'.",
+   "The company shut down the app because the founders concluded the market opportunity was not large enough to justify continued investment.",
+   "Artifact was operated by a small team of eight people.",
+   "Artifact recorded an estimated total of approximately 444,000 downloads between its public debut and December.",
+   "Upon announcing its wind-down, Artifact removed posting and commenting capabilities while keeping core news reading open through the end of February."
+  ],
+  "sources": [
+   "https://appfigures.com/resources/insights/20240119/2-bye-bye-artifact-the-ai-news-feed-that-couldnt",
+   "https://en.wikipedia.org/wiki/Artifact_(app)",
+   "https://iol.co.za/technology/2023-02-01-co-founders-of-instagram-launch-a-text-based-version-of-tiktok/",
+   "https://medium.com/artifact-news/shutting-down-artifact-1e70de46d419",
+   "https://techcrunch.com/2024/01/12/instagram-co-founders-news-aggregation-startup-artifact-to-shut-down/",
+   "https://techcrunch.com/2024/01/18/why-artifact-from-instagrams-founders-failed-shut-down/",
+   "https://www.engadget.com/instagrams-founders-are-shutting-down-artifact-their-year-old-news-app-233431390.html",
+   "https://www.therunway.ventures/p/artifact"
+  ],
+  "approved_by": "god mode"
+ },
+ {
+  "id": "mayd",
+  "name": "Mayd",
+  "aliases": [
+   "MAYD",
+   "Mayd Delivery"
+  ],
+  "level": 3,
+  "started": 2021,
+  "closed": 2024,
+  "clues": [
+   "I was backed by investors like Lightspeed Venture Partners, Earlybird, 468 Capital, and Target Global.",
+   "My founders, Hanno Heintzenberg and Lukas Pieczonka, previously established the real estate platform McMakler.",
+   "After losing 33 million euros in 2022, I cut couriers and increasingly relied on Uber for deliveries.",
+   "I expanded across around 70 German cities before appointing Florian Linkert as my preliminary insolvency administrator.",
+   "Delays in the official rollout of the digital prescription, or E-Rezept, contributed directly to my downfall.",
+   "I was an on-demand delivery service that brought pharmacy and healthcare products to customers within minutes."
+  ],
+  "cause": "Digital prescription rollout delays",
+  "story": "I was an on-demand delivery service bringing pharmacy and healthcare products to customers within minutes across German cities. Hurt by delays in the digital prescription rollout and heavy financial losses, I filed for insolvency in June 2024.",
+  "facts": [
+   "Mayd was founded by Hanno Heintzenberg and Lukas Pieczonka.",
+   "The founders of Mayd previously established or led the real estate platform McMakler.",
+   "Mayd operated as an on-demand delivery service bringing pharmacy and healthcare products to customers within minutes.",
+   "Mayd operated in around 70 German cities.",
+   "Investors in Mayd included Lightspeed Venture Partners, Earlybird, 468 Capital, and Target Global.",
+   "Mayd recorded a financial loss of 33 million euros in 2022.",
+   "To cut operational costs, Mayd reduced its direct courier workforce and increasingly relied on Uber for deliveries.",
+   "Mayd filed for insolvency in June 2024.",
+   "Delays in the official rollout of the digital prescription (E-Rezept) contributed to Mayd's business failure.",
+   "Florian Linkert was appointed as the preliminary insolvency administrator for Mayd."
+  ],
+  "sources": [
+   "https://app.dealroom.co/companies/mayd_group",
+   "https://indexed.vc/companies/mayd",
+   "https://www.apotheke-adhoc.de/nachrichten/detail/markt/mayd-insolvenz-apotheke-bleibt-auf-warenlager-sitzen/",
+   "https://www.apotheke-adhoc.de/nachrichten/detail/markt/nach-pleite-mayd-wird-liquidiert/",
+   "https://www.appbrain.com/app/mayd-meds-at-your-doorsteps/com.mayd.mayd",
+   "https://www.businessinsider.de/gruenderszene/health/nach-crash-der-lebensmittel-lieferdienste-auch-mayd-hat-insolvenz-angemeldet/",
+   "https://www.wiwo.de/unternehmen/handel/von-mcmakler-gruendern-mit-33-millionen-euro-im-minus-medikamenten-lieferant-mayd-ist-pleite/29859928.html"
+  ],
+  "approved_by": "god mode"
+ },
+ {
+  "id": "entropy",
+  "name": "Entropy",
+  "aliases": [
+   "Entropy Crypto",
+   "Entropy Tech"
+  ],
+  "level": 3,
+  "started": 2021,
+  "closed": 2026,
+  "clues": [
+   "I ultimately shut down because my business model was not venture scale.",
+   "I conducted two rounds of layoffs before deciding to return remaining capital to my investors.",
+   "I secured a 1.95 million dollar pre-seed round in January 2022.",
+   "I pivoted from decentralized crypto self-custody to an automation platform described as a Zapier for crypto.",
+   "Andreessen Horowitz led my 25 million dollar seed funding round.",
+   "My founder and CEO Tux Pacific led me before deciding to pursue research in pharmaceuticals."
+  ],
+  "cause": "Model was not venture scale",
+  "story": "Entropy was a crypto startup that pivoted from decentralized self-custody to building an automation platform. It shut down after finding its model was not venture scale, returning its remaining capital to investors.",
+  "facts": [
+   "Tux Pacific was the founder and CEO of Entropy.",
+   "Entropy raised a $25 million seed funding round led by Andreessen Horowitz (a16z).",
+   "Entropy decided to return its remaining capital to investors upon shutting down.",
+   "Entropy originally launched as a decentralized crypto self-custody solution.",
+   "Entropy pivoted to building a crypto automation platform described as a Zapier for crypto.",
+   "Entropy decided to close because its business model was not venture scale.",
+   "Entropy raised a $1.95 million pre-seed round in January 2022.",
+   "Founder Tux Pacific plans to leave crypto and pursue research in pharmaceuticals.",
+   "Entropy conducted two rounds of layoffs prior to its shutdown."
+  ],
+  "sources": [
+   "https://bitcoinist.com/crypto-firm-entropy-calls-it-quits-plans-full-investor-refunds/",
+   "https://cointelegraph.com/news/a16z-backed-crypto-startup-entropy-to-shut-down-refund-investors",
+   "https://crypto.news/a16z-backed-entropy-to-wind-down-after-failing-to-find-a-venture-scale-model/",
+   "https://cryptonews.com/news/a16z-backed-crypto-custody-startup-shut-down-return-capital/",
+   "https://financefeeds.com/a16z-backed-crypto-startup-entropy-to-shut-down/",
+   "https://www.cryptopolitan.com/entropy-shuts-down-promises-refunds/",
+   "https://www.rootdata.com/projects/detail/entropy?k=MjQ1NzE%3D",
+   "https://www.web3graveyard.org/projects/entropy"
+  ],
+  "approved_by": "god mode"
+ },
+ {
+  "id": "yupp",
+  "name": "Yupp",
+  "aliases": [
+   "Yupp AI"
+  ],
+  "level": 3,
+  "started": 2025,
+  "closed": 2026,
+  "clues": [
+   "I returned my remaining funds to my investors when I decided to shut down.",
+   "Investors like Jeff Dean, Biz Stone, Evan Sharp, and Aravind Srinivas backed my venture.",
+   "I raised thirty-three million dollars in seed funding led by Chris Dixon of a16z crypto.",
+   "Over 1.3 million registered users joined my platform to earn credits, rewards, or points.",
+   "Pankaj Gupta and Gilad Mishne founded me as a marketplace for crowdsourced AI model evaluation.",
+   "Users earned rewards by rating and giving feedback on AI responses on my platform."
+  ],
+  "cause": "Lack of strong product-market fit",
+  "story": "Yupp was a marketplace and platform for crowdsourced AI model evaluation. It shut down due to a lack of product-market fit and the rapid shift toward agentic systems.",
+  "facts": [
+   "Yupp was founded by Pankaj Gupta and Gilad Mishne.",
+   "Yupp was a platform and marketplace for crowdsourced AI model evaluation.",
+   "Yupp raised $33 million in seed funding led by a16z crypto's Chris Dixon.",
+   "Investors in Yupp included Jeff Dean, Biz Stone, Evan Sharp, and Aravind Srinivas.",
+   "Yupp registered over 1.3 million users.",
+   "Users could earn credits, rewards, or points by rating or giving feedback on AI responses.",
+   "Yupp decided to shut down due to a lack of strong product-market fit and the rapid shift toward agentic systems.",
+   "Yupp returned remaining funds to its investors when it shut down."
+  ],
+  "sources": [
+   "https://blog.yupp.ai/winddown/",
+   "https://gcmouli.com/posts/the-yupp-story.html",
+   "https://m.economictimes.com/tech/startups/a16z-backed-yupp-ai-shuts-down-operations-here-is-why/amp_articleshow/129934965.cms",
+   "https://techcrunch.com/2026/03/31/yupp-ai-shuts-down-33m-a16z-crypto-chris-dixon/",
+   "https://weusedthis.com/products/yupp",
+   "https://www.prismnews.com/news/crowdsourced-ai-feedback-startup-yuppai-shuts-down-less",
+   "https://www.rootdata.com/news/598121"
+  ],
+  "approved_by": "god mode"
+ },
+ {
+  "id": "phind",
+  "name": "Phind",
+  "aliases": [
+   "Hello",
+   "Phind AI",
+   "Hello Search"
+  ],
+  "level": 2,
+  "started": 2022,
+  "closed": 2026,
+  "clues": [
+   "I was a San Francisco startup born in the Y Combinator Summer 2022 batch.",
+   "I was originally known by a common greeting before raising over ten million dollars in funding.",
+   "Michael Royzen and Justin Wei founded me to build specialized systems, including a seventy-billion-parameter language model.",
+   "In December 2025, my third version launched to generate interactive mini-apps and custom widgets.",
+   "On January 16, 2026, I halted operations and issued prorated refunds to my paid subscribers.",
+   "I was an AI search engine designed for developers to answer programming queries with code and citations."
+  ],
+  "cause": "Shutdown of search operations",
+  "story": "Originating in San Francisco, it was an AI search engine built to answer developer programming questions with code and cited sources. It officially shut down search operations on January 16, 2026, issuing prorated refunds before permanently deleting user data.",
+  "facts": [
+   "Phind was an AI search engine designed for developers to answer programming questions with code and cited sources.",
+   "Phind was founded by Michael Royzen and Justin Wei.",
+   "Phind participated in Y Combinator's Summer 2022 batch (YC S22).",
+   "Phind was originally known as Hello.",
+   "Phind was headquartered in San Francisco, California.",
+   "Phind raised around $10.4 million to $10.9 million in total funding.",
+   "Phind released and trained its own language models, including Phind-70B.",
+   "Phind launched Phind 3 in December 2025 to create interactive mini-apps and custom widgets.",
+   "Phind officially shut down search operations on January 16, 2026, offering prorated refunds to paid subscribers.",
+   "Phind permanently deleted user data after January 30, 2026."
+  ],
+  "sources": [
+   "https://aiwiki.ai/wiki/phind",
+   "https://gtmunpacked.com/what-is/phind/",
+   "https://news.ycombinator.com/item?id=34884338",
+   "https://news.ycombinator.com/item?id=46137548",
+   "https://news.ycombinator.com/item?id=46594533",
+   "https://news.ycombinator.com/item?id=46595637",
+   "https://tolky.to/en/discover-ai/phind",
+   "https://www.cbinsights.com/company/hello-2"
+  ],
+  "approved_by": "god mode"
+ },
+ {
+  "id": "relay-app",
+  "name": "Relay.app",
+  "aliases": [
+   "Relay",
+   "Relay app"
+  ],
+  "level": 3,
+  "started": 2021,
+  "closed": 2026,
+  "clues": [
+   "I was a San Francisco tech startup backed by eight point one million dollars in total funding.",
+   "Khosla Ventures was an early investor in my software business.",
+   "My founder previously co-founded Timeful, which was acquired by Google.",
+   "I integrated human-in-the-loop approval steps directly into automations.",
+   "I operated as an AI workflow automation platform designed to compete directly against Zapier.",
+   "Founded by Jacob Bank, my staff joined Google's Chrome team after closing down in 2026."
+  ],
+  "cause": "Shutdown with team joining Google",
+  "story": "Relay.app was an AI workflow automation platform designed to compete with Zapier. It permanently deleted all user workflows and shut down in 2026 as its staff joined Google's Chrome team.",
+  "facts": [
+   "Relay.app was founded and led by Jacob Bank.",
+   "Relay.app was an AI workflow automation platform designed to compete with Zapier.",
+   "Following Relay's shutdown, Jacob Bank and other staff members joined Google's Chrome team.",
+   "Relay was headquartered in San Francisco.",
+   "Relay raised $8.1 million in total funding.",
+   "Khosla Ventures was an investor in Relay.",
+   "Relay featured human-in-the-loop approval steps in its automations.",
+   "Relay shut down access for free users on August 15, 2026, and for paid users on September 14, 2026.",
+   "All user accounts, workflows, and run history were permanently deleted after Relay shut down.",
+   "Before founding Relay, Jacob Bank co-founded Timeful, which was acquired by Google."
+  ],
+  "sources": [
+   "https://linkedin.com/company/tryrelayapp",
+   "https://manyfails.com/fails/relay",
+   "https://relay.app/",
+   "https://startupobituary.com/p/relay-app",
+   "https://techcrunch.com/2026/08/17/ai-automation-startup-relay-shuts-down-staff-joins-googles-chrome-team/",
+   "https://weusedthis.com/products/relay-app",
+   "https://www.producthunt.com/products/relay-app"
+  ],
+  "approved_by": "god mode"
+ },
+ {
+  "id": "humane-ai-pin",
+  "name": "Humane Ai Pin",
+  "aliases": [
+   "Humane",
+   "Humane AI",
+   "AI Pin",
+   "Humane Pin",
+   "The AI Pin"
+  ],
+  "level": 1,
+  "started": 2024,
+  "closed": 2025,
+  "clues": [
+   "I raised over $230 million in funding from investors.",
+   "Former Apple employees Imran Chaudhri and Bethany Bongiorno founded me.",
+   "I ran an operating system called CosmOS to serve as a wearable smartphone replacement.",
+   "I warned customers to stop using my charging case due to battery fire concerns.",
+   "I cost $699 with a $24 monthly subscription, but poor reviews caused returns to outpace sales.",
+   "HP acquired my assets for $116 million, and my devices were scheduled to shut down in 2025."
+  ],
+  "cause": "Returns outpacing sales",
+  "story": "The AI Pin was a wearable virtual assistant designed to replace smartphones using an operating system called CosmOS. Following poor reviews and returns outpacing sales, HP acquired its assets for $116 million and scheduled devices to stop functioning.",
+  "facts": [
+   "Humane was founded by former Apple employees Imran Chaudhri and Bethany Bongiorno.",
+   "HP acquired Humane's assets for $116 million.",
+   "The AI Pin was designed as a wearable virtual assistant and smartphone replacement.",
+   "The AI Pin ran an operating system called CosmOS.",
+   "Humane raised over $230 million in funding from investors.",
+   "The AI Pin launched at a price of $699 and required a $24 monthly subscription.",
+   "The AI Pin received poor reviews and its returns began outpacing its sales.",
+   "Humane scheduled all AI Pin devices to stop functioning on February 28, 2025.",
+   "Humane warned customers to stop using the charging case due to battery fire concerns.",
+   "The acquired Humane team will form a new AI innovation lab at HP named HP IQ.",
+   "Humane offered refunds only to customers who purchased an AI Pin within the preceding 90 days."
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Humane_Inc.",
+   "https://support.humane.com/hc/en-us/articles/34374173951373-Important-Update-for-Consumer-Ai-Pin-Customers",
+   "https://techcrunch.com/2025/02/18/humanes-ai-pin-is-dead-as-hp-buys-startups-assets-for-116m/",
+   "https://time.com/6333416/humane-ai-pin-launch/",
+   "https://www.axios.com/2025/02/18/humane-ai-pin-shut-down-hp",
+   "https://www.macrumors.com/2025/02/18/humane-ai-pin-discontinued/",
+   "https://www.reuters.com/markets/deals/ai-startup-humane-wind-down-wearable-pin-business-sell-assets-hp-2025-02-19/",
+   "https://www.theverge.com/news/614883/humane-ai-hp-acquisition-pin-shutdown"
+  ],
+  "approved_by": "god mode"
+ },
+ {
+  "id": "sora",
+  "name": "Sora",
+  "aliases": [
+   "OpenAI Sora",
+   "Sora AI",
+   "Sora App"
+  ],
+  "level": 1,
+  "started": 2024,
+  "closed": 2026,
+  "clues": [
+   "I shifted focus toward enterprise productivity and robotics after stepping back from standalone video generation.",
+   "I watched my vertical feed platform experience rapid initial downloads followed by a sharp drop in users.",
+   "I faced widespread criticism over non-consensual imagery and deepfakes of real individuals on my platform.",
+   "I saw a pledged one billion dollar investment and licensing deal with Disney collapse before money changed hands.",
+   "I let users scan their faces to insert lifelike AI versions of themselves into short-form videos.",
+   "I scheduled my AI video generation web and app experiences to officially shut down on April 26, 2026."
+  ],
+  "cause": "High computing costs and weak retention",
+  "story": "Sora was an AI video generation product and social network where users created and shared short-form videos. OpenAI shut it down due to unsustainable computing costs, weak retention, and low financial returns.",
+  "facts": [
+   "Sora was developed by OpenAI as an AI video generation product.",
+   "Sora operated as a social network with a vertical feed where users could generate and share short-form videos.",
+   "A key feature of the Sora app let users scan their faces and insert lifelike AI versions of themselves into videos.",
+   "Disney pledged a 1 billion dollar investment and content licensing deal with OpenAI for Sora.",
+   "The Disney investment and licensing partnership collapsed and was canceled prior to any funds changing hands.",
+   "OpenAI shut down Sora due to high computing costs and weak retention or financial returns.",
+   "The Sora web and app experiences were scheduled to end on April 26, 2026, with API access ending September 24, 2026.",
+   "OpenAI shifted resources away from standalone video generation toward enterprise productivity and robotics.",
+   "Sora experienced rapid initial downloads before suffering a sharp decline in users.",
+   "Sora raised widespread criticism over deepfakes of real individuals and non-consensual imagery."
+  ],
+  "sources": [
+   "https://help.openai.com/en/articles/20001152-what-to-know-about-the-sora-discontinuation?silentLogin=done",
+   "https://pitchbook.com/news/articles/openai-is-sunsetting-sora-but-its-not-the-end-for-ai-video-generation",
+   "https://techcrunch.com/2026/03/24/openais-sora-was-the-creepiest-app-on-your-phone-now-its-shutting-down/",
+   "https://techcrunch.com/2026/03/29/why-openai-really-shut-down-sora/",
+   "https://venturebeat.com/technology/openai-is-shutting-down-sora-its-powerful-ai-video-app",
+   "https://www.aa.com.tr/en/science-technology/openai-shuts-down-video-generating-sora-app/3878272",
+   "https://www.aigraveyard.org/p/openai-sora-v1/",
+   "https://www.bbc.com/news/articles/c3w3e467ewqo",
+   "https://www.cnbc.com/2026/03/24/openai-shutters-short-form-video-app-sora-as-company-reels-in-costs.html",
+   "https://www.forbes.com/sites/ronschmelzer/2026/03/24/openai-discontinues-ai-video-gen-app-sora/",
+   "https://www.theguardian.com/technology/2026/mar/24/openai-ai-video-sora",
+   "https://www.theverge.com/ai-artificial-intelligence/902368/openai-sora-dead-ai-video-generation-competition"
+  ],
+  "approved_by": "god mode"
+ },
+ {
+  "id": "arc-browser",
+  "name": "Arc Browser",
+  "aliases": [
+   "Arc",
+   "The Arc Browser"
+  ],
+  "level": 1,
+  "started": 2022,
+  "closed": 2026,
+  "clues": [
+   "I was co-founded by Josh Miller and Hursh Agrawal.",
+   "I was acquired by Atlassian in 2025.",
+   "I built my software on Chromium with a user interface written in Swift.",
+   "I reached over one million active users who grouped their tabs into Spaces.",
+   "I replaced traditional top tabs with a vertical sidebar.",
+   "I shut down my flagship browser on December 22, 2026 to pivot to Dia."
+  ],
+  "cause": "Rising security and maintenance costs",
+  "story": "Arc was a Chromium-based browser featuring a vertical sidebar and tab Spaces. It was shut down on December 22, 2026 due to rising security costs to pivot to Dia.",
+  "facts": [
+   "Arc was developed by The Browser Company.",
+   "The Browser Company was co-founded by Josh Miller and Hursh Agrawal.",
+   "Arc was built on Chromium and had its user interface written in Swift.",
+   "Arc featured a vertical sidebar instead of traditional top tabs.",
+   "Arc allowed users to group and organize tabs into Spaces.",
+   "At its peak, Arc reached over one million active users.",
+   "The Browser Company shut down Arc to pivot to a new browser called Dia.",
+   "Arc was shut down due to increasing security and vulnerability maintenance costs in the age of AI.",
+   "Arc was officially sunset and shut down on December 22, 2026.",
+   "The Browser Company was acquired by Atlassian in 2025."
+  ],
+  "sources": [
+   "https://arc.net/",
+   "https://arc.net/farewell",
+   "https://en.wikipedia.org/wiki/Arc_(web_browser)",
+   "https://every.to/p/an-oral-history-of-arc-we-made-a-browser-that-people-care-so-much-about",
+   "https://research.contrary.com/report/the-browser-company",
+   "https://resources.arc.net/hc/en-us/articles/44412972248471-Arc-Sunset-Key-Dates-and-What-to-Expect",
+   "https://techcrunch.com/2023/07/25/arc-browser-is-now-available-to-download-for-everyone/",
+   "https://www.macrumors.com/2026/12/22/arc-browser-shuts-down-today/",
+   "https://www.neowin.net/news/arc-is-officially-dead-all-services-have-been-shut-down/",
+   "https://www.theverge.com/tech/1060746/arc-browser-shutdown-alternatives-legacy"
+  ],
+  "approved_by": "god mode"
+ },
+ {
+  "id": "car-thing",
+  "name": "Car Thing",
+  "aliases": [
+   "Spotify Car Thing",
+   "The Car Thing"
+  ],
+  "level": 1,
+  "started": 2022,
+  "closed": 2022,
+  "clues": [
+   "I lost over $31 million on a hardware venture that was discontinued in its debut year.",
+   "I ended production of this roughly $90 gadget due to low consumer demand and supply chain difficulties.",
+   "I gave owners until January 14, 2025, to contact customer service for a refund.",
+   "I told customers to factory reset their units and throw them away as electronic waste.",
+   "I built this dashboard gadget with a touchscreen, a navigation dial, preset buttons, and voice commands.",
+   "I required a smartphone and my paid premium music subscription to use this in-car audio device."
+  ],
+  "cause": "Low demand and supply chain difficulties",
+  "story": "Car Thing was an in-car audio streaming hardware device designed for vehicles lacking modern infotainment systems. Spotify canceled production due to low demand and supply chain challenges, ultimately disabling all remaining units in December 2024.",
+  "facts": [
+   "Car Thing was an in-car audio streaming hardware device developed by Spotify.",
+   "It was designed to bring music streaming to cars that lacked built-in infotainment systems like CarPlay or Android Auto.",
+   "The device required a smartphone connection and a paid Spotify Premium subscription to operate.",
+   "The hardware featured a touchscreen, a navigation dial/knob, preset buttons, and voice command support.",
+   "Car Thing responded to 'Hey Spotify' voice commands.",
+   "Spotify ended production of the Car Thing due to low consumer demand and supply chain difficulties.",
+   "The Car Thing venture resulted in a financial loss of over $31 million for Spotify.",
+   "The retail price of the Car Thing reached approximately $90 before being discounted.",
+   "Spotify completely shut down and disabled all Car Thing devices on December 9, 2024.",
+   "Spotify offered owners a window until January 14, 2025, to contact customer service for a refund.",
+   "Spotify instructed customers to reset the device to factory settings and dispose of it following local electronic waste guidelines."
+  ],
+  "sources": [
+   "https://9to5google.com/2024/12/09/spotify-officially-kills-car-thing-remaining-units-no-longer-work/",
+   "https://en.wikipedia.org/wiki/Car_Thing",
+   "https://newsroom.spotify.com/2021-04-13/spotify-launches-our-newest-exploration-a-limited-release-of-car-thing-a-smart-player-for-your-car/",
+   "https://techcrunch.com/2024/05/23/spotify-to-shut-off-car-thing-for-good-leading-users-to-demand-refunds/",
+   "https://techcrunch.com/2024/12/09/spotify-car-thing-units-are-officially-disabled/",
+   "https://www.musicbusinessworldwide.com/spotifys-car-thing-officially-non-operational-less-than-three-years-after-it-rolled-out-in-the-us/",
+   "https://www.theverge.com/2024/12/9/24317379/spotify-car-thing-shut-down-refund-deadline"
+  ],
+  "approved_by": "god mode"
+ },
+ {
+  "id": "wazirx-nft-marketplace",
+  "name": "WazirX NFT marketplace",
+  "aliases": [
+   "WazirX NFT",
+   "WazirX NFT Marketplace",
+   "WazirX Marketplace"
+  ],
+  "level": 2,
+  "started": 2021,
+  "closed": 2023,
+  "clues": [
+   "I was a decentralized platform where users kept full control of their own assets.",
+   "Tokens bought and sold on my platform were minted on Binance's blockchain.",
+   "In my final thirty days of operation, I recorded only about 112 dollars in total volume.",
+   "Vishakha Singh served as my co-founder and vice president.",
+   "My associated cryptocurrency exchange had a public ownership dispute with Binance.",
+   "I claimed to be India's first NFT marketplace before low traction forced my shutdown."
+  ],
+  "cause": "Low traction and low trading volume",
+  "story": "Launched by an Indian cryptocurrency exchange, the platform claimed to be India's first decentralized NFT marketplace. It shut down after failing to gain traction and experiencing severely low trading volume.",
+  "facts": [
+   "The WazirX NFT marketplace was launched by Indian cryptocurrency exchange WazirX.",
+   "The marketplace shut down because it failed to gain traction and experienced low volume.",
+   "Users could continue holding their NFTs in their wallets and trade them on other marketplaces such as OpenSea after the shutdown.",
+   "In the 30 days prior to closure, the platform saw only 71 unique active wallets, 354 transactions, and about $112.24 in volume.",
+   "Tokens on the platform were minted on Binance's blockchain.",
+   "Vishakha Singh was a co-founder and VP or adviser to the WazirX NFT marketplace.",
+   "Nischal Shetty served as CEO or co-founder of WazirX.",
+   "WazirX NFT marketplace was a non-custodial or decentralized platform where users kept control of their assets.",
+   "WazirX claimed to be India's first NFT marketplace.",
+   "WazirX parent or associated crypto exchange had an ownership dispute or conflict with Binance."
+  ],
+  "sources": [
+   "https://entrackr.com/2023/02/wazirx-shuts-down-its-nft-marketplace",
+   "https://inc42.com/buzz/wazirx-shutters-nft-marketplace-amid-ongoing-crypto-winter/",
+   "https://india.entrepreneur.com/news-and-trends/amid-tax-regulations-and-market-volatility-wazirx-shuts/446293",
+   "https://nft.wazirx.com/",
+   "https://support.wazirx.com/hc/en-us/articles/5431773177882-Sunsetting-of-WazirX-NFT-Marketplace",
+   "https://www.businesstoday.in/technology/story/wazirx-shuts-nft-marketplace-as-crypto-market-slumps-371109-2023-02-22",
+   "https://www.coindesk.com/markets/2021/04/06/binance-owned-wazirx-launches-indias-first-nft-platform",
+   "https://www.moneycontrol.com/news/business/startup/wazirx-nft-platform-was-non-custodial-users-had-control-of-assets-wazirxs-nischal-shetty-10606361.html",
+   "https://www.thehindubusinessline.com/money-and-banking/cryptocurrency/wazirx-shuts-nft-marketplace-amid-crypto-downturn/article66540915.ece",
+   "https://yourstory.com/the-decrypting-story/wazirx-nft-marketplace-shuts-down-vishakha-singh-web3"
+  ],
+  "approved_by": "god mode"
+ },
+ {
+  "id": "nifty",
+  "name": "Nifty",
+  "aliases": [
+   "Nifty's",
+   "Niftys"
+  ],
+  "level": 2,
+  "started": 2021,
+  "closed": 2023,
+  "clues": [
+   "I was founded and based in Miami, United States, after raising ten million dollars in funding.",
+   "Billionaire investor Mark Cuban and Joe Lubin were among the prominent backers supporting my venture.",
+   "Led by co-founder and CEO Jeff Marsilio, I later pivoted toward developing a platform for Web3 creators.",
+   "In May, I shut down my original website in anticipation of launching a decentralized storage platform.",
+   "I guided Warner Bros. digital collectible owners on how to export their private keys before I ceased operations.",
+   "I was known for partnering with Warner Bros. to launch NFTs for The Matrix and Game of Thrones."
+  ],
+  "cause": "Failed to secure additional investment",
+  "story": "Based in Miami, it was an NFT platform that partnered with Warner Bros. to launch collectibles for The Matrix and Game of Thrones. It shut down after failing to secure additional investment and running out of runway.",
+  "facts": [
+   "Nifty's raised $10 million in funding.",
+   "Nifty's was backed by investors Mark Cuban and Joe Lubin.",
+   "Nifty's partnered with Warner Bros. to launch NFTs.",
+   "Nifty's offered NFTs based on The Matrix and Game of Thrones.",
+   "Nifty's pivoted to developing a platform for Web3 creators.",
+   "Nifty's shut down because it failed to secure additional investment and ran out of runway.",
+   "Before shutting down, Nifty's moved digital assets to the Polygon blockchain and decentralized its media.",
+   "Nifty's was co-founded by CEO Jeff Marsilio.",
+   "Nifty's was founded and based in Miami, United States.",
+   "Nifty's shut down its original website in May in anticipation of launching a new platform using decentralized storage.",
+   "Nifty's provided instructions for Warner Bros. NFT holders to export their private keys."
+  ],
+  "sources": [
+   "https://app.dealroom.co/companies/niftys",
+   "https://decrypt.co/151078/niftys-nft-web3-shut-down",
+   "https://seedtable.com/exits/niftys",
+   "https://www.chaincatcher.com/en/article/2098491",
+   "https://www.coinlive.com/en/news-flash/185377",
+   "https://www.cryptotimes.io/2023/08/03/niftys-unexpectedly-shuts-down/",
+   "https://www.observers.com/nifty-marketplace-shuts-down-is-the-nft-industry-collapsing-or-maturing/"
+  ],
+  "approved_by": "god mode"
+ },
+ {
+  "id": "r-chatgptatlas",
+  "name": "ChatGPT Atlas",
+  "aliases": [
+   "Atlas",
+   "OpenAI Atlas"
+  ],
+  "level": 1,
+  "started": 2025,
+  "closed": 2026,
+  "clues": [
+   "I lived for 292 days.",
+   "I launched on Mac computers.",
+   "I was a web browser with a chatbot built in.",
+   "My agent mode could carry out tasks on websites for you.",
+   "The company that made me also killed its Sora app the same year.",
+   "I share my name with the Titan who held up the sky, and with a book of maps."
+  ],
+  "cause": "Folded into a bigger product",
+  "story": "OpenAI launched this web browser on October 21, 2025 and switched it off on August 9, 2026. Its features moved into the ChatGPT desktop app and a Chrome extension.",
+  "facts": [],
+  "sources": [
+   "https://en.wikipedia.org/wiki/ChatGPT_Atlas",
+   "https://tooldirectory.ai/ai-graveyard/cause/shutdown",
+   "https://www.zeniteq.com/sam-altman-reveals-why-openai-killed-sora-and-atlas-867di0"
+  ],
+  "approved_by": "Claude's research"
+ },
+ {
+  "id": "r-openaioperator",
+  "name": "OpenAI Operator",
+  "aliases": [
+   "Operator"
+  ],
+  "level": 1,
+  "started": 2025,
+  "closed": 2025,
+  "clues": [
+   "I lasted about seven months, all of them in 2025.",
+   "At first, only ChatGPT Pro subscribers in the United States could use me.",
+   "I was a research preview, not a finished product.",
+   "I could click, type and fill in forms on websites for you.",
+   "My skills were folded into a newer tool inside ChatGPT.",
+   "My name is also the person who once connected your phone calls."
+  ],
+  "cause": "Folded into a bigger product",
+  "story": "OpenAI launched it on January 23, 2025 as an AI that used a web browser for you. It was merged into a newer agent in July and shut down on August 31, 2025.",
+  "facts": [],
+  "sources": [
+   "https://en.wikipedia.org/wiki/OpenAI_Operator",
+   "https://vandatateam.com/blog/what-happened-to-openai-operator",
+   "https://theaitill.com/answers/what-happened-to-openai-operator"
+  ],
+  "approved_by": "Claude's research"
+ },
+ {
+  "id": "r-highguard",
+  "name": "Highguard",
+  "aliases": [],
+  "level": 1,
+  "started": 2026,
+  "closed": 2026,
+  "clues": [
+   "I lasted 45 days.",
+   "About two million people tried me.",
+   "I was revealed at The Game Awards in December 2025.",
+   "I was a free online shooter where small teams raided each other's bases.",
+   "Some of my makers had worked on Apex Legends.",
+   "My name joins the opposite of low with a word for someone who protects."
+  ],
+  "cause": "The players left",
+  "story": "This free online shooter launched on January 26, 2026 with nearly 100,000 people playing at once. It could not keep them, and its servers closed on March 12.",
+  "facts": [],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Highguard",
+   "https://www.gamespot.com/gallery/live-service-graveyard-all-the-games-shut-down-far-too-soon/2900-5747/",
+   "https://www.svg.com/2169857/video-games-died-2026/"
+  ],
+  "approved_by": "Claude's research"
+ },
+ {
+  "id": "r-galaxyztrifold",
+  "name": "Galaxy Z TriFold",
+  "aliases": [
+   "TriFold",
+   "Z TriFold",
+   "Samsung TriFold",
+   "Galaxy TriFold",
+   "Samsung Galaxy Z TriFold"
+  ],
+  "level": 1,
+  "started": 2025,
+  "closed": 2026,
+  "clues": [
+   "I was on sale for less than five months.",
+   "I'm a product, not a company.",
+   "I went on sale in South Korea first, in December 2025.",
+   "I cost about $2,900.",
+   "I was a phone with two hinges and three display panels.",
+   "Samsung made me, and my name says I bend in three."
+  ],
+  "cause": "Too expensive to make",
+  "story": "Samsung started selling this phone in December 2025 for about $2,900. It ended sales in South Korea in March 2026 and in the United States in April.",
+  "facts": [],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Samsung_Galaxy_Z_TriFold",
+   "https://www.heise.de/en/news/After-only-three-months-Samsung-stops-Galaxy-Z-TriFold-sales-11214434.html",
+   "https://abit.ee/en/smartphones/samsung-galaxy-z-trifold-foldable-smartphone-discontinued-samsung-2026-en"
+  ],
+  "approved_by": "Claude's research"
+ },
+ {
+  "id": "r-rainbowsixmobile",
+  "name": "Rainbow Six Mobile",
+  "aliases": [
+   "Rainbow Six",
+   "R6 Mobile",
+   "Tom Clancy's Rainbow Six Mobile"
+  ],
+  "level": 1,
+  "started": 2025,
+  "closed": 2027,
+  "clues": [
+   "My servers close on January 15, 2027.",
+   "I reached Latin America in 2025, months before the rest of the world.",
+   "I passed ten million downloads on Google Play.",
+   "I had a crossover with the heist game PAYDAY.",
+   "Ubisoft made me as the phone version of a famous tactical shooter.",
+   "My name has an arc of colors and the number after five."
+  ],
+  "cause": "Its publisher cut back",
+  "story": "It came out in Latin America in July 2025 and worldwide on February 23, 2026. Ubisoft announced in October 2026 that its servers would close on January 15, 2027.",
+  "facts": [],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Tom_Clancy%27s_Rainbow_Six_Mobile",
+   "https://www.pockettactics.com/rainbow-six-mobile/shutdown",
+   "https://gagadget.com/en/729371-ubisoft-is-shutting-down-rainbow-six-mobile-on-january-15-2027/"
+  ],
+  "approved_by": "Claude's research"
+ },
+ {
+  "id": "r-pubgblindspot",
+  "name": "PUBG: Blindspot",
+  "aliases": [
+   "Blindspot",
+   "PUBG Blindspot"
+  ],
+  "level": 1,
+  "started": 2026,
+  "closed": 2026,
+  "clues": [
+   "I lasted 53 days.",
+   "I was first shown under the name Project ARC.",
+   "I never got past early access.",
+   "I was a tactical shooter seen from above.",
+   "I'm a spin-off of one of the best-known battle royale games.",
+   "My name is the area your car mirrors can't show you."
+  ],
+  "cause": "Could not keep up its quality",
+  "story": "This free top-down shooter entered early access on February 5, 2026. Its team said it could not keep up the quality it wanted, and it closed on March 30.",
+  "facts": [],
+  "sources": [
+   "https://www.pcgamesn.com/pubg-blindspot/shut-down",
+   "https://games.gg/news/pubg-blindspot-shuts-down-early-access/",
+   "https://wccftech.com/krafton-shuts-down-pubg-blindspot-two-months-after-early-access/"
+  ],
+  "approved_by": "Claude's research"
+ },
+ {
+  "id": "r-marvelmysticmayhem",
+  "name": "Marvel Mystic Mayhem",
+  "aliases": [
+   "Mystic Mayhem"
+  ],
+  "level": 1,
+  "started": 2025,
+  "closed": 2026,
+  "clues": [
+   "My end was announced on Christmas Eve.",
+   "I launched in June 2025 and was gone by the end of the next April.",
+   "I was a free role-playing game for phones.",
+   "NetEase made me.",
+   "My story was about heroes fighting a villain called Nightmare inside dreams.",
+   "All three words in my name start with M, and the first is the home of Spider-Man."
+  ],
+  "cause": "Shut by its publisher",
+  "story": "NetEase launched this mobile game on June 25, 2025. It announced the end on Christmas Eve, and the servers closed in April 2026.",
+  "facts": [],
+  "sources": [
+   "https://comicbook.com/gaming/news/netease-is-ending-service-for-its-newest-marvel-game-after-less-than-a-year/",
+   "https://www.enduins.com/news/marvel-mystic-mayhem-to-shut-down-in-april-2026",
+   "https://tvtropes.org/pmwiki/pmwiki.php/VideoGame/MarvelMysticMayhem"
+  ],
+  "approved_by": "Claude's research"
+ },
+ {
+  "id": "r-notionmail",
+  "name": "Notion Mail",
+  "aliases": [],
+  "level": 1,
+  "started": 2025,
+  "closed": 2026,
+  "clues": [
+   "I lasted about 17 months.",
+   "My maker built me after buying a private messaging startup called Skiff.",
+   "More than half of my users never opened me.",
+   "I worked on top of Gmail.",
+   "AI agents took over my job of sorting and answering messages.",
+   "My maker is known for its notes and workspace app, and I handled your letters."
+  ],
+  "cause": "AI agents did its job",
+  "story": "Notion launched this Gmail-based inbox app in April 2025. More and more people let AI agents handle their messages instead, so it closed on September 22, 2026.",
+  "facts": [],
+  "sources": [
+   "https://www.heise.de/en/news/Notion-Mail-is-shutting-down-What-users-need-to-do-now-11345988.html",
+   "https://finance.biggo.com/news/202606252021_Notion_Mail_Shutdown_September_2026",
+   "https://tooldirectory.ai/tools/notion-mail"
+  ],
+  "approved_by": "Claude's research"
+ },
+ {
+  "id": "r-instantcheckout",
+  "name": "Instant Checkout",
+  "aliases": [
+   "ChatGPT Instant Checkout",
+   "OpenAI Instant Checkout"
+  ],
+  "level": 1,
+  "started": 2025,
+  "closed": 2026,
+  "clues": [
+   "I lasted about six months.",
+   "Stripe helped build me.",
+   "I could only sell you one item at a time.",
+   "I started with Etsy sellers in the United States.",
+   "I let people buy things without leaving ChatGPT.",
+   "My first word describes noodles made in minutes. My second is where you pay in a store."
+  ],
+  "cause": "Too few stores joined",
+  "story": "OpenAI launched it on September 29, 2025 so people could buy things without leaving ChatGPT. It stepped back in March 2026 and sent shoppers to the stores' own sites.",
+  "facts": [],
+  "sources": [
+   "https://www.cmswire.com/digital-marketing/after-openais-instant-checkout-demise-where-do-chatgpt-shoppers-actually-finish-buying/",
+   "https://agenticcommerceprotocol.info/instant-checkout",
+   "https://www.brandefyn.com/blog/chatgpt-instant-checkout-retired"
+  ],
+  "approved_by": "Claude's research"
+ },
+ {
+  "id": "r-githubspark",
+  "name": "GitHub Spark",
+  "aliases": [
+   "Spark"
+  ],
+  "level": 1,
+  "started": 2025,
+  "closed": 2026,
+  "clues": [
+   "I opened to the public in July 2025 and was retired in August 2026.",
+   "I never left preview.",
+   "At first, only people paying for Copilot Pro+ could use me.",
+   "You described an app in plain words, and I built it.",
+   "My old page now sends visitors to Copilot.",
+   "My maker is where millions of developers keep their code. My other word can start a fire."
+  ],
+  "cause": "Retired by its maker",
+  "story": "GitHub opened this app builder to the public on July 23, 2025. It never left preview, and it was retired on August 31, 2026.",
+  "facts": [],
+  "sources": [
+   "https://better-design.com/blog/github-spark",
+   "https://www.therundown.ai/tools/github-spark",
+   "https://tooldirectory.ai/tools/git-hub-spark"
+  ],
+  "approved_by": "Claude's research"
+ },
+ {
+  "id": "r-chatgptagent",
+  "name": "ChatGPT agent",
+  "aliases": [
+   "ChatGPT agent mode",
+   "agent mode"
+  ],
+  "level": 2,
+  "started": 2025,
+  "closed": 2026,
+  "clues": [
+   "I arrived in July 2025 and was gone by early August 2026.",
+   "I was removed without advance notice.",
+   "I was made by joining two older tools: one that browsed and one that did research.",
+   "I replaced OpenAI's Operator.",
+   "My maker now sends people to a product called ChatGPT Work.",
+   "My first word is the world's best-known chatbot. My second is James Bond's job."
+  ],
+  "cause": "Replaced by a newer product",
+  "story": "OpenAI launched it on July 17, 2025 by joining its browsing and research tools. It was removed in early August 2026, and people were sent to ChatGPT Work.",
+  "facts": [],
+  "sources": [
+   "https://en.wikipedia.org/wiki/OpenAI_Operator",
+   "https://aireviewslab.com/openai-operator-absorbed-into-chatgpt/",
+   "https://theaitill.com/answers/what-happened-to-openai-operator"
+  ],
+  "approved_by": "Claude's research"
+ },
+ {
+  "id": "r-chatgptpulse",
+  "name": "ChatGPT Pulse",
+  "aliases": [
+   "Pulse"
+  ],
+  "level": 2,
+  "started": 2025,
+  "closed": 2026,
+  "clues": [
+   "I lasted about nine months.",
+   "Only people on the Pro plan could use me.",
+   "I did my work overnight, while you slept.",
+   "Each morning I gave you a set of cards about your day.",
+   "Scheduled tasks in ChatGPT replaced me.",
+   "A nurse can check my name at your wrist."
+  ],
+  "cause": "Folded into a bigger product",
+  "story": "OpenAI launched this morning briefing on September 25, 2025 for Pro subscribers. It was retired on June 17, 2026, when daily updates moved into scheduled tasks.",
+  "facts": [],
+  "sources": [
+   "https://www.aiformortals.co/blog/what-is-chatgpt-pulse",
+   "https://prowlo.com/blog/chatgpt-pulse-shut-down",
+   "https://www.whatischatgpt.co.uk/post/what-was-chatgpt-pulse-and-what-replaced-it-2026"
+  ],
+  "approved_by": "Claude's research"
+ },
+ {
+  "id": "r-googleopal",
+  "name": "Google Opal",
+  "aliases": [
+   "Opal"
+  ],
+  "level": 2,
+  "started": 2025,
+  "closed": 2026,
+  "clues": [
+   "I lasted a year and three months.",
+   "I was a Labs experiment.",
+   "I let people build small AI apps without writing code.",
+   "My users' files stayed in their Google Drive after I died.",
+   "My ideas live on as skills in Gemini.",
+   "My name is a gemstone that flashes many colors."
+  ],
+  "cause": "Folded into a bigger product",
+  "story": "Google Labs launched it in July 2025 so anyone could build small AI apps without code. It was turned off on November 17, 2026, and its ideas moved into Gemini.",
+  "facts": [],
+  "sources": [
+   "https://developers.google.com/opal/faq",
+   "https://killedbyai.net/dead/google-opal/",
+   "https://www.techrepublic.com/article/news-google-opal-shutdown-ai-workflows/"
+  ],
+  "approved_by": "Claude's research"
+ },
+ {
+  "id": "r-googlejules",
+  "name": "Google Jules",
+  "aliases": [
+   "Jules"
+  ],
+  "level": 2,
+  "started": 2025,
+  "closed": 2026,
+  "clues": [
+   "My last day is December 31, 2026.",
+   "I stopped taking new work on November 11, 2026.",
+   "I wrote code in the background while you did something else.",
+   "I worked on projects stored in GitHub.",
+   "My users are being moved to a product called Antigravity.",
+   "I share my first name with Mr. Verne, who wrote about going around the world in 80 days."
+  ],
+  "cause": "Merged into another product",
+  "story": "Google first showed this coding agent in December 2024 and opened it to the public in May 2025. It stopped taking new work in November 2026 and closes on December 31.",
+  "facts": [],
+  "sources": [
+   "https://enjoy.dev/blog/jules-shutdown-november-11/",
+   "https://posixai.com/blog/google-jules-shutdown-december-31-how-to-export-data",
+   "https://better-design.com/blog/google-jules"
+  ],
+  "approved_by": "Claude's research"
+ },
+ {
+  "id": "r-kingofmeat",
+  "name": "King of Meat",
+  "aliases": [],
+  "level": 2,
+  "started": 2025,
+  "closed": 2026,
+  "clues": [
+   "I lasted about six months.",
+   "Everyone who bought me got a refund.",
+   "I cost $30.",
+   "MrBeast made a video to promote me.",
+   "I was an Amazon game where up to four players ran through dungeons.",
+   "My name crowns the ruler of everything a butcher sells."
+  ],
+  "cause": "It never found an audience",
+  "story": "Amazon published this party game on October 7, 2025. It closed on April 9, 2026, and everyone who bought it got a refund.",
+  "facts": [],
+  "sources": [
+   "https://en.wikipedia.org/wiki/King_of_Meat",
+   "https://kotaku.com/yet-another-live-service-game-is-shutting-down-and-refunding-players-2000672900",
+   "https://www.gamebabauniverse.com/amazons-king-of-meat-is-shutting-down/"
+  ],
+  "approved_by": "Claude's research"
+ },
+ {
+  "id": "r-doppl",
+  "name": "Doppl",
+  "aliases": [
+   "Google Doppl"
+  ],
+  "level": 2,
+  "started": 2025,
+  "closed": 2026,
+  "clues": [
+   "I lasted ten months.",
+   "Only adults in the United States could use me.",
+   "I came from Google Labs.",
+   "You gave me one full-body photo of yourself.",
+   "I showed you what clothes would look like on you.",
+   "My name is short for a word that means your exact lookalike."
+  ],
+  "cause": "Folded into a bigger product",
+  "story": "Google Labs launched this app on June 26, 2025. It closed on April 30, 2026, and its try-on feature moved into Google Search and Shopping.",
+  "facts": [],
+  "sources": [
+   "https://www.cloudspress.com/google-doppl-shut-down-what-the-ai-outfit-try-on-app-did/",
+   "https://aiclotheschanger.co/blog/google-doppl-shut-down-virtual-try-on-alternative",
+   "https://www.photta.app/pricing-and-reviews/doppl"
+  ],
+  "approved_by": "Claude's research"
+ },
+ {
+  "id": "r-openaiagentbuilder",
+  "name": "OpenAI Agent Builder",
+  "aliases": [
+   "Agent Builder"
+  ],
+  "level": 2,
+  "started": 2025,
+  "closed": 2026,
+  "clues": [
+   "My end was announced on June 3, 2026, almost six months ahead.",
+   "I was introduced on stage at a developer event in October 2025.",
+   "I was part of a set of tools called AgentKit.",
+   "I was a canvas where you dragged and connected boxes.",
+   "OpenAI closed me on the same day as its Evals platform.",
+   "My name says what I made, then the word for someone who puts up houses."
+  ],
+  "cause": "Retired by its maker",
+  "story": "OpenAI launched it at its developer event on October 6, 2025. It was shut down on November 30, 2026, and developers were pointed to code or to ChatGPT.",
+  "facts": [],
+  "sources": [
+   "https://brevdigital.com/guides/openai-agent-builder-shutdown",
+   "https://www.agentumai.tech/blog/openai-agent-builder/",
+   "https://multiplierai.ai/resources/openai-agent-builder-alternatives"
+  ],
+  "approved_by": "Claude's research"
+ },
+ {
+  "id": "r-huxe",
+  "name": "Huxe",
+  "aliases": [],
+  "level": 2,
+  "started": 2025,
+  "closed": 2026,
+  "clues": [
+   "I raised $4.6 million.",
+   "I opened to everyone in September 2025 and went silent the next May.",
+   "People who had worked on Google's NotebookLM made me.",
+   "I turned your inbox and calendar into something you could listen to.",
+   "Spotify was moving into the same idea the month I closed.",
+   "My name has four letters: it starts with H, ends with E, and has an X in it."
+  ],
+  "cause": "Big companies copied the idea",
+  "story": "People who had worked on Google's NotebookLM opened this audio app to everyone in September 2025. It stopped on May 28, 2026.",
+  "facts": [],
+  "sources": [
+   "https://theaicemetery.com/huxe/",
+   "https://newsletter.failory.com/p/turned-into-a-feature",
+   "https://theclarity.today/story/apple-gets-hiring-rights-at-shut-down-ai-audio-app-huxe-39f56ba7"
+  ],
+  "approved_by": "Claude's research"
+ },
+ {
+  "id": "r-llamaapi",
+  "name": "Llama API",
+  "aliases": [
+   "Meta Llama API"
+  ],
+  "level": 2,
+  "started": 2025,
+  "closed": 2026,
+  "clues": [
+   "I lasted about 14 months.",
+   "I never left public preview.",
+   "I was launched at my maker's first conference for developers using its AI models.",
+   "I let developers use an AI model without running it on their own computers.",
+   "Meta made me.",
+   "My first word is a woolly South American animal that spits."
+  ],
+  "cause": "A change of plan",
+  "story": "Meta launched it in April 2025 so developers could use its AI models without running them. It stayed in preview until it was shut down on July 6, 2026.",
+  "facts": [],
+  "sources": [
+   "https://llama.developer.meta.com/",
+   "https://killedbyai.net/dead/meta-llama-api/",
+   "https://www.spheron.network/blog/meta-shut-down-the-llama-api-self-hosting-llama-is-now-offic/"
+  ],
+  "approved_by": "Claude's research"
+ },
+ {
+  "id": "r-bluejay",
+  "name": "Blue Jay",
+  "aliases": [
+   "Amazon Blue Jay",
+   "Bluejay"
+  ],
+  "level": 2,
+  "started": 2025,
+  "closed": 2026,
+  "clues": [
+   "I was shown to the world in October 2025 and stopped within six months.",
+   "I'm a machine, not a company.",
+   "I was tested in South Carolina.",
+   "I had several arms and could handle about 75% of the items my owner stored.",
+   "I was built for Amazon's same-day delivery warehouses.",
+   "I share my name with a noisy bird and a member of Toronto's baseball team."
+  ],
+  "cause": "It cost too much to build",
+  "story": "Amazon showed off this warehouse robot in October 2025. It stopped the project less than six months later and moved the team to other robots.",
+  "facts": [],
+  "sources": [
+   "https://techcrunch.com/2026/02/18/amazon-halts-blue-jay-robotics-project-after-less-than-six-months",
+   "https://www.therobotreport.com/amazons-blue-jay-project-fails-take-flight/",
+   "https://www.aboutamazon.com/news/operations/new-robots-amazon-fulfillment-agentic-ai"
+  ],
+  "approved_by": "Claude's research"
+ },
+ {
+  "id": "r-mixboard",
+  "name": "Mixboard",
+  "aliases": [
+   "Google Mixboard"
+  ],
+  "level": 3,
+  "started": 2025,
+  "closed": 2026,
+  "clues": [
+   "I lived for a year and five days.",
+   "I started in the United States, then opened in more than 180 countries.",
+   "I came from Google Labs.",
+   "I used the image maker nicknamed Nano Banana.",
+   "I filled a canvas with pictures, a bit like Pinterest.",
+   "My name joins what a DJ makes with what a surfer rides."
+  ],
+  "cause": "An experiment that ended",
+  "story": "Google Labs launched this AI mood board on September 23, 2025. It went offline on September 28, 2026, and everything people had saved was deleted.",
+  "facts": [],
+  "sources": [
+   "https://support.google.com/labs/answer/16689296",
+   "https://kompozy.io/reviews/google-mixboard",
+   "https://jetstream.blog/en/google-labs-mixboard-shutting-down-september-28-2026/"
+  ],
+  "approved_by": "Claude's research"
+ },
+ {
+  "id": "r-steelhunters",
+  "name": "Steel Hunters",
+  "aliases": [],
+  "level": 3,
+  "started": 2025,
+  "closed": 2025,
+  "clues": [
+   "I lasted about six months, all in 2025.",
+   "I never got out of early access.",
+   "Fewer than 4,500 people ever played me at the same time.",
+   "I was a free shooter about giant fighting robots.",
+   "The company behind World of Tanks made me.",
+   "My name is a strong metal, then people who track down animals."
+  ],
+  "cause": "The players left",
+  "story": "Wargaming released this robot battle game in early access on April 2, 2025. Its servers closed on October 8, after its player count collapsed.",
+  "facts": [],
+  "sources": [
+   "https://www.dbltap.com/news/wargaming-steel-hunters-end-of-service",
+   "https://wccftech.com/wargaming-announces-steel-hunters-is-shutting-down-three-months-after-early-access-launch/",
+   "https://www.pcgamesn.com/steel-hunters/shut-down"
+  ],
+  "approved_by": "Claude's research"
+ },
+ {
+  "id": "r-spellcasterschronicles",
+  "name": "Spellcasters Chronicles",
+  "aliases": [
+   "Spellcasters"
+  ],
+  "level": 3,
+  "started": 2026,
+  "closed": 2026,
+  "clues": [
+   "I lasted about four months in 2026.",
+   "My record was 888 people playing at once on Steam.",
+   "I was my studio's first multiplayer game.",
+   "Two teams of three fought each other with magic.",
+   "My studio also made Detroit: Become Human.",
+   "My first word means people who do magic. My second is what the Narnia books are called."
+  ],
+  "cause": "It never found an audience",
+  "story": "Quantic Dream released its first multiplayer game in early access in February 2026. Fewer than 900 people played at once on Steam, and it closed on June 19.",
+  "facts": [],
+  "sources": [
+   "https://www.gematsu.com/2026/05/spellcasters-chronicles-to-end-service-on-june-19",
+   "https://www.digitalcitizen.life/quantic-dream-shuts-down-spellcasters-chronicles-less-than-three-months-after-early-access-launch/",
+   "https://gamedev.net/news/3490-quantic-dream-cutting-jobs-after-scrapping-spellcasters-chronicles/"
+  ],
+  "approved_by": "Claude's research"
+ },
+ {
+  "id": "r-thecubesaveus",
+  "name": "The Cube, Save Us",
+  "aliases": [
+   "The Cube",
+   "Cube Save Us"
+  ],
+  "level": 3,
+  "started": 2026,
+  "closed": 2026,
+  "clues": [
+   "My end was announced three weeks after I launched.",
+   "I lived for less than two months in the spring of 2026.",
+   "My record was 5,177 people playing at once on Steam.",
+   "A South Korean studio called XLGames made me.",
+   "Players searched a giant alien structure on a ruined Earth.",
+   "My name is a six-sided shape, followed by a cry for help."
+  ],
+  "cause": "The players left",
+  "story": "XLGames released this free shooter in March 2026. Three weeks later it announced the end, and the servers closed on May 8.",
+  "facts": [],
+  "sources": [
+   "https://www.gamespot.com/gallery/live-service-graveyard-all-the-games-shut-down-far-too-soon/2900-5747/",
+   "https://www.gamemeca.com/en/view.php?gid=1773850",
+   "https://news.instant-gaming.com/en/articles/18942-the-cube-save-us-will-shut-down-its-servers-on-may-8-less-than-two-months-after-its-release"
+  ],
+  "approved_by": "Claude's research"
+ },
+ {
+  "id": "r-snacc",
+  "name": "Snacc",
+  "aliases": [
+   "Swiggy Snacc"
+  ],
+  "level": 3,
+  "started": 2025,
+  "closed": 2026,
+  "clues": [
+   "I launched in January 2025 and lasted about 13 months.",
+   "I went from an idea to a live app in less than 16 days.",
+   "I worked in two Indian cities, Bengaluru and Gurugram.",
+   "I promised food in about 15 minutes.",
+   "The delivery giant Swiggy owned me.",
+   "My name is a small bite between meals, spelled with two Cs."
+  ],
+  "cause": "It couldn't make money",
+  "story": "Swiggy launched this quick food app in Bengaluru and Gurugram in January 2025. It shut down on February 19, 2026, because the costs did not work out.",
+  "facts": [],
+  "sources": [
+   "https://yourstory.com/2026/02/swiggy-shuts-down-quick-food-delivery-snacc",
+   "https://www.newsbytesapp.com/news/business/swiggy-shuts-down-10-minute-food-delivery-app-snacc/story",
+   "https://www.medianama.com/2026/02/223-swiggy-snacc-shutdown-15-minute-delivery/"
+  ],
+  "approved_by": "Claude's research"
+ },
+ {
+  "id": "r-kruti",
+  "name": "Kruti",
+  "aliases": [
+   "Kruti AI"
+  ],
+  "level": 3,
+  "started": 2025,
+  "closed": 2026,
+  "clues": [
+   "I vanished in April 2026, and my maker never published a goodbye.",
+   "My website said I was only under maintenance.",
+   "I understood 13 Indian languages.",
+   "I could book a cab, order food and pay bills.",
+   "I came from the family of companies behind the ride app Ola.",
+   "My name has five letters and is a shorter form of my maker's name, Krutrim."
+  ],
+  "cause": "Its maker moved to cloud services",
+  "story": "This Indian AI assistant launched in June 2025. It vanished from app stores and the web in April 2026, though its maker never published a shutdown notice.",
+  "facts": [],
+  "sources": [
+   "https://www.medianama.com/2026/04/223-olas-krutrim-shuts-down-agentic-ai-assistant-kruti/",
+   "https://swadeshiapps.com/productivity/krutrim-assistant",
+   "https://en.wikipedia.org/wiki/Kruti"
+  ],
+  "approved_by": "Claude's research"
+ },
+ {
+  "id": "r-ollie",
+  "name": "Ollie",
+  "aliases": [
+   "Ollie AI"
+  ],
+  "level": 3,
+  "started": 2026,
+  "closed": 2026,
+  "clues": [
+   "I launched and died in 2026.",
+   "I closed about two months after announcing a $7.5 million investment.",
+   "I had no app to download. You just texted me.",
+   "I was an AI assistant that promised to respect your privacy.",
+   "I kept families organized, from calendars to meals and bills.",
+   "My name is a jump that skateboarders learn first."
+  ],
+  "cause": "It ran out of room to grow",
+  "story": "This family assistant launched in June 2026 and announced a $7.5 million investment that September. It shut down on November 6.",
+  "facts": [],
+  "sources": [
+   "https://techcrunch.com/2026/11/14/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
+   "https://get-alfred.ai/blog/ollie-shutdown",
+   "https://killedbyai.net/"
+  ],
+  "approved_by": "Claude's research"
+ },
+ {
+  "id": "r-qclaw",
+  "name": "QClaw",
+  "aliases": [
+   "Tencent QClaw"
+  ],
+  "level": 3,
+  "started": 2026,
+  "closed": 2026,
+  "clues": [
+   "I died on Christmas Eve, 2026.",
+   "I lived for about nine months.",
+   "You could control your computer from far away by messaging me on WeChat.",
+   "My users were moved to a product called WorkBuddy.",
+   "Tencent made me.",
+   "My name is one letter, then the part a lobster pinches with."
+  ],
+  "cause": "Merged into another product",
+  "story": "Tencent launched this AI assistant in March 2026. It closed on December 24, 2026, and its users were moved to WorkBuddy.",
+  "facts": [],
+  "sources": [
+   "https://technode.com/2026/09/24/tencents-qclaw-to-stop-operating-on-december-24/",
+   "https://longbridge.com/en/news/309698726",
+   "https://aiidelist.com/blog/qclaw-shutdown-tencent-workbuddy-migration"
+  ],
+  "approved_by": "Claude's research"
+ },
+ {
+  "id": "r-vellumpersonalassistant",
+  "name": "Vellum Personal Assistant",
+  "aliases": [
+   "Vellum",
+   "Vellum Assistant"
+  ],
+  "level": 3,
+  "started": 2026,
+  "closed": 2026,
+  "clues": [
+   "I launched in 2026 and was switched off that November.",
+   "My maker blamed fierce competition.",
+   "My code is still free for anyone to run.",
+   "I had my own identity, with my own email address and Slack handle.",
+   "I remembered things about you and did tasks for you.",
+   "My first word is a fine writing material once made from calfskin."
+  ],
+  "cause": "Too much competition",
+  "story": "This AI helper launched in 2026. Its maker turned off the hosted version that November, saying competition had grown fierce, but the open code still exists.",
+  "facts": [],
+  "sources": [
+   "https://www.pagetwentyone.com/post/tech-startups-shut-down-november-2026",
+   "https://mausbot.com/alternatives/vellum",
+   "https://aitoolgraveyard.com/tools/vellum-personal-assistant/"
+  ],
+  "approved_by": "Claude's research"
+ }
+]

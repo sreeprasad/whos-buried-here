@@ -1,0 +1,10 @@
+.env
+.venv/
+__pycache__/
+.pytest_cache/
+*.sqlite*
+.streamlit/secrets.toml
+.DS_Store
+last_run.txt
+data/god_mode_tried.json
+.python-version
