@@ -2,168 +2,168 @@
  "gas": {
   "kind": "Social app for teens",
   "clues": [
-   "High schoolers used me to send each other compliments.",
-   "I was anonymous: you got a nice message, but not the name of who sent it.",
-   "I passed TikTok to reach number one on the App Store.",
-   "I sold a paid extra called God Mode, which gave hints about who picked you.",
-   "Discord bought me in January 2023, then closed me that November.",
-   "My name is what you put in a car to make it go."
+   "High schoolers used me to send each other compliments without saying who they were.",
+   "My name rhymes with 'pass'.",
+   "My name has three letters.",
+   "Discord, the chat app gamers love, bought me.",
+   "Most cars need me to run, unless they're electric.",
+   "You fill up your car with me at a station."
   ]
  },
  "poparazzi": {
   "kind": "Photo app",
   "clues": [
-   "I didn't let you post photos of yourself. Your friends had to take them.",
-   "I banned selfies.",
+   "I was a photo app where only your friends could post photos of you. No selfies!",
+   "My name rhymes with 'Yahtzee', the dice game.",
+   "My name starts like 'popcorn'.",
    "I reached number one on the App Store.",
-   "I hid follower and like counts, and nobody could leave a comment.",
-   "After I closed, Meta hired people from my team.",
-   "My name sounds like the photographers who chase celebrities, but starts like popcorn."
+   "My name is almost the word for photographers who chase celebrities.",
+   "Take that word for celebrity photographers and change its first A to an O."
   ]
  },
  "universe": {
   "kind": "K-pop fan app",
   "clues": [
-   "I connected K-pop stars with their fans.",
-   "The South Korean game company NCSoft made me.",
-   "I was downloaded more than 20 million times.",
-   "I used AI to copy the voices of K-pop stars for private calls.",
-   "I handed my service over to the company behind the fan app Bubble.",
-   "My name means everything there is: all the stars, planets and space."
+   "K-pop fans used me to follow and hear from their favorite stars.",
+   "The end of my name rhymes with 'nurse'.",
+   "My name starts like 'unicorn'.",
+   "A South Korean video game company made me.",
+   "My name means everything that exists: every star, planet and galaxy.",
+   "Marvel's connected movies are called its Cinematic ___."
   ]
  },
  "artifact": {
   "kind": "News app",
   "clues": [
-   "I used AI to pick news stories for you.",
+   "I used AI to pick news stories you would like.",
+   "The end of my name rhymes with 'packed'.",
    "The two people who started Instagram made me.",
-   "Only eight people worked on me.",
-   "My founders decided not enough people wanted what I made.",
-   "My name mixes the words articles, artificial intelligence and fact.",
-   "My name is also an old object you would see in a history museum."
+   "My name starts with a word for paintings and drawings.",
+   "My name ends with a word for something that is true.",
+   "My name is an old object that you would see in a history museum."
   ]
  },
  "mayd": {
   "kind": "Medicine delivery app",
   "clues": [
-   "I brought medicine and pharmacy products to your door within minutes.",
+   "I brought medicine to your door within minutes.",
+   "My name rhymes with 'paid'.",
    "I worked in about 70 cities in Germany.",
-   "I lost 33 million euros in a single year.",
-   "Germany's switch to digital prescriptions came too late to save me.",
-   "I filed for insolvency in June 2024.",
-   "My name sounds like someone who cleans houses, but it's spelled with a Y."
+   "My name has four letters and starts with M.",
+   "My name sounds like someone who cleans hotel rooms.",
+   "Spell that hotel cleaner's job with a Y in place of the I."
   ]
  },
  "entropy": {
   "kind": "Crypto startup",
   "clues": [
-   "I began as a safer way for people to hold their own crypto.",
-   "I later became a tool for automating crypto tasks, a bit like Zapier.",
-   "The big investor Andreessen Horowitz led a $25 million round for me.",
-   "I gave my leftover money back to my investors.",
-   "I closed because I couldn't grow big enough to satisfy investors.",
-   "My name is the science word for disorder, which always increases."
+   "I helped people keep their crypto safe, and later helped them automate it.",
+   "My name rhymes with 'philanthropy'.",
+   "My name starts like 'entrance'.",
+   "My name has seven letters.",
+   "My name is a science word for disorder.",
+   "Physics says I always increase, so things get messier over time."
   ]
  },
  "yupp": {
   "kind": "Chatbot comparison site",
   "clues": [
-   "I showed you answers from different chatbots side by side.",
-   "I launched with $33 million and closed nine months later.",
-   "I had 1.3 million users when I died.",
-   "A crypto fund led my investors.",
-   "I paid people for saying which answer was better.",
-   "My name is a casual way to say yes, with one P too many."
+   "I showed you answers from different chatbots and paid you to pick the better one.",
+   "My name rhymes with 'cup'.",
+   "My name has four letters and starts with Y.",
+   "My name ends with a double P.",
+   "My name is a casual way to say yes.",
+   "Take the word 'cup', change the C to a Y, and add one more P."
   ]
  },
  "phind": {
   "kind": "AI search engine",
   "clues": [
-   "I was a search engine for programmers.",
-   "I answered coding questions with code and links to my sources.",
-   "My first name was a common greeting.",
-   "I trained my own AI model with 70 billion parameters.",
-   "I stopped searching on January 16, 2026 and gave paying users some money back.",
-   "My name sounds like what you do after you search, but it starts with PH."
+   "Programmers asked me coding questions, and I answered with code and links.",
+   "My name rhymes with 'mind'.",
+   "My name has five letters.",
+   "My name starts with PH, but it sounds like an F.",
+   "My name sounds like the opposite of 'lose'.",
+   "In hide and seek, you hide and I try to ___ you."
   ]
  },
  "relay-app": {
   "kind": "Automation tool",
   "clues": [
-   "I connected your work apps so tasks could run by themselves.",
-   "I competed with Zapier.",
-   "I could pause and wait for a person to approve a step.",
-   "All my users' workflows were deleted when I closed in 2026.",
-   "My founder and others from my team went to work on Google Chrome.",
-   "My name is a race where runners pass a baton."
+   "I connected your work apps so boring tasks ran by themselves.",
+   "My first word rhymes with 'delay'.",
+   "I was a rival to Zapier.",
+   "My name ends like a web address, with a dot and a short word for a phone program.",
+   "My first word is a race where four runners take turns.",
+   "In that race, the runners pass each other a baton."
   ]
  },
  "humane-ai-pin": {
   "kind": "AI gadget you wear",
   "clues": [
-   "You clipped me to your shirt, and I was meant to replace your phone.",
+   "You clipped me to your shirt and talked to me instead of using a phone.",
+   "My last word rhymes with 'win'.",
    "People who used to work at Apple made me.",
-   "I cost $699, plus $24 every month.",
-   "Owners were told to stop using my charging case because it could catch fire.",
-   "HP bought what was left of my company for $116 million.",
-   "My first word means kind and caring. My last is a small thing you fasten to clothes."
+   "My middle word is two letters, short for artificial intelligence.",
+   "My last word is a small, sharp thing that holds cloth together.",
+   "My first word is 'human' with one more letter at the end."
   ],
   "name": "Humane AI Pin"
  },
  "sora": {
   "kind": "AI video app",
   "clues": [
-   "You typed what you wanted to see, and I made a video of it.",
-   "You could scan your face and star in videos made by AI.",
-   "People worried about the fake videos of real people made with me.",
-   "A $1 billion deal with Disney fell apart.",
+   "You typed a sentence, and I turned it into a video.",
+   "My name rhymes with 'Dora', the cartoon explorer.",
    "The company behind ChatGPT made me.",
-   "My name has four letters and means sky in Japanese."
+   "My name has four letters and starts with S.",
+   "My name means sky in Japanese.",
+   "Take the name Dora and change the D to an S."
   ]
  },
  "arc-browser": {
   "kind": "Web browser",
   "clues": [
-   "I put your tabs down the side instead of along the top.",
-   "You could sort your tabs into groups called Spaces.",
-   "More than a million people used me.",
-   "I closed on December 22, 2026.",
-   "My makers left me to work on a newer AI browser called Dia.",
-   "My first word is a curved line, like part of a circle."
+   "You used me to visit websites, with your tabs down the side.",
+   "My first word rhymes with 'park'.",
+   "I was a rival to Google Chrome.",
+   "My first word has three letters and starts with A.",
+   "My first word is a curved line, like the shape of a rainbow.",
+   "My first word sounds like Noah's boat. My second is what Chrome and Safari are."
   ]
  },
  "car-thing": {
   "kind": "Music gadget",
   "clues": [
    "I sat on your dashboard and played your music.",
-   "I had a touchscreen and one big dial.",
-   "I cost about $90, and you needed a phone to use me.",
-   "In December 2024, every one of us stopped working for good.",
+   "My first word rhymes with 'star', and my second with 'ring'.",
    "Spotify made me.",
-   "My name is very plain: a vehicle, then a word for any object."
+   "My name has two short, very plain words.",
+   "My first word is something you drive.",
+   "My second word is what you call an object when you forget its name."
   ],
   "closed": 2024
  },
  "wazirx-nft-marketplace": {
   "kind": "Site for buying digital art",
   "clues": [
-   "I was a place in India to buy and sell NFTs.",
-   "I said I was the first of my kind in India.",
-   "In my last 30 days, only about $112 changed hands on me.",
-   "The crypto exchange I belonged to argued with Binance over who owned it.",
-   "I belonged to one of India's best-known crypto exchanges.",
-   "My name starts with a word for a royal minister, then an X."
+   "People in India used me to buy and sell digital art.",
+   "The first part of my name rhymes with 'severe'.",
+   "I belonged to a big crypto exchange in India.",
+   "My middle word is three letters for digital collectibles.",
+   "My last word is a place where people buy and sell things.",
+   "My first word is an old word for a king's minister, like Jafar in Aladdin, plus an X."
   ]
  },
  "nifty": {
   "kind": "NFT site",
   "clues": [
-   "I sold digital collectibles from famous movies and TV shows.",
-   "I worked with Warner Bros.",
-   "I sold NFTs for The Matrix and Game of Thrones.",
-   "Mark Cuban was one of my investors.",
-   "I was based in Miami and ran out of money in 2023.",
-   "My name is a cheerful old word for clever or handy, and it sounds like NFT."
+   "I sold digital collectibles from movies like The Matrix.",
+   "My name rhymes with 'fifties'.",
+   "I also sold Game of Thrones collectibles.",
+   "My name sounds a bit like NFT.",
+   "My name comes from an old word for clever or handy.",
+   "Take the number 'fifty', change the F at the start to an N, and add an S."
   ],
   "name": "Nifty's",
   "aliases": [
@@ -174,320 +174,320 @@
  "r-chatgptatlas": {
   "kind": "Web browser",
   "clues": [
-   "I was a web browser with a chatbot built in.",
-   "I lived for 292 days.",
-   "I launched on Mac computers.",
-   "My agent mode could carry out tasks on websites for you.",
-   "The company that made me also killed its Sora app the same year.",
-   "I share my name with the Titan who held up the sky, and with a book of maps."
+   "I was a web browser with an AI chatbot built in.",
+   "My second word rhymes with 'hatless'.",
+   "My first word is the world's most famous AI chatbot.",
+   "My second word has five letters and starts with A.",
+   "My second word is a book full of maps.",
+   "In Greek myths, a giant with my second word as his name held up the sky."
   ]
  },
  "r-openaioperator": {
   "kind": "AI assistant",
   "clues": [
-   "I could click, type and fill in forms on websites for you.",
-   "I lasted about seven months, all of them in 2025.",
-   "At first, only ChatGPT Pro subscribers in the United States could use me.",
-   "I was a research preview, not a finished product.",
-   "My skills were folded into a newer tool inside ChatGPT.",
-   "My name is also the person who once connected your phone calls."
+   "I used websites for you: I clicked, typed and filled in forms.",
+   "My second word rhymes with 'calculator'.",
+   "The company behind ChatGPT made me.",
+   "My second word has eight letters and starts with O.",
+   "My second word is a person who runs a machine.",
+   "It's also the person who once connected your phone calls."
   ]
  },
  "r-highguard": {
   "kind": "Online shooter game",
   "clues": [
    "I was a free online shooter where small teams raided each other's bases.",
-   "I lasted 45 days.",
-   "About two million people tried me.",
-   "I was revealed at The Game Awards in December 2025.",
-   "Some of my makers had worked on Apex Legends.",
-   "My name joins the opposite of low with a word for someone who protects."
+   "The end of my name rhymes with 'yard'.",
+   "Some of my makers also worked on Apex Legends.",
+   "My name is two short words joined together.",
+   "The first half of my name is the opposite of low.",
+   "The second half is someone who protects a bank or a prison."
   ]
  },
  "r-galaxyztrifold": {
   "kind": "Phone",
   "clues": [
-   "I was a phone with two hinges and three display panels.",
-   "I was on sale for less than five months.",
-   "I'm a product, not a company.",
-   "I went on sale in South Korea first, in December 2025.",
-   "I cost about $2,900.",
-   "Samsung made me, and my name says I bend in three."
+   "I was a phone that opened out, twice, into something like a small tablet.",
+   "The end of my name rhymes with 'gold'.",
+   "Samsung made me.",
+   "My middle word is the last letter of the alphabet.",
+   "My first word is a huge group of stars, like the Milky Way.",
+   "My last word starts like 'triangle' and ends with what you do to a letter before mailing it."
   ]
  },
  "r-rainbowsixmobile": {
   "kind": "Phone game",
   "clues": [
-   "I passed ten million downloads on Google Play.",
-   "My servers close on January 15, 2027.",
-   "I reached Latin America in 2025, months before the rest of the world.",
-   "I had a crossover with the heist game PAYDAY.",
-   "Ubisoft made me as the phone version of a famous tactical shooter.",
-   "My name has an arc of colors and the number after five."
+   "You played me on your phone: one team attacked a building and the other defended it.",
+   "My second word rhymes with 'tricks'.",
+   "Ubisoft made me.",
+   "My second word is the number after five.",
+   "My first word is the band of colors you see in the sky after rain.",
+   "My last word is another name for a cell phone."
   ]
  },
  "r-pubgblindspot": {
   "kind": "Online shooter game",
   "clues": [
-   "I was a tactical shooter seen from above.",
-   "I lasted 53 days.",
-   "I was first shown under the name Project ARC.",
-   "I never got past early access.",
-   "I'm a spin-off of one of the best-known battle royale games.",
-   "My name is the area your car mirrors can't show you."
+   "I was an online shooting game that you played looking down from above.",
+   "The end of my name rhymes with 'hot'.",
+   "I belong to a famous battle royale family where winners get a chicken dinner.",
+   "My first word is four capital letters, starting with P and U.",
+   "My second word is the area your car mirrors can't show you.",
+   "The first half of my second word means unable to see."
   ]
  },
  "r-marvelmysticmayhem": {
   "kind": "Phone game",
   "clues": [
-   "My story was about heroes fighting a villain called Nightmare inside dreams.",
-   "My end was announced on Christmas Eve.",
-   "I launched in June 2025 and was gone by the end of the next April.",
-   "I was a free role-playing game for phones.",
-   "NetEase made me.",
-   "All three words in my name start with M, and the first is the home of Spider-Man."
+   "You played me on your phone, leading a team of superheroes through bad dreams.",
+   "My second word rhymes with 'artistic'.",
+   "All three of my words start with M.",
+   "My first word is the comics company behind Spider-Man and the Avengers.",
+   "My second word means magical and mysterious.",
+   "My last word means total chaos."
   ]
  },
  "r-notionmail": {
   "kind": "Email app",
   "clues": [
+   "You used me to read, sort and answer your email.",
+   "My first word rhymes with 'ocean', and my second with 'snail'.",
    "I worked on top of Gmail.",
-   "I lasted about 17 months.",
-   "My maker built me after buying a private messaging startup called Skiff.",
-   "More than half of my users never opened me.",
-   "AI agents took over my job of sorting and answering messages.",
-   "My maker is known for its notes and workspace app, and I handled your letters."
+   "My maker is a popular app for notes and to-do lists.",
+   "My second word is what a postman brings.",
+   "My first word is another word for an idea."
   ]
  },
  "r-instantcheckout": {
   "kind": "Shopping feature",
   "clues": [
    "I let people buy things without leaving ChatGPT.",
-   "I lasted about six months.",
-   "Stripe helped build me.",
-   "I could only sell you one item at a time.",
-   "I started with Etsy sellers in the United States.",
-   "My first word describes noodles made in minutes. My second is where you pay in a store."
+   "The end of my name rhymes with 'shout'.",
+   "I started with sellers on Etsy.",
+   "My first word means right away, with no waiting.",
+   "My first word also describes coffee that you just add hot water to.",
+   "My second word is where you pay in a store."
   ]
  },
  "r-githubspark": {
   "kind": "AI app builder",
   "clues": [
-   "You described an app in plain words, and I built it.",
-   "I opened to the public in July 2025 and was retired in August 2026.",
-   "I never left preview.",
-   "At first, only people paying for Copilot Pro+ could use me.",
-   "My old page now sends visitors to Copilot.",
-   "My maker is where millions of developers keep their code. My other word can start a fire."
+   "You described an app in plain words, and I built it for you.",
+   "My second word rhymes with 'dark'.",
+   "Microsoft owns my maker.",
+   "My maker is where millions of programmers keep their code.",
+   "My second word is a tiny flash that can start a fire.",
+   "My first word ends with the name for the center of a wheel."
   ]
  },
  "r-chatgptagent": {
   "kind": "AI assistant",
   "clues": [
-   "I was made by joining two older tools: one that browsed and one that did research.",
-   "I arrived in July 2025 and was gone by early August 2026.",
-   "I was removed without advance notice.",
-   "I replaced OpenAI's Operator.",
-   "My maker now sends people to a product called ChatGPT Work.",
-   "My first word is the world's best-known chatbot. My second is James Bond's job."
+   "I could browse websites, do research and finish tasks for you.",
+   "My second word starts like 'age' and ends like 'parent'.",
+   "My first word is the world's most famous AI chatbot.",
+   "My second word has five letters and starts with A.",
+   "My second word is James Bond's job: secret ___.",
+   "My second word is also someone who helps you sell a house."
   ]
  },
  "r-chatgptpulse": {
   "kind": "Daily AI briefing",
   "clues": [
-   "Each morning I gave you a set of cards about your day.",
-   "I lasted about nine months.",
-   "Only people on the Pro plan could use me.",
-   "I did my work overnight, while you slept.",
-   "Scheduled tasks in ChatGPT replaced me.",
-   "A nurse can check my name at your wrist."
+   "Every morning, I gave you a short set of updates made just for you.",
+   "My second word rhymes with 'convulse'.",
+   "My first word is the world's most famous AI chatbot.",
+   "My second word has five letters and starts with P.",
+   "You can feel my second word at your wrist or your neck.",
+   "A nurse counts my second word to see how fast your heart is beating."
   ]
  },
  "r-googleopal": {
   "kind": "AI app builder",
   "clues": [
-   "I let people build small AI apps without writing code.",
-   "I lasted a year and three months.",
-   "I was a Labs experiment.",
-   "My users' files stayed in their Google Drive after I died.",
-   "My ideas live on as skills in Gemini.",
-   "My name is a gemstone that flashes many colors."
+   "I let you build small AI apps without writing any code.",
+   "My second word rhymes with 'Constantinople'.",
+   "My first word is the world's biggest search engine.",
+   "My second word has four letters and starts with O.",
+   "My second word is a gemstone that flashes many colors.",
+   "My second word is a birthstone for October."
   ]
  },
  "r-googlejules": {
   "kind": "AI coding helper",
   "clues": [
-   "I wrote code in the background while you did something else.",
-   "My last day is December 31, 2026.",
-   "I stopped taking new work on November 11, 2026.",
-   "I worked on projects stored in GitHub.",
-   "My users are being moved to a product called Antigravity.",
-   "I share my first name with Mr. Verne, who wrote about going around the world in 80 days."
+   "I wrote and fixed code for programmers while they did other things.",
+   "My second word rhymes with 'rules'.",
+   "My first word is the world's biggest search engine.",
+   "My second word is a person's first name.",
+   "My second word sounds just like 'jewels'.",
+   "It's the first name of Mr. Verne, who wrote Around the World in 80 Days."
   ]
  },
  "r-kingofmeat": {
   "kind": "Party game",
   "clues": [
-   "I was an Amazon game where up to four players ran through dungeons.",
-   "I lasted about six months.",
-   "Everyone who bought me got a refund.",
-   "I cost $30.",
-   "MrBeast made a video to promote me.",
-   "My name crowns the ruler of everything a butcher sells."
+   "I was a silly party game where you and your friends ran through dungeons full of traps.",
+   "My last word rhymes with 'feet'.",
+   "Amazon published me.",
+   "My first word rhymes with 'ring' and wears a crown.",
+   "My last word is what a butcher sells.",
+   "My name is the royal ruler of steaks and burgers."
   ]
  },
  "r-doppl": {
   "kind": "Fashion app",
   "clues": [
-   "I showed you what clothes would look like on you.",
-   "I lasted ten months.",
-   "Only adults in the United States could use me.",
-   "I came from Google Labs.",
-   "You gave me one full-body photo of yourself.",
-   "My name is short for a word that means your exact lookalike."
+   "You gave me a photo of yourself, and I showed you wearing different clothes.",
+   "My name rhymes with 'topple'.",
+   "Google made me.",
+   "My name has five letters, with a double P in the middle.",
+   "My name is the start of a German word for someone who looks just like you.",
+   "Take the first six letters of 'doppelganger' and remove the E."
   ]
  },
  "r-openaiagentbuilder": {
   "kind": "Tool for making AI agents",
   "clues": [
-   "I was a canvas where you dragged and connected boxes.",
-   "My end was announced on June 3, 2026, almost six months ahead.",
-   "I was introduced on stage at a developer event in October 2025.",
-   "I was part of a set of tools called AgentKit.",
-   "OpenAI closed me on the same day as its Evals platform.",
-   "My name says what I made, then the word for someone who puts up houses."
+   "You dragged boxes around and connected them to make your own AI helper.",
+   "My last word rhymes with 'filled her'.",
+   "The company behind ChatGPT made me.",
+   "My middle word is James Bond's job: secret ___.",
+   "My last word is someone who puts up houses.",
+   "My last word is the job of Bob, the cartoon man in a yellow hard hat."
   ]
  },
  "r-huxe": {
   "kind": "Audio app",
   "clues": [
-   "I turned your inbox and calendar into something you could listen to.",
-   "I raised $4.6 million.",
-   "I opened to everyone in September 2025 and went silent the next May.",
+   "I turned your email and calendar into a short audio show, like your own podcast.",
+   "My name looks like it rhymes with 'luxe'.",
    "People who had worked on Google's NotebookLM made me.",
-   "Spotify was moving into the same idea the month I closed.",
-   "My name has four letters: it starts with H, ends with E, and has an X in it."
+   "My name has four letters and starts with H.",
+   "My last two letters are X and E.",
+   "Take the word 'luxe' and change the L to an H."
   ]
  },
  "r-llamaapi": {
   "kind": "Service for developers",
   "clues": [
-   "I let developers use an AI model without running it on their own computers.",
-   "I lasted about 14 months.",
-   "I never left public preview.",
-   "I was launched at my maker's first conference for developers using its AI models.",
-   "Meta made me.",
-   "My first word is a woolly South American animal that spits."
+   "I let developers add an AI model to their own apps.",
+   "My first word rhymes with 'drama'.",
+   "The company behind Facebook made me.",
+   "My first word is a woolly animal from South America.",
+   "That animal is famous for spitting.",
+   "My second word is three letters for the way apps talk to each other."
   ]
  },
  "r-bluejay": {
   "kind": "Warehouse robot",
   "clues": [
-   "I had several arms and could handle about 75% of the items my owner stored.",
-   "I was shown to the world in October 2025 and stopped within six months.",
-   "I'm a machine, not a company.",
-   "I was tested in South Carolina.",
-   "I was built for Amazon's same-day delivery warehouses.",
-   "I share my name with a noisy bird and a member of Toronto's baseball team."
+   "I was a robot with several arms that moved packages in a warehouse.",
+   "My first word rhymes with 'shoe', and my second with 'day'.",
+   "Amazon made me.",
+   "My first word is the color of a clear sky.",
+   "My name is also a noisy bird.",
+   "A player on Toronto's baseball team is called by my name."
   ]
  },
  "r-mixboard": {
   "kind": "AI mood board",
   "clues": [
-   "I filled a canvas with pictures, a bit like Pinterest.",
-   "I lived for a year and five days.",
-   "I started in the United States, then opened in more than 180 countries.",
-   "I came from Google Labs.",
-   "I used the image maker nicknamed Nano Banana.",
-   "My name joins what a DJ makes with what a surfer rides."
+   "You filled a page with pictures and ideas, a bit like Pinterest.",
+   "The end of my name rhymes with 'sword'.",
+   "Google made me.",
+   "The first half of my name is what you do to cake batter.",
+   "The second half of my name is what a surfer stands on.",
+   "Take the word 'chalkboard' and swap the chalk for a word that means stir together."
   ]
  },
  "r-steelhunters": {
   "kind": "Online shooter game",
   "clues": [
-   "I was a free shooter about giant fighting robots.",
-   "I lasted about six months, all in 2025.",
-   "I never got out of early access.",
-   "Fewer than 4,500 people ever played me at the same time.",
+   "You fought as a giant robot against other players.",
+   "My first word rhymes with 'wheel'.",
    "The company behind World of Tanks made me.",
-   "My name is a strong metal, then people who track down animals."
+   "My first word is the strong metal used to build bridges.",
+   "My second word is people who track down animals.",
+   "Superman is called the Man of my first word."
   ]
  },
  "r-spellcasterschronicles": {
   "kind": "Online battle game",
   "clues": [
-   "Two teams of three fought each other with magic.",
-   "I lasted about four months in 2026.",
-   "My record was 888 people playing at once on Steam.",
-   "I was my studio's first multiplayer game.",
-   "My studio also made Detroit: Become Human.",
-   "My first word means people who do magic. My second is what the Narnia books are called."
+   "You were a wizard, and two teams of three fought each other with magic.",
+   "The start of my name rhymes with 'bell'.",
+   "The studio behind Detroit: Become Human made me.",
+   "My first word means people who do magic, such as wizards.",
+   "My second word is in the full title of the Narnia books.",
+   "My first word starts with what a wizard says to do magic."
   ]
  },
  "r-thecubesaveus": {
   "kind": "Online shooter game",
   "clues": [
-   "Players searched a giant alien structure on a ruined Earth.",
-   "My end was announced three weeks after I launched.",
-   "I lived for less than two months in the spring of 2026.",
-   "My record was 5,177 people playing at once on Steam.",
-   "A South Korean studio called XLGames made me.",
-   "My name is a six-sided shape, followed by a cry for help."
+   "You and other players searched a giant alien building and fought to get out.",
+   "My second word rhymes with 'tube'.",
+   "I have four short words, with a comma in the middle.",
+   "My second word is a shape with six square sides, like dice.",
+   "My last two words are a cry for help.",
+   "Rubik made a famous puzzle with my second word in its name."
   ]
  },
  "r-snacc": {
   "kind": "Food delivery app",
   "clues": [
-   "I promised food in about 15 minutes.",
-   "I launched in January 2025 and lasted about 13 months.",
-   "I went from an idea to a live app in less than 16 days.",
-   "I worked in two Indian cities, Bengaluru and Gurugram.",
-   "The delivery giant Swiggy owned me.",
-   "My name is a small bite between meals, spelled with two Cs."
+   "I brought quick food to your door in India in about 15 minutes.",
+   "My name rhymes with 'back'.",
+   "The delivery company Swiggy owned me.",
+   "My name has five letters and ends with a double C.",
+   "My name is something small you eat between meals, like chips.",
+   "Spell that small bite with CC at the end in place of CK."
   ]
  },
  "r-kruti": {
   "kind": "AI assistant",
   "clues": [
-   "I could book a cab, order food and pay bills.",
-   "I vanished in April 2026, and my maker never published a goodbye.",
-   "My website said I was only under maintenance.",
+   "You could ask me to book a cab, order food or pay a bill.",
+   "My name rhymes with 'beauty'.",
    "I understood 13 Indian languages.",
-   "I came from the family of companies behind the ride app Ola.",
-   "My name has five letters and is a shorter form of my maker's name, Krutrim."
+   "The family of companies behind the ride app Ola made me.",
+   "My name has five letters and starts with K.",
+   "My name sounds like 'fruity' with a K in place of the F."
   ]
  },
  "r-ollie": {
   "kind": "Family assistant",
   "clues": [
-   "I kept families organized, from calendars to meals and bills.",
-   "I launched and died in 2026.",
-   "I closed about two months after announcing a $7.5 million investment.",
-   "I had no app to download. You just texted me.",
-   "I was an AI assistant that promised to respect your privacy.",
-   "My name is a jump that skateboarders learn first."
+   "Families texted me to plan meals, calendars and bills.",
+   "My name rhymes with 'jolly'.",
+   "I was an AI helper with no app to download.",
+   "My name has five letters and starts with O.",
+   "My name is short for Oliver.",
+   "My name is the first jump that most skateboarders learn."
   ]
  },
  "r-qclaw": {
   "kind": "AI assistant",
   "clues": [
-   "You could control your computer from far away by messaging me on WeChat.",
-   "I died on Christmas Eve, 2026.",
-   "I lived for about nine months.",
-   "My users were moved to a product called WorkBuddy.",
-   "Tencent made me.",
-   "My name is one letter, then the part a lobster pinches with."
+   "You sent me a message from your phone, and I did things on your computer.",
+   "The end of my name rhymes with 'saw'.",
+   "Tencent, the company behind WeChat, made me.",
+   "My name starts with a letter that is usually followed by a U.",
+   "The rest of my name is what a crab pinches with.",
+   "Put a Q in front of the word for a lobster's pincer."
   ]
  },
  "r-vellumpersonalassistant": {
   "kind": "AI assistant",
   "clues": [
    "I remembered things about you and did tasks for you.",
-   "I launched in 2026 and was switched off that November.",
-   "My maker blamed fierce competition.",
-   "My code is still free for anyone to run.",
-   "I had my own identity, with my own email address and Slack handle.",
-   "My first word is a fine writing material once made from calfskin."
+   "My first word rhymes with 'tell 'em'.",
+   "My name has three words.",
+   "My last word is someone who helps a busy boss.",
+   "My middle word means private, or just for you.",
+   "My first word is fine writing material once made from calfskin."
   ]
  }
 }

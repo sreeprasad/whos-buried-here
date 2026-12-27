@@ -163,6 +163,7 @@ class Game:
         company = self._deck.get(s["company_id"])
         over = s["status"] != "guessing"
         out |= {"kind": company.kind, "years": f"{company.started} to {company.closed}"}
+        out["clues"] = company.clues[:len(out["clues"])]  # improved clues show up at once
         out["letters"] = _letters(company.name, len(out["guesses"]), over)
         if over:
             out["answer"] = company.model_dump(include={"name", "started", "closed", "cause", "story"})

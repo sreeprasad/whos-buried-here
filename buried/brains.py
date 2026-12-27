@@ -167,10 +167,12 @@ class Brains:
     def write_puzzle(self, company: str, started: int, closed: int, facts: list[Fact], complaint: str) -> Draft:
         return self._ask(self.careful, Draft, (
             f"Write a guessing puzzle about '{company}', which ran from {started} to {closed}.\n"
-            f"Use ONLY these facts:\n{_facts(facts)}\n\n"
-            f"Write exactly {MAX_GUESSES} clues, spoken by the company as 'I'. Clue 1 says what "
-            "people did with it, and clue 6 is nearly obvious, such as a hint about the meaning or sound of the name. "
-            "Use things an ordinary player would remember, not founders or investors, unless they are famous. "
+            f"Every fact must come from this list. Wordplay on the name is fine too:\n{_facts(facts)}\n\n"
+            f"Write exactly {MAX_GUESSES} clues, spoken by the company as 'I'. Make them "
+            "easy, even for someone who follows tech only a little:\n1. What people did with it.\n2. What its name, or one "
+            "word of it, rhymes with.\n3. The famous company behind it, or how many letters the name has.\n4 to 6. What the "
+            "name means or sounds like, each more obvious than the last.\n"
+            "Never use download counts, funding, dates or founders. "
             "Each is one plain sentence under 20 words. Never write the company's name or any part of it."
             + (f"\n\nYour last try was rejected: {complaint}" if complaint else "")))[0]
 
